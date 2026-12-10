@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_lec_objetivo">Objetivo de aprendizaje</string>
+    <string name="vima_lec_fuentes">Fuentes de consulta</string>
+    <string name="vima_lec_prueba">Pon a prueba lo aprendido</string>
+    <string name="vima_lec_cinco">Cuestionario de 5 preguntas</string>
+    <string name="vima_lec_iniciar">Iniciar cuestionario</string>
+    <string name="vima_lec_finalizar">Finalizar lección</string>
+    <string name="vima_lec_aviso">Material educativo complementario. Revisión docente y sanitaria pendiente. Prácticas bajo supervisión profesional. Los registros son ficticios.</string>
+    <string name="vima_lec_posicion">%1$02d / %2$02d</string>
+    <string name="vima_lec_etiqueta">LECCIÓN %1$02d · SIGNOS VITALES</string>
+    <string name="vima_lec_completa">Lección completada</string>
+    <string name="vima_lec_pendiente">Pendiente de completar</string>
+    <string name="vima_lec_error">No se pudo guardar el progreso. Inténtalo nuevamente.</string>
+    <string name="vima_lec_invalida">Lección no disponible.</string>
+    <string name="vima_lec_confirmacion">¡Lección completada!</string>
+    <string name="vima_lec_confirmacion_texto">Has completado %1$s.\n\n%2$d de %3$d lecciones completadas (%4$d%%).</string>
+    <string name="vima_lec_siguiente">Siguiente: %1$s</string>
+    <string name="vima_lec_volver">Volver a Signos vitales</string>
+    <string name="vima_lec_cuestionario_pendiente">El cuestionario estará disponible cuando implementemos Practica.</string>
+    <string name="vima_lec_ya_completa">Lección completada · Continuar</string>
+</resources>

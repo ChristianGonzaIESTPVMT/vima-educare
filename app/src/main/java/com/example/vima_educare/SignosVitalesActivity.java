@@ -65,8 +65,9 @@ public class SignosVitalesActivity extends AppCompatActivity {
     }
 
     private void abrirLeccion(Leccion leccion) {
-        // Acceso provisional: en el siguiente bloque se enviará leccion.id mediante Intent.
-        Toast.makeText(this, R.string.vima_sig_leccion_pendiente, Toast.LENGTH_SHORT).show();
+        Intent intencion = new Intent(this, LeccionActivity.class);
+        intencion.putExtra(LeccionActivity.EXTRA_LECCION, leccion.id);
+        startActivity(intencion);
     }
 
     @Override
