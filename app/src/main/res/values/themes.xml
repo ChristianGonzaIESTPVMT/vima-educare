@@ -1,9 +1,27 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Vimaeducare" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Tema.Vima_educare" parent="Theme.AppCompat.Light.NoActionBar">
+
+        <!-- COLORES PRINCIPALES -->
+        <item name="colorPrimary">@color/vima_turquesa</item>
+        <item name="colorPrimaryDark">@color/vima_turquesa_oscuro</item>
+        <item name="colorAccent">@color/vima_turquesa</item>
+
+        <!-- TIPOGRAFIA -->
+        <item name="android:fontFamily">sans</item>
+
+        <!-- FONDO GENERAL -->
+        <item name="android:windowBackground">@color/vima_fondo</item>
+
+        <!-- BARRA DE ESTADO -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- BARRA DE NAVEGACION DEL SISTEMA -->
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
     </style>
 
-    <style name="Theme.Vimaeducare" parent="Base.Theme.Vimaeducare" />
 </resources>

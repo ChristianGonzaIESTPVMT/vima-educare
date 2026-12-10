@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- COLORES PRINCIPALES -->
+    <color name="vima_turquesa">#13B8AA</color>
+    <color name="vima_turquesa_oscuro">#087F78</color>
+    <color name="vima_turquesa_profundo">#075A57</color>
+    <color name="vima_verde_texto">#12645D</color>
+
+    <!-- FONDOS GENERALES -->
+    <color name="vima_fondo">#F7FAF9</color>
+    <color name="vima_blanco">#FFFFFF</color>
+    <color name="vima_borde">#E7EEEC</color>
+
+    <!-- TEXTOS -->
+    <color name="vima_texto_principal">#173F3D</color>
+    <color name="vima_texto_secundario">#596766</color>
+    <color name="vima_texto_claro">#FFFFFF</color>
+
+    <!-- BANNER -->
+    <color name="vima_banner_etiqueta">#DDF5EE</color>
+    <color name="vima_banner_texto">#17675F</color>
+
+    <!-- CARRERA: VERDE -->
+    <color name="vima_carrera_fondo">#E9F8EE</color>
+    <color name="vima_carrera_icono">#168A5B</color>
+    <color name="vima_carrera_circulo">#D0F1DC</color>
+
+    <!-- APRENDE: AZUL -->
+    <color name="vima_aprende_fondo">#E8F3FC</color>
+    <color name="vima_aprende_icono">#1685C5</color>
+    <color name="vima_aprende_circulo">#D1E9FA</color>
+
+    <!-- PRACTICA: LILA -->
+    <color name="vima_practica_fondo">#F2EAFB</color>
+    <color name="vima_practica_icono">#7650B7</color>
+    <color name="vima_practica_circulo">#E4D8F6</color>
+
+    <!-- MI APRENDIZAJE: AMARILLO -->
+    <color name="vima_progreso_fondo">#FFF5E1</color>
+    <color name="vima_progreso_icono">#D49A19</color>
+    <color name="vima_progreso_circulo">#FBE9BE</color>
+
+    <!-- INSTITUCIÓN -->
+    <color name="vima_instituto_fondo">#FFFFFF</color>
+    <color name="vima_instituto_acento">#B4EBDD</color>
+
+    <!-- NAVEGACIÓN -->
+    <color name="vima_nav_seleccionado">#D9F5F1</color>
+    <color name="vima_nav_icono_activo">#087F65</color>
+    <color name="vima_nav_icono_inactivo">#778481</color>
+
+</resources>

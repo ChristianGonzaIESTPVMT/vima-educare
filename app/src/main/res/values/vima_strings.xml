@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- IDENTIDAD -->
+    <string name="vima_nombre_app">VIMA EDUCARE</string>
+    <string name="vima_subtitulo_app">Enfermería Técnica</string>
+
+    <!-- BANNER -->
+    <string name="vima_banner_etiqueta">TU ESPACIO DE APRENDIZAJE</string>
+    <string name="vima_banner_titulo">¡Explora y aprende!</string>
+    <string name="vima_banner_descripcion">Descubre la carrera y fortalece tus conocimientos.</string>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <string name="vima_inicio_pregunta">¿Qué deseas hacer?</string>
+
+    <!-- CARRERA -->
+    <string name="vima_carrera_titulo">Carrera</string>
+    <string name="vima_carrera_descripcion">Conoce nuestra formación</string>
+
+    <!-- APRENDE -->
+    <string name="vima_aprende_titulo">Aprende</string>
+    <string name="vima_aprende_descripcion">Explora los contenidos</string>
+
+    <!-- PRACTICA -->
+    <string name="vima_practica_titulo">Practica</string>
+    <string name="vima_practica_descripcion">Evalúa tus conocimientos</string>
+
+    <!-- MI APRENDIZAJE -->
+    <string name="vima_progreso_titulo">Mi aprendizaje</string>
+    <string name="vima_progreso_descripcion">Consulta tu progreso</string>
+
+    <!-- INSTITUCIÓN -->
+    <string name="vima_instituto_titulo">Conoce nuestro instituto</string>
+    <string name="vima_instituto_nombre">IESTP Villa María</string>
+    <string name="vima_instituto_boton">Descubrir más</string>
+
+    <!-- BARRA INFERIOR -->
+    <string name="vima_nav_inicio">Inicio</string>
+    <string name="vima_nav_carrera">Carrera</string>
+    <string name="vima_nav_aprende">Aprende</string>
+    <string name="vima_nav_practica">Practica</string>
+
+</resources>

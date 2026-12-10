@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/banner_inicio"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/vima_altura_banner"
+    android:clipChildren="true"
+    android:clipToPadding="true">
+
+    <!-- FONDO DEL BANNER -->
+    <ImageView
+        android:id="@+id/imagen_fondo_banner"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fondo_banner_principal"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no" />
+
+    <!-- CONTENIDO -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+
+        <!-- BLOQUE DE TEXTO -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:paddingEnd="6dp">
+
+            <TextView
+                android:id="@+id/texto_etiqueta_banner"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_etiqueta_banner"
+                android:paddingStart="11dp"
+                android:paddingEnd="11dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:text="@string/vima_banner_etiqueta"
+                android:textColor="@color/vima_banner_texto"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:maxLines="1" />
+
+            <TextView
+                android:id="@+id/texto_titulo_banner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/vima_banner_titulo"
+                android:textColor="@color/vima_texto_claro"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:lineSpacingExtra="1dp"
+                android:maxLines="2"
+                android:includeFontPadding="false" />
+
+            <TextView
+                android:id="@+id/texto_descripcion_banner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/vima_banner_descripcion"
+                android:textColor="@color/vima_texto_claro"
+                android:textSize="15sp"
+                android:lineSpacingExtra="1dp"
+                android:maxLines="3" />
+
+        </LinearLayout>
+
+        <!-- ENFERMERA -->
+        <FrameLayout
+            android:layout_width="@dimen/vima_ancho_enfermera"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/imagen_enfermera_banner"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="bottom|end"
+                android:src="@drawable/enfermera_banner"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

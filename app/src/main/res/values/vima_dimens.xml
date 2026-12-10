@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ESPACIADOS -->
+    <dimen name="vima_espacio_4">4dp</dimen>
+    <dimen name="vima_espacio_8">8dp</dimen>
+    <dimen name="vima_espacio_12">12dp</dimen>
+    <dimen name="vima_espacio_16">16dp</dimen>
+    <dimen name="vima_espacio_20">20dp</dimen>
+    <dimen name="vima_espacio_24">24dp</dimen>
+
+    <!-- RADIOS -->
+    <dimen name="vima_radio_banner">22dp</dimen>
+    <dimen name="vima_radio_tarjeta">18dp</dimen>
+    <dimen name="vima_radio_boton">50dp</dimen>
+    <dimen name="vima_radio_circulo">50dp</dimen>
+
+    <!-- CABECERA -->
+    <dimen name="vima_logo_cabecera">64dp</dimen>
+    <dimen name="vima_texto_logo">21sp</dimen>
+    <dimen name="vima_texto_subtitulo">13sp</dimen>
+
+    <!-- BANNER -->
+    <dimen name="vima_altura_banner">196dp</dimen>
+    <dimen name="vima_ancho_enfermera">128dp</dimen>
+    <dimen name="vima_titulo_banner">24sp</dimen>
+    <dimen name="vima_descripcion_banner">14sp</dimen>
+    <dimen name="vima_etiqueta_banner">11sp</dimen>
+
+    <!-- TARJETAS -->
+    <dimen name="vima_altura_tarjeta">132dp</dimen>
+    <dimen name="vima_padding_tarjeta">14dp</dimen>
+    <dimen name="vima_tamano_circulo">52dp</dimen>
+    <dimen name="vima_texto_titulo_tarjeta">18sp</dimen>
+    <dimen name="vima_texto_descripcion_tarjeta">13sp</dimen>
+
+    <!-- INSTITUCIÓN -->
+    <dimen name="vima_logo_instituto">76dp</dimen>
+    <dimen name="vima_altura_tarjeta_instituto">116dp</dimen>
+
+    <!-- NAVEGACIÓN -->
+    <dimen name="vima_altura_navegacion">72dp</dimen>
+    <dimen name="vima_icono_navegacion">25dp</dimen>
+    <dimen name="vima_texto_navegacion">11sp</dimen>
+
+    <!-- TÍTULOS -->
+    <dimen name="vima_titulo_seccion">23sp</dimen>
+
+</resources>
