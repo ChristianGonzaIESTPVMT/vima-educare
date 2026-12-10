@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="vima_plan_regresar">Nuestra carrera</string>
+    <string name="vima_plan_banner_etiqueta">TU RUTA DE APRENDIZAJE</string>
+    <string name="vima_plan_banner_titulo">Plan de estudios</string>
+    <string name="vima_plan_banner_descripcion">Conoce los módulos y semestres de tu formación profesional.</string>
+    <string name="vima_plan_banner_imagen">Calendario académico, libros y birrete</string>
+    <string name="vima_plan_formacion_titulo">Tu formación académica</string>
+    <string name="vima_plan_semestres">Semestres</string>
+    <string name="vima_plan_modulos">Módulos profesionales</string>
+    <string name="vima_plan_creditos_totales">Créditos totales</string>
+    <string name="vima_plan_horas_totales">Horas totales</string>
+    <string name="vima_plan_modulos_titulo">Módulos formativos</string>
+    <string name="vima_plan_modulos_intro">Tu formación se organiza en tres módulos profesionales.</string>
+    <string name="vima_plan_explorar_titulo">Explora los semestres</string>
+    <string name="vima_plan_seleccionar">Selecciona un semestre</string>
+    <string name="vima_plan_unidades_tecnicas">Unidades técnicas</string>
+    <string name="vima_plan_creditos_tecnicos">Créditos técnicos</string>
+    <string name="vima_plan_horas_tecnicas">Horas técnicas</string>
+    <string name="vima_plan_unidades_titulo">Unidades didácticas</string>
+    <string name="vima_plan_acceso_descripcion">Explora los módulos formativos y los seis semestres.</string>
+    <string name="vima_plan_semestre_actual">Formación específica · Semestre %1$s</string>
+    <string name="vima_plan_formato_creditos">%1$d créditos</string>
+    <string name="vima_plan_formato_horas">%1$d horas</string>
+    <string name="vima_plan_formato_modulo">MÓDULO PROFESIONAL %1$s</string>
+    <string name="vima_plan_total_0">6</string>
+    <string name="vima_plan_total_1">3</string>
+    <string name="vima_plan_total_2">134</string>
+    <string name="vima_plan_total_3">3240</string>
+    <string name="vima_plan_modulo_etiqueta_1">MÓDULO I</string>
+    <string name="vima_plan_modulo_semestres_1">Semestres I y II</string>
+    <string name="vima_plan_modulo_creditos_1">31 créditos</string>
+    <string name="vima_plan_modulo_horas_1">756 horas</string>
+    <string name="vima_plan_modulo_etiqueta_2">MÓDULO II</string>
+    <string name="vima_plan_modulo_semestres_2">Semestres III y IV</string>
+    <string name="vima_plan_modulo_creditos_2">35 créditos</string>
+    <string name="vima_plan_modulo_horas_2">828 horas</string>
+    <string name="vima_plan_modulo_etiqueta_3">MÓDULO III</string>
+    <string name="vima_plan_modulo_semestres_3">Semestres V y VI</string>
+    <string name="vima_plan_modulo_creditos_3">35 créditos</string>
+    <string name="vima_plan_modulo_horas_3">846 horas</string>
+    <string-array name="vima_plan_semestres">
+        <item>Semestre I</item>
+        <item>Semestre II</item>
+        <item>Semestre III</item>
+        <item>Semestre IV</item>
+        <item>Semestre V</item>
+        <item>Semestre VI</item>
+    </string-array>
+</resources>

@@ -40,7 +40,10 @@ public class PerfilProfesionalActivity extends AppCompatActivity {
         });
         configurarMensaje(R.id.nav_aprende, R.string.vima_mensaje_aprende_pendiente);
         configurarMensaje(R.id.nav_practica, R.string.vima_mensaje_practica_pendiente);
-        configurarMensaje(R.id.tarjeta_plan_desde_perfil, R.string.vima_mensaje_plan_pendiente);
+        findViewById(R.id.tarjeta_plan_desde_perfil).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, PlanEstudiosActivity.class);
+            startActivity(intencion);
+        });
     }
 
     private void configurarMensaje(int id, int mensajeId) {

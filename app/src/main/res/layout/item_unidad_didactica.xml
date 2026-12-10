@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp" android:background="@drawable/bg_tarjeta_instituto" android:layout_marginBottom="8dp" android:minHeight="70dp">
+    <TextView android:layout_width="36dp" android:layout_height="36dp" android:textColor="@color/vima_carrera_icono" android:textSize="14sp" android:textStyle="bold" android:id="@+id/texto_numero_unidad" android:gravity="center" android:background="@drawable/bg_tarjeta_carrera"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:layout_marginStart="10dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/vima_texto_principal" android:textSize="14sp" android:textStyle="bold" android:id="@+id/texto_nombre_unidad"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="5dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_weight="1" android:gravity="center_vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_carrera" app:tint="@color/vima_aprende_icono" android:importantForAccessibility="no"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="@color/vima_texto_secundario" android:textSize="12sp" android:id="@+id/texto_creditos_unidad" android:layout_weight="1" android:layout_marginStart="4dp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_weight="1" android:gravity="center_vertical" android:layout_marginStart="5dp">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_reloj" app:tint="@color/vima_carrera_icono" android:importantForAccessibility="no"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="@color/vima_texto_secundario" android:textSize="12sp" android:id="@+id/texto_horas_unidad" android:layout_weight="1" android:layout_marginStart="4dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

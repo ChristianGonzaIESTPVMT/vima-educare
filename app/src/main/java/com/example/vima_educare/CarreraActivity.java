@@ -76,8 +76,10 @@ public class CarreraActivity extends AppCompatActivity {
             Intent intencion = new Intent(this, PerfilProfesionalActivity.class);
             startActivity(intencion);
         });
-        configurarMensaje(R.id.tarjeta_plan_estudios, R.string.vima_mensaje_plan_pendiente);
-        configurarMensaje(R.id.tarjeta_modulos_formativos, R.string.vima_mensaje_modulos_pendiente);
+        findViewById(R.id.tarjeta_plan_estudios).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, PlanEstudiosActivity.class);
+            startActivity(intencion);
+        });
     }
 
     private void configurarNavegacion() {
