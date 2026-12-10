@@ -52,7 +52,11 @@ public class MainActivity extends AppCompatActivity {
         configurarBotonTexto(R.id.tarjeta_aprende, R.string.vima_mensaje_aprende_pendiente);
         configurarBotonTexto(R.id.tarjeta_practica, R.string.vima_mensaje_practica_pendiente);
         configurarBotonTexto(R.id.tarjeta_mi_aprendizaje, R.string.vima_mensaje_progreso_pendiente);
-        configurarBotonTexto(R.id.tarjeta_instituto, R.string.vima_mensaje_instituto_pendiente);
+
+        findViewById(R.id.tarjeta_instituto).setOnClickListener(v -> {
+            Intent intencion = new Intent(MainActivity.this, InstitutoActivity.class);
+            startActivity(intencion);
+        });
 
         configurarBotonTexto(R.id.nav_inicio, R.string.vima_nav_inicio);
         configurarBotonTexto(R.id.nav_aprende, R.string.vima_mensaje_aprende_pendiente);

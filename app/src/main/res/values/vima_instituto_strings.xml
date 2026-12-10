@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="vima_inst_banner_etiqueta">NUESTRA INSTITUCIÓN</string>
+    <string name="vima_inst_banner_titulo">Conoce nuestro instituto</string>
+    <string name="vima_inst_banner_descripcion">Conoce el lugar donde comienza tu futuro profesional.</string>
+    <string name="vima_inst_logo_desc">Logo del IESTP Villa María</string>
+    <string name="vima_inst_nombre_completo">Instituto de Educación Superior Tecnológico Público “Villa María”</string>
+    <string name="vima_inst_foto_principal">Vista del campus del IESTP Villa María</string>
+    <string name="vima_inst_foto_pie">Nuestra institución educativa</string>
+    <string name="vima_inst_quienes">¿Quiénes somos?</string>
+    <string name="vima_inst_quienes_desc">Somos una institución pública de educación superior tecnológica ubicada en Villa María del Triunfo, orientada a la formación técnica y al aprendizaje práctico.</string>
+    <string name="vima_inst_identidad">Nuestra identidad</string>
+    <string name="vima_inst_mision">Misión</string>
+    <string name="vima_inst_mision_desc">Formar técnicos en ciencia y tecnología con educación de calidad, impulsando la innovación y el emprendimiento.</string>
+    <string name="vima_inst_vision">Visión</string>
+    <string name="vima_inst_vision_desc">Al 2032, consolidarse como institución estratégica de formación científica y tecnológica, con una oferta de calidad vinculada a las necesidades productivas, la innovación y el emprendimiento.</string>
+    <string name="vima_inst_oferta">Nuestra oferta educativa</string>
+    <string name="vima_inst_oferta_desc">Explora los cuatro programas de estudios del instituto.</string>
+    <string name="vima_inst_ver_programa">Ver programa</string>
+    <string name="vima_inst_ambientes">Conoce nuestros ambientes</string>
+    <string name="vima_inst_admision">¿Quieres estudiar con nosotros?</string>
+    <string name="vima_inst_admision_desc">Consulta las modalidades de ingreso, requisitos y condiciones del proceso de admisión en el portal institucional.</string>
+    <string name="vima_inst_admision_aviso">Confirma el cronograma y los costos de la convocatoria vigente.</string>
+    <string name="vima_inst_admision_boton">Información de admisión</string>
+    <string name="vima_inst_contacto">Contáctanos</string>
+    <string name="vima_inst_pie">IESTP Villa María · VIMA EDUCARE</string>
+    <string name="vima_inst_error_enlace">No se encontró una aplicación para abrir este enlace.</string>
+    <string name="vima_inst_regresar">Inicio</string>
+    <string name="vima_inst_computacion">Computación e Informática</string>
+    <string name="vima_inst_computacion_desc">Desarrollo de aplicaciones, soporte informático, redes y sistemas.</string>
+    <string name="vima_inst_computacion_url" translatable="false" formatted="false">https://www.iestpvillamaria.edu.pe/programas/computacion-e-informatica</string>
+    <string name="vima_inst_cosmetica">Cosmética Dermatológica</string>
+    <string name="vima_inst_cosmetica_desc">Cuidado estético de la piel, cabello y bienestar.</string>
+    <string name="vima_inst_cosmetica_url" translatable="false" formatted="false">https://iestpvillamaria.edu.pe/programas/cosmetica-dermatologica</string>
+    <string name="vima_inst_enfermeria">Enfermería Técnica</string>
+    <string name="vima_inst_enfermeria_desc">Cuidado de pacientes, promoción de la salud y apoyo asistencial.</string>
+    <string name="vima_inst_enfermeria_url" translatable="false" formatted="false">https://www.iestpvillamaria.edu.pe/programas/enfermeria-tecnica</string>
+    <string name="vima_inst_industrias">Industrias Alimentarias</string>
+    <string name="vima_inst_industrias_desc">Procesamiento, conservación y control de calidad de alimentos.</string>
+    <string name="vima_inst_industrias_url" translatable="false" formatted="false">https://iestpvillamaria.edu.pe/programas/industrias-alimentarias</string>
+    <string name="vima_inst_ubicacion">Ubicación</string>
+    <string name="vima_inst_ubicacion_desc">Av. Prolongación Villa María N.° 492, 2da zona Villa Jardín, Villa María del Triunfo, Lima</string>
+    <string name="vima_inst_ubicacion_url" translatable="false" formatted="false">https://www.google.com/maps/search/?api=1&amp;query=IESTP%20Villa%20Mar%C3%ADa%2C%20Av.%20Prolongaci%C3%B3n%20Villa%20Mar%C3%ADa%20492%2C%20Villa%20Mar%C3%ADa%20del%20Triunfo%2C%20Lima%2C%20Per%C3%BA</string>
+    <string name="vima_inst_web">Página web</string>
+    <string name="vima_inst_web_desc">iestpvillamaria.edu.pe</string>
+    <string name="vima_inst_web_url" translatable="false" formatted="false">https://iestpvillamaria.edu.pe/</string>
+    <string name="vima_inst_facebook">Facebook</string>
+    <string name="vima_inst_facebook_desc">IESTP Villa María</string>
+    <string name="vima_inst_facebook_url" translatable="false" formatted="false">https://www.facebook.com/iestpvillamariaoficialperu</string>
+    <string name="vima_inst_telefono">Teléfono</string>
+    <string name="vima_inst_telefono_desc">(01) 680 4101</string>
+    <string name="vima_inst_telefono_url" translatable="false" formatted="false">tel:+5116804101</string>
+    <string name="vima_inst_correo">Correo institucional</string>
+    <string name="vima_inst_correo_desc">mesadepartes@virtual.iestpvillamaria.edu.pe</string>
+    <string name="vima_inst_correo_url" translatable="false" formatted="false">mailto:mesadepartes@virtual.iestpvillamaria.edu.pe</string>
+    <string name="vima_inst_admision_url" translatable="false" formatted="false">https://www.iestpvillamaria.edu.pe/admision/admision_</string>
+    <string name="vima_inst_aula">Aulas</string>
+    <string name="vima_inst_auditorio">Auditorio y charlas</string>
+    <string name="vima_inst_actividad">Actividades</string>
+    <string name="vima_inst_laboratorio">Laboratorios</string>
+</resources>
