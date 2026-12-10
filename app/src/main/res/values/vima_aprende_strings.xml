@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <string name="vima_apr_banner_etiqueta">FORTALECE TUS CONOCIMIENTOS</string>
+  <string name="vima_apr_banner_titulo">¡Vamos a aprender!</string>
+  <string name="vima_apr_banner_descripcion">Descubre nuevos conocimientos y desarrolla tus competencias en Enfermería.</string>
+  <string name="vima_apr_banner_imagen">Ilustración de una estudiante de Enfermería leyendo un libro</string>
+  <string name="vima_apr_espacio_titulo">Tu espacio de aprendizaje</string>
+  <string name="vima_apr_espacio_desc">Explora los contenidos educativos a tu propio ritmo.</string>
+  <string name="vima_apr_catalogo_titulo">Catálogo de competencias</string>
+  <string name="vima_apr_catalogo_desc">Conoce las capacidades de tu formación profesional.</string>
+  <string name="vima_apr_catalogo_foto">Estudiantes realizando actividades formativas de Enfermería</string>
+  <string name="vima_apr_catalogo_modulos">3 módulos</string>
+  <string name="vima_apr_catalogo_competencias">20 competencias</string>
+  <string name="vima_apr_catalogo_boton">Explorar competencias</string>
+  <string name="vima_apr_cuidados_titulo">Cuidados básicos de Enfermería</string>
+  <string name="vima_apr_cuidados_desc">Aprende los fundamentos esenciales del cuidado de la salud.</string>
+  <string name="vima_apr_cuidados_foto">Instrumentos y materiales de Enfermería</string>
+  <string name="vima_apr_signos">Signos vitales</string>
+  <string name="vima_apr_instrumental">Instrumental médico</string>
+  <string name="vima_apr_diccionario">Diccionario de Enfermería</string>
+  <string name="vima_apr_cuidados_boton">Comenzar a aprender</string>
+  <string name="vima_apr_ritmo_titulo">Aprende a tu ritmo</string>
+  <string name="vima_apr_ritmo_desc">Consulta los contenidos cuando quieras, incluso sin conexión a Internet.</string>
+  <string name="vima_apr_pie">IESTP Villa María · Enfermería Técnica</string>
+  <string name="vima_apr_catalogo_pendiente">El Catálogo de competencias estará disponible en el siguiente bloque.</string>
+  <string name="vima_apr_cuidados_pendiente">Cuidados básicos de Enfermería estará disponible en un siguiente bloque.</string>
+</resources>

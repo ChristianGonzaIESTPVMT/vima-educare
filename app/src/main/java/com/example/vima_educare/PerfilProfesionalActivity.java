@@ -38,7 +38,11 @@ public class PerfilProfesionalActivity extends AppCompatActivity {
             startActivity(intencion);
             finish();
         });
-        configurarMensaje(R.id.nav_aprende, R.string.vima_mensaje_aprende_pendiente);
+        findViewById(R.id.nav_aprende).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, AprendeActivity.class);
+            intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            startActivity(intencion);
+        });
         configurarMensaje(R.id.nav_practica, R.string.vima_mensaje_practica_pendiente);
         findViewById(R.id.tarjeta_plan_desde_perfil).setOnClickListener(v -> {
             Intent intencion = new Intent(this, PlanEstudiosActivity.class);
