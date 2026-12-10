@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_cat_banner_etiqueta">DESARROLLA TUS CAPACIDADES</string>
+    <string name="vima_cat_banner_titulo">Catálogo de competencias</string>
+    <string name="vima_cat_banner_descripcion">Descubre las habilidades que desarrollarás durante tu formación profesional.</string>
+    <string name="vima_cat_banner_imagen">Ilustración de portapapeles, birrete y estetoscopio</string>
+    <string name="vima_cat_formacion_titulo">Tu formación profesional</string>
+    <string name="vima_cat_formacion_desc">Explora las competencias de los tres módulos de Enfermería Técnica.</string>
+    <string name="vima_cat_tres">3</string>
+    <string name="vima_cat_veinte">20</string>
+    <string name="vima_cat_modulos">Módulos</string>
+    <string name="vima_cat_competencias">Competencias</string>
+    <string name="vima_cat_explora">Explora los módulos</string>
+    <string name="vima_cat_boton">Explorar competencias</string>
+    <string name="vima_cat_pendiente">El listado de competencias estará disponible en el siguiente bloque.</string>
+    <string name="vima_cat_mp01">MÓDULO PROFESIONAL 01</string>
+    <string name="vima_cat_mp02">MÓDULO PROFESIONAL 02</string>
+    <string name="vima_cat_mp03">MÓDULO PROFESIONAL 03</string>
+    <string name="vima_cat_mp01_desc">Promoción de la salud, prevención de enfermedades y atención comunitaria.</string>
+    <string name="vima_cat_mp02_desc">Cuidados básicos, atención hospitalaria y apoyo en procedimientos asistenciales.</string>
+    <string name="vima_cat_mp03_desc">Atención a personas en diferentes etapas de vida y áreas especializadas de salud.</string>
+    <string name="vima_cat_mp01_foto">Atención primaria y comunitaria</string>
+    <string name="vima_cat_mp02_foto">Atención asistencial hospitalaria</string>
+    <string name="vima_cat_mp03_foto">Atención especializada de Enfermería</string>
+    <string name="vima_cat_mp01_cantidad">4 competencias</string>
+    <string name="vima_cat_mp02_cantidad">8 competencias</string>
+    <string name="vima_cat_mp03_cantidad">8 competencias</string>
+    <string name="vima_cat_mp01_semestres">Semestres I y II</string>
+    <string name="vima_cat_mp02_semestres">Semestres III y IV</string>
+    <string name="vima_cat_mp03_semestres">Semestres V y VI</string>
+</resources>
