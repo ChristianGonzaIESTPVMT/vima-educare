@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="5dp" android:paddingBottom="5dp" android:clipChildren="false" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/bg_tarjeta_instituto" android:padding="12dp" android:gravity="center_vertical" android:minHeight="84dp" android:clipToOutline="true">
+        <FrameLayout android:layout_width="44dp" android:layout_height="44dp" android:id="@+id/circulo_competencia" android:background="@drawable/bg_circulo_carrera">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_aprende" app:tint="@color/vima_carrera_icono" android:importantForAccessibility="no" android:layout_gravity="center" android:id="@+id/icono_competencia" />
+        </FrameLayout>
+        <View android:layout_width="2dp" android:layout_height="38dp" android:id="@+id/separador_competencia" android:background="@color/vima_carrera_circulo" android:layout_marginStart="10dp" android:layout_marginEnd="10dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/vima_carrera_icono" android:id="@+id/texto_numero_competencia" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="15sp" android:textColor="@color/vima_texto_principal" android:layout_marginTop="3dp" android:id="@+id/texto_nombre_competencia" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="@color/vima_texto_secundario" android:layout_marginTop="3dp" android:text="@string/vima_comp_ver" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_flecha_derecha" app:tint="@color/vima_carrera_icono" android:importantForAccessibility="no" android:layout_marginStart="8dp" android:id="@+id/flecha_competencia" />
+    </LinearLayout>
+</LinearLayout>

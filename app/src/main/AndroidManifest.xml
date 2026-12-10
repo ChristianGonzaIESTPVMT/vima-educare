@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
     <application android:allowBackup="true" android:dataExtractionRules="@xml/data_extraction_rules" android:fullBackupContent="@xml/backup_rules" android:icon="@mipmap/ic_launcher" android:label="@string/vima_nombre_app" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/Tema.Vima_educare" tools:targetApi="31">
+        <activity android:name=".DetalleCompetenciaActivity" android:exported="false" />
+        <activity android:name=".ListadoCompetenciasActivity" android:exported="false" />
         <activity android:name=".CatalogoCompetenciasActivity" android:exported="false" />
         <activity android:name=".AprendeActivity" android:exported="false" />
         <activity android:name=".InstitutoActivity" android:exported="false" />

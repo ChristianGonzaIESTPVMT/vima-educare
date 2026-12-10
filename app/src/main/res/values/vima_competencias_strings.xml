@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_comp_listado_titulo">Competencias del módulo</string>
+    <string name="vima_comp_listado_desc">Selecciona una competencia para conocer sus capacidades y aplicaciones.</string>
+    <string name="vima_comp_ver">Ver competencia</string>
+    <string name="vima_comp_numero">COMPETENCIA %1$02d</string>
+    <string name="vima_comp_regresar_listado">Competencias del módulo</string>
+    <string name="vima_comp_descripcion">Descripción</string>
+    <string name="vima_comp_capacidades">Conocimientos y capacidades</string>
+    <string name="vima_comp_aplicacion">Aplicación profesional</string>
+    <string name="vima_comp_unidades">Unidades didácticas relacionadas</string>
+    <string name="vima_comp_recordar">Para recordar</string>
+    <string name="vima_comp_aviso">Contenido educativo propuesto. No constituye una competencia curricular oficial ni sustituye la formación supervisada.</string>
+    <string name="vima_comp_error">No se encontró la competencia o el módulo solicitado.</string>
+</resources>

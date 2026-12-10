@@ -31,10 +31,17 @@ public class CatalogoCompetenciasActivity extends AppCompatActivity {
     }
 
     private void configurarAccesos() {
-        // Accesos provisionales hasta implementar el listado reutilizable.
-        configurarMensaje(R.id.tarjeta_mp01, R.string.vima_cat_pendiente);
-        configurarMensaje(R.id.tarjeta_mp02, R.string.vima_cat_pendiente);
-        configurarMensaje(R.id.tarjeta_mp03, R.string.vima_cat_pendiente);
+        configurarModulo(R.id.tarjeta_mp01, 0);
+        configurarModulo(R.id.tarjeta_mp02, 1);
+        configurarModulo(R.id.tarjeta_mp03, 2);
+    }
+
+    private void configurarModulo(int id, int modulo) {
+        findViewById(id).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, ListadoCompetenciasActivity.class);
+            intencion.putExtra(DatosCompetencias.EXTRA_MODULO, modulo);
+            startActivity(intencion);
+        });
     }
 
     private void configurarNavegacion() {

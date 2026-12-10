@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="5dp" android:paddingBottom="5dp" android:clipChildren="false" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:id="@+id/boton_regresar_catalogo" android:gravity="center_vertical" android:minHeight="48dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground" android:layout_marginBottom="6dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_flecha_derecha" app:tint="@color/vima_turquesa_oscuro" android:importantForAccessibility="no" android:rotation="180" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vima_apr_catalogo_titulo" android:textSize="14sp" android:textColor="@color/vima_turquesa_oscuro" android:layout_marginStart="8dp" android:textStyle="bold" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/tarjeta_resumen_modulo" android:background="@drawable/bg_tarjeta_carrera" android:clipToOutline="true">
+        <ImageView android:layout_width="match_parent" android:layout_height="132dp" android:id="@+id/foto_modulo_listado" android:scaleType="centerCrop" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="@color/vima_carrera_icono" android:id="@+id/texto_etiqueta_modulo" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:textColor="@color/vima_texto_principal" android:layout_marginTop="5dp" android:id="@+id/texto_nombre_modulo" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="@color/vima_texto_secundario" android:layout_marginTop="6dp" android:lineSpacingExtra="2dp" android:id="@+id/texto_descripcion_modulo" />
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:id="@+id/separador_modulo" android:background="@color/vima_carrera_circulo" android:layout_marginTop="12dp" android:layout_marginBottom="10dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_aprende" app:tint="@color/vima_carrera_icono" android:importantForAccessibility="no" android:id="@+id/icono_cantidad_modulo" />
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="@color/vima_carrera_icono" android:layout_weight="1" android:layout_marginStart="5dp" android:id="@+id/texto_cantidad_modulo" android:textStyle="bold" />
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_calendario_carrera" app:tint="@color/vima_carrera_icono" android:importantForAccessibility="no" android:id="@+id/icono_semestres_modulo" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="@color/vima_carrera_icono" android:layout_marginStart="5dp" android:id="@+id/texto_semestres_modulo" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:textColor="@color/vima_texto_principal" android:layout_marginTop="18dp" android:text="@string/vima_comp_listado_titulo" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="@color/vima_texto_secundario" android:layout_marginTop="5dp" android:layout_marginBottom="5dp" android:text="@string/vima_comp_listado_desc" />
+</LinearLayout>
