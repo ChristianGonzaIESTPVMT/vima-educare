@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vima_perfil_regresar">Nuestra carrera</string>
+    <string name="vima_perfil_banner_etiqueta">TU FUTURO PROFESIONAL</string>
+    <string name="vima_perfil_banner_titulo">Perfil profesional</string>
+    <string name="vima_perfil_banner_descripcion">Descubre las capacidades y oportunidades de tu profesión.</string>
+    <string name="vima_perfil_banner_imagen">Ilustración de una profesional técnica en Enfermería</string>
+    <string name="vima_perfil_egreso_titulo">Perfil de egreso</string>
+    <string name="vima_perfil_egreso_descripcion">El profesional técnico en Enfermería participa en el cuidado de las personas y en actividades de promoción, prevención y apoyo asistencial, en coordinación con el equipo de salud.</string>
+    <string name="vima_perfil_foto_descripcion">Atención y cuidado de un paciente en un entorno de salud</string>
+    <string name="vima_perfil_capacidades_titulo">Capacidades profesionales</string>
+    <string name="vima_perfil_campo_titulo">¿Dónde podrás trabajar?</string>
+    <string name="vima_perfil_cualidades_titulo">Cualidades profesionales</string>
+    <string name="vima_perfil_plan_descripcion">Descubre cómo se organiza tu formación.</string>
+    <string name="vima_perfil_pie">IESTP Villa María · Enfermería Técnica</string>
+    <string name="vima_perfil_cap_cuidados">Cuidados de enfermería</string>
+    <string name="vima_perfil_cap_cuidados_desc">Participar en la atención básica del paciente.</string>
+    <string name="vima_perfil_cap_promocion">Promoción y prevención</string>
+    <string name="vima_perfil_cap_promocion_desc">Apoyar actividades orientadas al bienestar.</string>
+    <string name="vima_perfil_cap_procedimientos">Procedimientos técnicos</string>
+    <string name="vima_perfil_cap_procedimientos_desc">Colaborar en actividades asistenciales.</string>
+    <string name="vima_perfil_cap_bioseguridad">Bioseguridad</string>
+    <string name="vima_perfil_cap_bioseguridad_desc">Aplicar medidas de prevención de riesgos.</string>
+    <string name="vima_perfil_cap_comunicacion">Comunicación</string>
+    <string name="vima_perfil_cap_comunicacion_desc">Brindar orientación y trato humano.</string>
+    <string name="vima_perfil_campo_hospital">Hospitales</string>
+    <string name="vima_perfil_foto_hospital">Fotografía de referencia: hospitales</string>
+    <string name="vima_perfil_campo_centro_salud">Centros de salud</string>
+    <string name="vima_perfil_foto_centro_salud">Fotografía de referencia: centros de salud</string>
+    <string name="vima_perfil_campo_clinica">Clínicas</string>
+    <string name="vima_perfil_foto_clinica">Fotografía de referencia: clínicas</string>
+    <string name="vima_perfil_campo_comunitario">Servicios comunitarios</string>
+    <string name="vima_perfil_foto_comunitario">Fotografía de referencia: servicios comunitarios</string>
+    <string name="vima_perfil_cualidad_empatia">Empatía</string>
+    <string name="vima_perfil_cualidad_responsabilidad">Responsabilidad</string>
+    <string name="vima_perfil_cualidad_vocacion">Vocación de servicio</string>
+    <string name="vima_perfil_cualidad_equipo">Trabajo en equipo</string>
+    <string name="vima_perfil_cualidad_comunicacion">Comunicación</string>
+    <string name="vima_perfil_cualidad_etica">Ética profesional</string>
+</resources>

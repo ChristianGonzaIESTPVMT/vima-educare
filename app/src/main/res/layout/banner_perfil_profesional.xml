@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/banner_perfil_profesional" android:layout_width="match_parent" android:layout_height="144dp" android:background="@drawable/bg_banner_principal" android:clipToOutline="true" android:clipChildren="true" android:clipToPadding="true">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fondo_banner_principal" android:scaleType="centerCrop" android:scaleX="1.25" android:scaleY="1.25" android:contentDescription="@null" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="8dp" android:paddingTop="10dp" android:paddingBottom="10dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1.5" android:gravity="center_vertical" android:paddingEnd="4dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_perfil_banner_etiqueta" android:textColor="@color/vima_texto_claro" android:textSize="9sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_perfil_banner_titulo" android:textColor="@color/vima_texto_claro" android:textSize="20sp" android:textStyle="bold" android:layout_marginTop="5dp" android:includeFontPadding="false" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_perfil_banner_descripcion" android:textColor="@color/vima_texto_claro" android:textSize="12sp" android:layout_marginTop="5dp" android:lineSpacingExtra="1dp" />
+        </LinearLayout>
+        <ImageView android:id="@+id/imagen_perfil_banner" android:layout_width="0dp" android:layout_height="124dp" android:layout_weight="1" android:src="@drawable/enfermera_perfil_banner" android:scaleType="fitCenter" android:contentDescription="@string/vima_perfil_banner_imagen" />
+    </LinearLayout>
+</FrameLayout>
