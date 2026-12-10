@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/banner_carrera"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/vima_altura_banner_carrera"
+    android:clipChildren="true"
+    android:clipToPadding="true">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fondo_banner_principal"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:paddingEnd="6dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/vima_carrera_banner_titulo"
+                android:textColor="@color/vima_texto_claro"
+                android:textSize="@dimen/vima_titulo_banner_carrera"
+                android:textStyle="bold"
+                android:lineSpacingExtra="1dp"
+                android:maxLines="2"
+                android:includeFontPadding="false" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/vima_carrera_banner_descripcion"
+                android:textColor="@color/vima_texto_claro"
+                android:textSize="@dimen/vima_descripcion_banner_carrera"
+                android:lineSpacingExtra="2dp"
+                android:maxLines="4" />
+
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="@dimen/vima_ancho_estudiantes_banner"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/imagen_estudiantes_carrera"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="bottom|end"
+                android:src="@drawable/estudiantes_enfermeria_banner"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/vima_carrera_imagen_estudiantes_desc" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

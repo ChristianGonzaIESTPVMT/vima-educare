@@ -20,19 +20,41 @@
     <dimen name="vima_texto_logo">21sp</dimen>
     <dimen name="vima_texto_subtitulo">13sp</dimen>
 
-    <!-- BANNER -->
+    <!-- BANNER INICIO -->
     <dimen name="vima_altura_banner">196dp</dimen>
     <dimen name="vima_ancho_enfermera">128dp</dimen>
     <dimen name="vima_titulo_banner">24sp</dimen>
     <dimen name="vima_descripcion_banner">14sp</dimen>
     <dimen name="vima_etiqueta_banner">11sp</dimen>
 
-    <!-- TARJETAS -->
+    <!-- BANNER CARRERA -->
+    <dimen name="vima_altura_banner_carrera">184dp</dimen>
+    <dimen name="vima_ancho_estudiantes_banner">176dp</dimen>
+    <dimen name="vima_titulo_banner_carrera">19sp</dimen>
+    <dimen name="vima_descripcion_banner_carrera">12sp</dimen>
+
+    <!-- TARJETAS INICIO -->
     <dimen name="vima_altura_tarjeta">132dp</dimen>
     <dimen name="vima_padding_tarjeta">14dp</dimen>
     <dimen name="vima_tamano_circulo">52dp</dimen>
     <dimen name="vima_texto_titulo_tarjeta">18sp</dimen>
     <dimen name="vima_texto_descripcion_tarjeta">13sp</dimen>
+
+    <!-- ESTADÍSTICAS CARRERA -->
+    <dimen name="vima_altura_tarjeta_estadistica">86dp</dimen>
+    <dimen name="vima_tamano_circulo_estadistica">48dp</dimen>
+    <dimen name="vima_icono_estadistica">28dp</dimen>
+    <dimen name="vima_altura_separador_estadistica">44dp</dimen>
+    <dimen name="vima_texto_numero_estadistica">25sp</dimen>
+    <dimen name="vima_texto_etiqueta_estadistica">13sp</dimen>
+
+    <!-- INFORMACIÓN CARRERA -->
+    <dimen name="vima_tamano_circulo_informacion">62dp</dimen>
+    <dimen name="vima_icono_informacion">34dp</dimen>
+    <dimen name="vima_altura_separador_informacion">70dp</dimen>
+    <dimen name="vima_texto_titulo_informacion">18sp</dimen>
+    <dimen name="vima_texto_descripcion_informacion">14sp</dimen>
+    <dimen name="vima_texto_modulo">13sp</dimen>
 
     <!-- INSTITUCIÓN -->
     <dimen name="vima_logo_instituto">76dp</dimen>

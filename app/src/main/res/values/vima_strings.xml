@@ -5,17 +5,43 @@
     <string name="vima_nombre_app">VIMA EDUCARE</string>
     <string name="vima_subtitulo_app">Enfermería Técnica</string>
 
-    <!-- BANNER -->
+    <!-- BANNER INICIO -->
     <string name="vima_banner_etiqueta">TU ESPACIO DE APRENDIZAJE</string>
     <string name="vima_banner_titulo">¡Explora y aprende!</string>
     <string name="vima_banner_descripcion">Descubre la carrera y fortalece tus conocimientos.</string>
 
-    <!-- SECCIÓN PRINCIPAL -->
+    <!-- INICIO -->
     <string name="vima_inicio_pregunta">¿Qué deseas hacer?</string>
 
     <!-- CARRERA -->
     <string name="vima_carrera_titulo">Carrera</string>
     <string name="vima_carrera_descripcion">Conoce nuestra formación</string>
+    <string name="vima_carrera_banner_titulo">Conoce la carrera</string>
+    <string name="vima_carrera_banner_descripcion">Descubre la formación, los módulos y el perfil profesional de Enfermería Técnica.</string>
+    <string name="vima_carrera_imagen_estudiantes_desc">Estudiantes de Enfermería Técnica</string>
+
+    <string name="vima_carrera_numero_semestres">6</string>
+    <string name="vima_carrera_texto_semestres">semestres</string>
+
+    <string name="vima_carrera_numero_modulos">3</string>
+    <string name="vima_carrera_texto_modulos">módulos</string>
+
+    <string name="vima_carrera_numero_unidades">24</string>
+    <string name="vima_carrera_texto_unidades">unidades</string>
+
+    <string name="vima_carrera_numero_creditos">134</string>
+    <string name="vima_carrera_texto_creditos">créditos</string>
+
+    <string name="vima_carrera_info_titulo">Información académica</string>
+    <string name="vima_carrera_info_descripcion">Programa técnico profesional orientado al cuidado integral de la salud, con formación teórica y práctica.</string>
+
+    <string name="vima_carrera_perfil_titulo">Perfil de egreso</string>
+    <string name="vima_carrera_perfil_descripcion">El egresado participa en la atención básica, promoción de la salud y apoyo en procedimientos asistenciales, con enfoque humano y seguro.</string>
+
+    <string name="vima_carrera_modulos_titulo">Módulos formativos</string>
+    <string name="vima_carrera_modulo_01">Atención Primaria en Salud</string>
+    <string name="vima_carrera_modulo_02">Servicios Técnicos de Enfermería Asistencial</string>
+    <string name="vima_carrera_modulo_03">Servicios Técnicos de Enfermería Especializada</string>
 
     <!-- APRENDE -->
     <string name="vima_aprende_titulo">Aprende</string>
@@ -34,10 +60,16 @@
     <string name="vima_instituto_nombre">IESTP Villa María</string>
     <string name="vima_instituto_boton">Descubrir más</string>
 
-    <!-- BARRA INFERIOR -->
+    <!-- NAVEGACIÓN -->
     <string name="vima_nav_inicio">Inicio</string>
     <string name="vima_nav_carrera">Carrera</string>
     <string name="vima_nav_aprende">Aprende</string>
     <string name="vima_nav_practica">Practica</string>
+
+    <!-- MENSAJES PROVISIONALES -->
+    <string name="vima_mensaje_aprende_pendiente">El módulo Aprende estará disponible en una siguiente fase.</string>
+    <string name="vima_mensaje_practica_pendiente">El módulo Practica estará disponible en una siguiente fase.</string>
+    <string name="vima_mensaje_progreso_pendiente">La sección Mi aprendizaje estará disponible en una siguiente fase.</string>
+    <string name="vima_mensaje_instituto_pendiente">La sección del instituto estará disponible en una siguiente fase.</string>
 
 </resources>

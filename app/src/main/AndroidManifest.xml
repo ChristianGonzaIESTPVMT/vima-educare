@@ -10,16 +10,23 @@
         android:label="@string/vima_nombre_app"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Tema.Vima_educare">
+        android:theme="@style/Tema.Vima_educare"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".CarreraActivity"
+            android:exported="false" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
         </activity>
     </application>
 
