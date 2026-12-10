@@ -16,10 +16,60 @@
     <!-- CARRERA -->
     <string name="vima_carrera_titulo">Carrera</string>
     <string name="vima_carrera_descripcion">Conoce nuestra formación</string>
-    <string name="vima_carrera_banner_titulo">Conoce la carrera</string>
-    <string name="vima_carrera_banner_descripcion">Descubre la formación, los módulos y el perfil profesional de Enfermería Técnica.</string>
-    <string name="vima_carrera_imagen_estudiantes_desc">Estudiantes de Enfermería Técnica</string>
 
+    <!-- BANNER CARRERA -->
+    <string name="vima_carrera_banner_etiqueta">DESCUBRE TU VOCACIÓN</string>
+    <string name="vima_carrera_banner_titulo">Nuestra carrera</string>
+    <string name="vima_carrera_banner_descripcion">Conoce la formación y descubre tu futuro en Enfermería Técnica.</string>
+    <string name="vima_carrera_imagen_estudiantes_desc">Ilustración de estudiantes de Enfermería Técnica</string>
+
+    <!-- PRESENTACIÓN DE LA CARRERA -->
+    <string name="vima_carrera_presentacion_titulo">Enfermería Técnica</string>
+    <string name="vima_carrera_presentacion_descripcion">Una carrera dedicada al cuidado de las personas y a la promoción de la salud.</string>
+
+    <!-- FOTOGRAFÍA -->
+    <string name="vima_carrera_foto_descripcion">Estudiantes de Enfermería Técnica realizando actividades prácticas</string>
+    <string name="vima_carrera_foto_pie">Formación práctica en Enfermería Técnica</string>
+
+    <!-- ACERCA DE LA CARRERA -->
+    <string name="vima_carrera_acerca_titulo">¿De qué trata la carrera?</string>
+    <string name="vima_carrera_acerca_descripcion">Descubre en qué consiste la formación en Enfermería Técnica y su importancia para la sociedad.</string>
+
+    <string name="vima_carrera_acerca_contenido">Enfermería Técnica es una carrera orientada al cuidado de las personas, la promoción de la salud y la prevención de enfermedades.\n\nDurante su formación, los estudiantes desarrollan conocimientos y habilidades para participar en actividades asistenciales y comunitarias, respetando las normas de bioseguridad y trabajando en coordinación con el equipo de salud.\n\nSu importancia radica en contribuir al bienestar de las personas mediante una atención responsable, segura y humana.</string>
+
+    <string name="vima_carrera_leer_presentacion">Leer presentación</string>
+    <string name="vima_carrera_ocultar_presentacion">Mostrar menos</string>
+
+    <!-- MOTIVOS PARA ESTUDIAR -->
+    <string name="vima_carrera_motivos_titulo">¿Por qué estudiarla?</string>
+
+    <string name="vima_carrera_vocacion_titulo">Vocación de servicio</string>
+    <string name="vima_carrera_vocacion_descripcion">Contribuye al bienestar de las personas.</string>
+
+    <string name="vima_carrera_formacion_titulo">Formación técnica</string>
+    <string name="vima_carrera_formacion_descripcion">Desarrolla conocimientos y habilidades.</string>
+
+    <string name="vima_carrera_atencion_titulo">Servicio a las personas</string>
+    <string name="vima_carrera_atencion_descripcion">Participa en el cuidado y orientación del paciente.</string>
+
+    <string name="vima_carrera_practico_titulo">Aprendizaje práctico</string>
+    <string name="vima_carrera_practico_descripcion">Fortalece tus habilidades mediante la práctica.</string>
+
+    <!-- ACCESOS COMPLEMENTARIOS -->
+    <string name="vima_carrera_descubrir_titulo">Continúa descubriendo</string>
+
+    <string name="vima_carrera_acceso_perfil">Perfil profesional</string>
+    <string name="vima_carrera_acceso_perfil_desc">Conoce las capacidades del egresado.</string>
+
+    <string name="vima_carrera_acceso_plan">Plan de estudios</string>
+    <string name="vima_carrera_acceso_plan_desc">Explora los seis semestres.</string>
+
+    <string name="vima_carrera_acceso_modulos">Módulos formativos</string>
+    <string name="vima_carrera_acceso_modulos_desc">Conoce la organización formativa.</string>
+
+    <string name="vima_carrera_pie">IESTP Villa María · Enfermería Técnica</string>
+
+    <!-- DATOS ACADÉMICOS PARA PANTALLAS COMPLEMENTARIAS -->
     <string name="vima_carrera_numero_semestres">6</string>
     <string name="vima_carrera_texto_semestres">semestres</string>
 
@@ -71,5 +121,9 @@
     <string name="vima_mensaje_practica_pendiente">El módulo Practica estará disponible en una siguiente fase.</string>
     <string name="vima_mensaje_progreso_pendiente">La sección Mi aprendizaje estará disponible en una siguiente fase.</string>
     <string name="vima_mensaje_instituto_pendiente">La sección del instituto estará disponible en una siguiente fase.</string>
+
+    <string name="vima_mensaje_perfil_pendiente">Próximamente: Perfil profesional.</string>
+    <string name="vima_mensaje_plan_pendiente">Próximamente: Plan de estudios.</string>
+    <string name="vima_mensaje_modulos_pendiente">Próximamente: Módulos formativos.</string>
 
 </resources>

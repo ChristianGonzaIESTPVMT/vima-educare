@@ -8,10 +8,7 @@
     android:orientation="vertical"
     android:background="@color/vima_fondo">
 
-    <!-- ===================================== -->
-    <!-- CABECERA DE VIMA EDUCARE              -->
-    <!-- ===================================== -->
-
+    <!-- CABECERA DE VIMA EDUCARE -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -53,14 +50,9 @@
                 android:textSize="@dimen/vima_texto_subtitulo"/>
 
         </LinearLayout>
-
     </LinearLayout>
 
-
-    <!-- ===================================== -->
-    <!-- CONTENIDO PRINCIPAL                   -->
-    <!-- ===================================== -->
-
+    <!-- CONTENIDO PRINCIPAL -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -73,75 +65,92 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
+            android:clipChildren="false"
+            android:clipToPadding="false"
             android:paddingStart="18dp"
             android:paddingEnd="18dp"
             android:paddingTop="5dp"
             android:paddingBottom="20dp">
-
-
-            <!-- ================================= -->
-            <!-- BANNER DE BIENVENIDA              -->
-            <!-- ================================= -->
 
             <include
                 layout="@layout/banner_inicio"
                 android:layout_width="match_parent"
                 android:layout_height="@dimen/vima_altura_banner"/>
 
-
-            <!-- ================================= -->
-            <!-- TITULO DE LAS TARJETAS            -->
-            <!-- ================================= -->
-
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="22dp"
-                android:layout_marginBottom="13dp"
+                android:layout_marginBottom="9dp"
                 android:text="@string/vima_inicio_pregunta"
                 android:textColor="@color/vima_texto_principal"
                 android:textSize="@dimen/vima_titulo_seccion"
                 android:textStyle="bold"/>
 
-
-            <!-- ================================= -->
-            <!-- PRIMERA FILA DE TARJETAS          -->
-            <!-- ================================= -->
-
+            <!-- PRIMERA FILA DE TARJETAS -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal">
+                android:orientation="horizontal"
+                android:baselineAligned="false"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp">
 
                 <!-- TARJETA CARRERA -->
-
                 <LinearLayout
                     android:id="@+id/tarjeta_carrera"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="match_parent"
                     android:layout_weight="1"
                     android:minHeight="154dp"
                     android:layout_marginEnd="6dp"
                     android:orientation="vertical"
                     android:padding="@dimen/vima_padding_tarjeta"
                     android:background="@drawable/bg_tarjeta_carrera"
-                    android:elevation="2dp"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:clipToOutline="true"
+                    android:elevation="3dp"
                     android:clickable="true"
                     android:focusable="true">
 
-                    <FrameLayout
-                        android:layout_width="@dimen/vima_tamano_circulo"
-                        android:layout_height="@dimen/vima_tamano_circulo"
-                        android:background="@drawable/bg_circulo_carrera">
+                    <!-- ICONO Y FLECHA DE ACCESO -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/vima_tamano_circulo"
+                            android:layout_height="@dimen/vima_tamano_circulo"
+                            android:background="@drawable/bg_circulo_carrera">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:layout_width="27dp"
+                                android:layout_height="27dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_carrera"
+                                android:importantForAccessibility="no"
+                                app:tint="@color/vima_carrera_icono"/>
+
+                        </FrameLayout>
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1"
+                            android:importantForAccessibility="no"/>
 
                         <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="27dp"
-                            android:layout_height="27dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_carrera"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_flecha_derecha"
+                            android:importantForAccessibility="no"
                             app:tint="@color/vima_carrera_icono"/>
 
-                    </FrameLayout>
+                    </LinearLayout>
 
                     <TextView
                         android:layout_width="match_parent"
@@ -158,41 +167,63 @@
                         android:layout_marginTop="3dp"
                         android:text="@string/vima_carrera_descripcion"
                         android:textColor="@color/vima_texto_secundario"
-                        android:textSize="@dimen/vima_texto_descripcion_tarjeta"
-                        android:maxLines="2"/>
+                        android:textSize="@dimen/vima_texto_descripcion_tarjeta"/>
 
                 </LinearLayout>
 
-
                 <!-- TARJETA APRENDE -->
-
                 <LinearLayout
                     android:id="@+id/tarjeta_aprende"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="match_parent"
                     android:layout_weight="1"
                     android:minHeight="154dp"
                     android:layout_marginStart="6dp"
                     android:orientation="vertical"
                     android:padding="@dimen/vima_padding_tarjeta"
                     android:background="@drawable/bg_tarjeta_aprende"
-                    android:elevation="2dp"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:clipToOutline="true"
+                    android:elevation="3dp"
                     android:clickable="true"
                     android:focusable="true">
 
-                    <FrameLayout
-                        android:layout_width="@dimen/vima_tamano_circulo"
-                        android:layout_height="@dimen/vima_tamano_circulo"
-                        android:background="@drawable/bg_circulo_aprende">
+                    <!-- ICONO Y FLECHA DE ACCESO -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/vima_tamano_circulo"
+                            android:layout_height="@dimen/vima_tamano_circulo"
+                            android:background="@drawable/bg_circulo_aprende">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:layout_width="27dp"
+                                android:layout_height="27dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_aprende"
+                                android:importantForAccessibility="no"
+                                app:tint="@color/vima_aprende_icono"/>
+
+                        </FrameLayout>
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1"
+                            android:importantForAccessibility="no"/>
 
                         <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="27dp"
-                            android:layout_height="27dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_aprende"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_flecha_derecha"
+                            android:importantForAccessibility="no"
                             app:tint="@color/vima_aprende_icono"/>
 
-                    </FrameLayout>
+                    </LinearLayout>
 
                     <TextView
                         android:layout_width="match_parent"
@@ -209,54 +240,77 @@
                         android:layout_marginTop="3dp"
                         android:text="@string/vima_aprende_descripcion"
                         android:textColor="@color/vima_texto_secundario"
-                        android:textSize="@dimen/vima_texto_descripcion_tarjeta"
-                        android:maxLines="2"/>
+                        android:textSize="@dimen/vima_texto_descripcion_tarjeta"/>
 
                 </LinearLayout>
 
             </LinearLayout>
 
-
-            <!-- ================================= -->
-            <!-- SEGUNDA FILA DE TARJETAS         -->
-            <!-- ================================= -->
-
+            <!-- SEGUNDA FILA DE TARJETAS -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
                 android:orientation="horizontal"
-                android:layout_marginTop="12dp">
-
+                android:baselineAligned="false"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp">
 
                 <!-- TARJETA PRACTICA -->
-
                 <LinearLayout
                     android:id="@+id/tarjeta_practica"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="match_parent"
                     android:layout_weight="1"
                     android:minHeight="154dp"
                     android:layout_marginEnd="6dp"
                     android:orientation="vertical"
                     android:padding="@dimen/vima_padding_tarjeta"
                     android:background="@drawable/bg_tarjeta_practica"
-                    android:elevation="2dp"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:clipToOutline="true"
+                    android:elevation="3dp"
                     android:clickable="true"
                     android:focusable="true">
 
-                    <FrameLayout
-                        android:layout_width="@dimen/vima_tamano_circulo"
-                        android:layout_height="@dimen/vima_tamano_circulo"
-                        android:background="@drawable/bg_circulo_practica">
+                    <!-- ICONO Y FLECHA DE ACCESO -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/vima_tamano_circulo"
+                            android:layout_height="@dimen/vima_tamano_circulo"
+                            android:background="@drawable/bg_circulo_practica">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:layout_width="27dp"
+                                android:layout_height="27dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_practica"
+                                android:importantForAccessibility="no"
+                                app:tint="@color/vima_practica_icono"/>
+
+                        </FrameLayout>
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1"
+                            android:importantForAccessibility="no"/>
 
                         <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="27dp"
-                            android:layout_height="27dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_practica"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_flecha_derecha"
+                            android:importantForAccessibility="no"
                             app:tint="@color/vima_practica_icono"/>
 
-                    </FrameLayout>
+                    </LinearLayout>
 
                     <TextView
                         android:layout_width="match_parent"
@@ -273,41 +327,63 @@
                         android:layout_marginTop="3dp"
                         android:text="@string/vima_practica_descripcion"
                         android:textColor="@color/vima_texto_secundario"
-                        android:textSize="@dimen/vima_texto_descripcion_tarjeta"
-                        android:maxLines="2"/>
+                        android:textSize="@dimen/vima_texto_descripcion_tarjeta"/>
 
                 </LinearLayout>
 
-
                 <!-- TARJETA MI APRENDIZAJE -->
-
                 <LinearLayout
                     android:id="@+id/tarjeta_mi_aprendizaje"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="match_parent"
                     android:layout_weight="1"
                     android:minHeight="154dp"
                     android:layout_marginStart="6dp"
                     android:orientation="vertical"
                     android:padding="@dimen/vima_padding_tarjeta"
                     android:background="@drawable/bg_tarjeta_mi_aprendizaje"
-                    android:elevation="2dp"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:clipToOutline="true"
+                    android:elevation="3dp"
                     android:clickable="true"
                     android:focusable="true">
 
-                    <FrameLayout
-                        android:layout_width="@dimen/vima_tamano_circulo"
-                        android:layout_height="@dimen/vima_tamano_circulo"
-                        android:background="@drawable/bg_circulo_mi_aprendizaje">
+                    <!-- ICONO Y FLECHA DE ACCESO -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/vima_tamano_circulo"
+                            android:layout_height="@dimen/vima_tamano_circulo"
+                            android:background="@drawable/bg_circulo_mi_aprendizaje">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:layout_width="27dp"
+                                android:layout_height="27dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_mi_aprendizaje"
+                                android:importantForAccessibility="no"
+                                app:tint="@color/vima_progreso_icono"/>
+
+                        </FrameLayout>
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1"
+                            android:importantForAccessibility="no"/>
 
                         <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="27dp"
-                            android:layout_height="27dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_mi_aprendizaje"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_flecha_derecha"
+                            android:importantForAccessibility="no"
                             app:tint="@color/vima_progreso_icono"/>
 
-                    </FrameLayout>
+                    </LinearLayout>
 
                     <TextView
                         android:layout_width="match_parent"
@@ -316,8 +392,7 @@
                         android:text="@string/vima_progreso_titulo"
                         android:textColor="@color/vima_texto_principal"
                         android:textSize="@dimen/vima_texto_titulo_tarjeta"
-                        android:textStyle="bold"
-                        android:maxLines="2"/>
+                        android:textStyle="bold"/>
 
                     <TextView
                         android:layout_width="match_parent"
@@ -325,32 +400,27 @@
                         android:layout_marginTop="3dp"
                         android:text="@string/vima_progreso_descripcion"
                         android:textColor="@color/vima_texto_secundario"
-                        android:textSize="@dimen/vima_texto_descripcion_tarjeta"
-                        android:maxLines="2"/>
+                        android:textSize="@dimen/vima_texto_descripcion_tarjeta"/>
 
                 </LinearLayout>
 
             </LinearLayout>
 
-
-            <!-- ================================= -->
-            <!-- TARJETA DEL INSTITUTO             -->
-            <!-- ================================= -->
-
+            <!-- TARJETA DEL INSTITUTO -->
             <LinearLayout
                 android:id="@+id/tarjeta_instituto"
                 android:layout_width="match_parent"
                 android:layout_height="@dimen/vima_altura_tarjeta_instituto"
-                android:layout_marginTop="18dp"
+                android:layout_marginTop="14dp"
                 android:orientation="horizontal"
                 android:gravity="center_vertical"
                 android:padding="12dp"
                 android:background="@drawable/bg_tarjeta_instituto"
-                android:elevation="2dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:clipToOutline="true"
+                android:elevation="3dp"
                 android:clickable="true"
                 android:focusable="true">
-
-                <!-- LOGO OFICIAL DEL IESTP -->
 
                 <ImageView
                     android:layout_width="@dimen/vima_logo_instituto"
@@ -358,8 +428,6 @@
                     android:src="@drawable/logo_iestp_villa_maria"
                     android:scaleType="fitCenter"
                     android:contentDescription="@string/vima_instituto_titulo"/>
-
-                <!-- INFORMACION INSTITUCIONAL -->
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -400,8 +468,6 @@
 
                 </LinearLayout>
 
-                <!-- FLECHA -->
-
                 <androidx.appcompat.widget.AppCompatImageView
                     android:layout_width="20dp"
                     android:layout_height="20dp"
@@ -409,16 +475,10 @@
                     app:tint="@color/vima_verde_texto"/>
 
             </LinearLayout>
-
         </LinearLayout>
-
     </ScrollView>
 
-
-    <!-- ===================================== -->
-    <!-- BARRA DE NAVEGACION INFERIOR           -->
-    <!-- ===================================== -->
-
+    <!-- BARRA DE NAVEGACION INFERIOR -->
     <LinearLayout
         android:id="@+id/barra_navegacion_inicio"
         android:layout_width="match_parent"
@@ -432,9 +492,7 @@
         android:paddingTop="5dp"
         android:paddingBottom="5dp">
 
-
         <!-- NAV INICIO -->
-
         <LinearLayout
             android:id="@+id/nav_inicio"
             android:layout_width="0dp"
@@ -462,9 +520,7 @@
 
         </LinearLayout>
 
-
         <!-- NAV CARRERA -->
-
         <LinearLayout
             android:id="@+id/nav_carrera"
             android:layout_width="0dp"
@@ -490,9 +546,7 @@
 
         </LinearLayout>
 
-
         <!-- NAV APRENDE -->
-
         <LinearLayout
             android:id="@+id/nav_aprende"
             android:layout_width="0dp"
@@ -518,9 +572,7 @@
 
         </LinearLayout>
 
-
         <!-- NAV PRACTICA -->
-
         <LinearLayout
             android:id="@+id/nav_practica"
             android:layout_width="0dp"
@@ -547,5 +599,4 @@
         </LinearLayout>
 
     </LinearLayout>
-
 </LinearLayout>

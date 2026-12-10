@@ -2,74 +2,81 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/banner_carrera"
     android:layout_width="match_parent"
-    android:layout_height="@dimen/vima_altura_banner_carrera"
+    android:layout_height="144dp"
+    android:background="@drawable/bg_banner_principal"
+    android:clipToOutline="true"
     android:clipChildren="true"
     android:clipToPadding="true">
 
+    <!-- FONDO COMPARTIDO -->
     <ImageView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:src="@drawable/fondo_banner_principal"
         android:scaleType="centerCrop"
+        android:scaleX="1.25"
+        android:scaleY="1.25"
         android:contentDescription="@null"
-        android:importantForAccessibility="no" />
+        android:importantForAccessibility="no"/>
 
+    <!-- CONTENIDO -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="horizontal"
         android:gravity="center_vertical"
         android:paddingStart="14dp"
-        android:paddingEnd="10dp"
+        android:paddingEnd="8dp"
         android:paddingTop="10dp"
         android:paddingBottom="10dp">
 
+        <!-- BLOQUE DE TEXTO -->
         <LinearLayout
             android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.2"
             android:orientation="vertical"
             android:gravity="center_vertical"
-            android:paddingEnd="6dp">
+            android:paddingEnd="4dp">
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:text="@string/vima_carrera_banner_etiqueta"
+                android:textColor="@color/vima_texto_claro"
+                android:textSize="9sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
                 android:text="@string/vima_carrera_banner_titulo"
                 android:textColor="@color/vima_texto_claro"
-                android:textSize="@dimen/vima_titulo_banner_carrera"
+                android:textSize="20sp"
                 android:textStyle="bold"
-                android:lineSpacingExtra="1dp"
-                android:maxLines="2"
-                android:includeFontPadding="false" />
+                android:includeFontPadding="false"/>
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
+                android:layout_marginTop="5dp"
                 android:text="@string/vima_carrera_banner_descripcion"
                 android:textColor="@color/vima_texto_claro"
-                android:textSize="@dimen/vima_descripcion_banner_carrera"
-                android:lineSpacingExtra="2dp"
-                android:maxLines="4" />
+                android:textSize="12sp"
+                android:lineSpacingExtra="1dp"/>
 
         </LinearLayout>
 
-        <FrameLayout
-            android:layout_width="@dimen/vima_ancho_estudiantes_banner"
-            android:layout_height="match_parent">
-
-            <ImageView
-                android:id="@+id/imagen_estudiantes_carrera"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:layout_gravity="bottom|end"
-                android:src="@drawable/estudiantes_enfermeria_banner"
-                android:scaleType="fitCenter"
-                android:adjustViewBounds="true"
-                android:contentDescription="@string/vima_carrera_imagen_estudiantes_desc" />
-
-        </FrameLayout>
+        <!-- ESTUDIANTES DE ENFERMERÍA -->
+        <ImageView
+            android:id="@+id/imagen_estudiantes_carrera"
+            android:layout_width="0dp"
+            android:layout_height="124dp"
+            android:layout_weight="1"
+            android:src="@drawable/estudiantes_enfermeria_banner"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/vima_carrera_imagen_estudiantes_desc"/>
 
     </LinearLayout>
 

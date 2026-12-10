@@ -8,7 +8,7 @@
     android:orientation="vertical"
     android:background="@color/vima_fondo">
 
-    <!-- CABECERA -->
+    <!-- CABECERA VIMA EDUCARE -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -24,7 +24,7 @@
             android:layout_height="@dimen/vima_logo_cabecera"
             android:src="@drawable/logo_vima_educare"
             android:scaleType="fitCenter"
-            android:contentDescription="@string/vima_nombre_app" />
+            android:contentDescription="@string/vima_nombre_app"/>
 
         <LinearLayout
             android:layout_width="0dp"
@@ -39,21 +39,22 @@
                 android:text="@string/vima_nombre_app"
                 android:textColor="@color/vima_texto_principal"
                 android:textSize="@dimen/vima_texto_logo"
-                android:textStyle="bold" />
+                android:textStyle="bold"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/vima_subtitulo_app"
                 android:textColor="@color/vima_texto_secundario"
-                android:textSize="@dimen/vima_texto_subtitulo" />
+                android:textSize="@dimen/vima_texto_subtitulo"/>
 
         </LinearLayout>
 
     </LinearLayout>
 
-    <!-- CONTENIDO -->
+    <!-- CONTENIDO DESPLAZABLE -->
     <ScrollView
+        android:id="@+id/desplazamiento_carrera"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
@@ -70,292 +71,400 @@
             android:paddingTop="5dp"
             android:paddingBottom="20dp">
 
-            <include
-                layout="@layout/banner_carrera"
-                android:layout_width="match_parent"
-                android:layout_height="@dimen/vima_altura_banner_carrera" />
+            <!-- BANNER -->
+            <include layout="@layout/banner_carrera"/>
 
-            <!-- FILA 1 ESTADÍSTICAS -->
-            <LinearLayout
+            <!-- PRESENTACIÓN -->
+            <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="14dp"
-                android:orientation="horizontal">
+                android:layout_marginTop="20dp"
+                android:text="@string/vima_carrera_presentacion_titulo"
+                android:textColor="@color/vima_texto_principal"
+                android:textSize="23sp"
+                android:textStyle="bold"/>
 
-                <!-- Semestres -->
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="@dimen/vima_altura_tarjeta_estadistica"
-                    android:layout_weight="1"
-                    android:layout_marginEnd="6dp"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical"
-                    android:padding="9dp"
-                    android:background="@drawable/bg_tarjeta_carrera">
-
-                    <FrameLayout
-                        android:layout_width="@dimen/vima_tamano_circulo_estadistica"
-                        android:layout_height="@dimen/vima_tamano_circulo_estadistica"
-                        android:background="@drawable/bg_circulo_carrera">
-
-                        <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="@dimen/vima_icono_estadistica"
-                            android:layout_height="@dimen/vima_icono_estadistica"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_calendario_carrera"
-                            app:tint="@color/vima_carrera_icono" />
-
-                    </FrameLayout>
-
-                    <View
-                        android:layout_width="2dp"
-                        android:layout_height="@dimen/vima_altura_separador_estadistica"
-                        android:layout_marginStart="8dp"
-                        android:layout_marginEnd="8dp"
-                        android:background="@color/vima_carrera_icono" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/vima_carrera_numero_semestres"
-                            android:textColor="@color/vima_texto_principal"
-                            android:textSize="@dimen/vima_texto_numero_estadistica"
-                            android:textStyle="bold"
-                            android:includeFontPadding="false" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/vima_carrera_texto_semestres"
-                            android:textColor="@color/vima_texto_secundario"
-                            android:textSize="@dimen/vima_texto_etiqueta_estadistica" />
-
-                    </LinearLayout>
-
-                </LinearLayout>
-
-                <!-- Módulos -->
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="@dimen/vima_altura_tarjeta_estadistica"
-                    android:layout_weight="1"
-                    android:layout_marginStart="6dp"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical"
-                    android:padding="9dp"
-                    android:background="@drawable/bg_tarjeta_aprende">
-
-                    <FrameLayout
-                        android:layout_width="@dimen/vima_tamano_circulo_estadistica"
-                        android:layout_height="@dimen/vima_tamano_circulo_estadistica"
-                        android:background="@drawable/bg_circulo_aprende">
-
-                        <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="@dimen/vima_icono_estadistica"
-                            android:layout_height="@dimen/vima_icono_estadistica"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_modulos_carrera"
-                            app:tint="@color/vima_aprende_icono" />
-
-                    </FrameLayout>
-
-                    <View
-                        android:layout_width="2dp"
-                        android:layout_height="@dimen/vima_altura_separador_estadistica"
-                        android:layout_marginStart="8dp"
-                        android:layout_marginEnd="8dp"
-                        android:background="@color/vima_aprende_icono" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/vima_carrera_numero_modulos"
-                            android:textColor="@color/vima_texto_principal"
-                            android:textSize="@dimen/vima_texto_numero_estadistica"
-                            android:textStyle="bold"
-                            android:includeFontPadding="false" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/vima_carrera_texto_modulos"
-                            android:textColor="@color/vima_texto_secundario"
-                            android:textSize="@dimen/vima_texto_etiqueta_estadistica" />
-
-                    </LinearLayout>
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-            <!-- FILA 2 ESTADÍSTICAS -->
-            <LinearLayout
+            <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="@string/vima_carrera_presentacion_descripcion"
+                android:textColor="@color/vima_texto_secundario"
+                android:textSize="14sp"
+                android:lineSpacingExtra="2dp"/>
+
+            <!-- FOTOGRAFÍA PANORÁMICA -->
+            <ImageView
+                android:id="@+id/imagen_practicas_enfermeria"
+                android:layout_width="match_parent"
+                android:layout_height="144dp"
                 android:layout_marginTop="12dp"
-                android:orientation="horizontal">
+                android:background="@drawable/bg_tarjeta_instituto"
+                android:clipToOutline="true"
+                android:src="@drawable/foto_practicas_enfermeria"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/vima_carrera_foto_descripcion"/>
 
-                <!-- Unidades -->
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="@dimen/vima_altura_tarjeta_estadistica"
-                    android:layout_weight="1"
-                    android:layout_marginEnd="6dp"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical"
-                    android:padding="9dp"
-                    android:background="@drawable/bg_tarjeta_practica">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center"
+                android:text="@string/vima_carrera_foto_pie"
+                android:textColor="@color/vima_texto_secundario"
+                android:textSize="11sp"/>
 
-                    <FrameLayout
-                        android:layout_width="@dimen/vima_tamano_circulo_estadistica"
-                        android:layout_height="@dimen/vima_tamano_circulo_estadistica"
-                        android:background="@drawable/bg_circulo_practica">
-
-                        <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="@dimen/vima_icono_estadistica"
-                            android:layout_height="@dimen/vima_icono_estadistica"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_aprende"
-                            app:tint="@color/vima_practica_icono" />
-
-                    </FrameLayout>
-
-                    <View
-                        android:layout_width="2dp"
-                        android:layout_height="@dimen/vima_altura_separador_estadistica"
-                        android:layout_marginStart="8dp"
-                        android:layout_marginEnd="8dp"
-                        android:background="@color/vima_practica_icono" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/vima_carrera_numero_unidades"
-                            android:textColor="@color/vima_texto_principal"
-                            android:textSize="@dimen/vima_texto_numero_estadistica"
-                            android:textStyle="bold"
-                            android:includeFontPadding="false" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/vima_carrera_texto_unidades"
-                            android:textColor="@color/vima_texto_secundario"
-                            android:textSize="@dimen/vima_texto_etiqueta_estadistica" />
-
-                    </LinearLayout>
-
-                </LinearLayout>
-
-                <!-- Créditos -->
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="@dimen/vima_altura_tarjeta_estadistica"
-                    android:layout_weight="1"
-                    android:layout_marginStart="6dp"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical"
-                    android:padding="9dp"
-                    android:background="@drawable/bg_tarjeta_mi_aprendizaje">
-
-                    <FrameLayout
-                        android:layout_width="@dimen/vima_tamano_circulo_estadistica"
-                        android:layout_height="@dimen/vima_tamano_circulo_estadistica"
-                        android:background="@drawable/bg_circulo_mi_aprendizaje">
-
-                        <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="@dimen/vima_icono_estadistica"
-                            android:layout_height="@dimen/vima_icono_estadistica"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_carrera"
-                            app:tint="@color/vima_progreso_icono" />
-
-                    </FrameLayout>
-
-                    <View
-                        android:layout_width="2dp"
-                        android:layout_height="@dimen/vima_altura_separador_estadistica"
-                        android:layout_marginStart="8dp"
-                        android:layout_marginEnd="8dp"
-                        android:background="@color/vima_progreso_icono" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/vima_carrera_numero_creditos"
-                            android:textColor="@color/vima_texto_principal"
-                            android:textSize="@dimen/vima_texto_numero_estadistica"
-                            android:textStyle="bold"
-                            android:includeFontPadding="false" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/vima_carrera_texto_creditos"
-                            android:textColor="@color/vima_texto_secundario"
-                            android:textSize="@dimen/vima_texto_etiqueta_estadistica" />
-
-                    </LinearLayout>
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-            <!-- Información académica -->
+            <!-- ¿DE QUÉ TRATA LA CARRERA? -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:background="@drawable/bg_tarjeta_carrera">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <FrameLayout
+                        android:layout_width="42dp"
+                        android:layout_height="42dp"
+                        android:background="@drawable/bg_circulo_carrera">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_vocacion_servicio"
+                            android:importantForAccessibility="no"
+                            app:tint="@color/vima_carrera_icono"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:text="@string/vima_carrera_acerca_titulo"
+                        android:textColor="@color/vima_texto_principal"
+                        android:textSize="17sp"
+                        android:textStyle="bold"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp"
+                    android:text="@string/vima_carrera_acerca_descripcion"
+                    android:textColor="@color/vima_texto_secundario"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="2dp"/>
+
+                <!-- TEXTO AMPLIABLE -->
+                <TextView
+                    android:id="@+id/texto_presentacion_ampliada"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/vima_carrera_acerca_contenido"
+                    android:textColor="@color/vima_texto_secundario"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="3dp"
+                    android:visibility="gone"/>
+
+                <!-- LEER PRESENTACIÓN -->
+                <LinearLayout
+                    android:id="@+id/boton_leer_presentacion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:layout_marginTop="3dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:background="?attr/selectableItemBackground">
+
+                    <TextView
+                        android:id="@+id/texto_boton_presentacion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/vima_carrera_leer_presentacion"
+                        android:textColor="@color/vima_turquesa_oscuro"
+                        android:textSize="14sp"
+                        android:textStyle="bold"/>
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/icono_presentacion"
+                        android:layout_width="19dp"
+                        android:layout_height="19dp"
+                        android:layout_marginStart="5dp"
+                        android:src="@drawable/ic_flecha_derecha"
+                        android:importantForAccessibility="no"
+                        app:tint="@color/vima_turquesa_oscuro"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- ¿POR QUÉ ESTUDIARLA? -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="12dp"
+                android:text="@string/vima_carrera_motivos_titulo"
+                android:textColor="@color/vima_texto_principal"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <!-- PRIMERA FILA -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:baselineAligned="false">
+
+                <!-- VOCACIÓN DE SERVICIO -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:orientation="vertical"
+                    android:padding="13dp"
+                    android:background="@drawable/bg_tarjeta_carrera">
+
+                    <FrameLayout
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_circulo_carrera">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_vocacion_servicio"
+                            android:importantForAccessibility="no"
+                            app:tint="@color/vima_carrera_icono"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="@string/vima_carrera_vocacion_titulo"
+                        android:textColor="@color/vima_texto_principal"
+                        android:textSize="15sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="@string/vima_carrera_vocacion_descripcion"
+                        android:textColor="@color/vima_texto_secundario"
+                        android:textSize="12sp"/>
+
+                </LinearLayout>
+
+                <!-- FORMACIÓN TÉCNICA -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:orientation="vertical"
+                    android:padding="13dp"
+                    android:background="@drawable/bg_tarjeta_aprende">
+
+                    <FrameLayout
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_circulo_aprende">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_aprende"
+                            android:importantForAccessibility="no"
+                            app:tint="@color/vima_aprende_icono"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="@string/vima_carrera_formacion_titulo"
+                        android:textColor="@color/vima_texto_principal"
+                        android:textSize="15sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="@string/vima_carrera_formacion_descripcion"
+                        android:textColor="@color/vima_texto_secundario"
+                        android:textSize="12sp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- SEGUNDA FILA -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                android:baselineAligned="false">
+
+                <!-- SERVICIO A LAS PERSONAS -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:orientation="vertical"
+                    android:padding="13dp"
+                    android:background="@drawable/bg_tarjeta_practica">
+
+                    <FrameLayout
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_circulo_practica">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_perfil_egreso"
+                            android:importantForAccessibility="no"
+                            app:tint="@color/vima_practica_icono"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="@string/vima_carrera_atencion_titulo"
+                        android:textColor="@color/vima_texto_principal"
+                        android:textSize="15sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="@string/vima_carrera_atencion_descripcion"
+                        android:textColor="@color/vima_texto_secundario"
+                        android:textSize="12sp"/>
+
+                </LinearLayout>
+
+                <!-- APRENDIZAJE PRÁCTICO -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:orientation="vertical"
+                    android:padding="13dp"
+                    android:background="@drawable/bg_tarjeta_mi_aprendizaje">
+
+                    <FrameLayout
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_circulo_mi_aprendizaje">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_practica"
+                            android:importantForAccessibility="no"
+                            app:tint="@color/vima_progreso_icono"/>
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="@string/vima_carrera_practico_titulo"
+                        android:textColor="@color/vima_texto_principal"
+                        android:textSize="15sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="@string/vima_carrera_practico_descripcion"
+                        android:textColor="@color/vima_texto_secundario"
+                        android:textSize="12sp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- CONTINÚA DESCUBRIENDO -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="12dp"
+                android:text="@string/vima_carrera_descubrir_titulo"
+                android:textColor="@color/vima_texto_principal"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <!-- ACCESO: PERFIL PROFESIONAL -->
+            <LinearLayout
+                android:id="@+id/tarjeta_perfil_profesional"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="84dp"
                 android:orientation="horizontal"
                 android:gravity="center_vertical"
-                android:padding="14dp"
+                android:padding="12dp"
                 android:background="@drawable/bg_tarjeta_instituto"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
                 android:elevation="2dp">
 
                 <FrameLayout
-                    android:layout_width="@dimen/vima_tamano_circulo_informacion"
-                    android:layout_height="@dimen/vima_tamano_circulo_informacion"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
                     android:background="@drawable/bg_circulo_carrera">
 
                     <androidx.appcompat.widget.AppCompatImageView
-                        android:layout_width="@dimen/vima_icono_informacion"
-                        android:layout_height="@dimen/vima_icono_informacion"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
                         android:layout_gravity="center"
-                        android:src="@drawable/ic_aprende"
-                        app:tint="@color/vima_turquesa_oscuro" />
+                        android:src="@drawable/ic_perfil_egreso"
+                        android:importantForAccessibility="no"
+                        app:tint="@color/vima_carrera_icono"/>
 
                 </FrameLayout>
 
                 <View
                     android:layout_width="2dp"
-                    android:layout_height="@dimen/vima_altura_separador_informacion"
+                    android:layout_height="42dp"
                     android:layout_marginStart="10dp"
                     android:layout_marginEnd="10dp"
-                    android:background="@color/vima_instituto_acento" />
+                    android:background="@color/vima_instituto_acento"/>
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -366,114 +475,140 @@
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="@string/vima_carrera_info_titulo"
+                        android:text="@string/vima_carrera_acceso_perfil"
                         android:textColor="@color/vima_texto_principal"
-                        android:textSize="@dimen/vima_texto_titulo_informacion"
-                        android:textStyle="bold" />
+                        android:textSize="16sp"
+                        android:textStyle="bold"/>
 
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="3dp"
-                        android:text="@string/vima_carrera_info_descripcion"
+                        android:layout_marginTop="4dp"
+                        android:text="@string/vima_carrera_acceso_perfil_desc"
                         android:textColor="@color/vima_texto_secundario"
-                        android:textSize="@dimen/vima_texto_descripcion_informacion"
-                        android:lineSpacingExtra="2dp" />
+                        android:textSize="12sp"/>
 
                 </LinearLayout>
 
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginStart="7dp"
+                    android:src="@drawable/ic_flecha_derecha"
+                    android:importantForAccessibility="no"
+                    app:tint="@color/vima_carrera_icono"/>
+
             </LinearLayout>
 
-            <!-- Perfil de egreso -->
+            <!-- ACCESO: PLAN DE ESTUDIOS -->
             <LinearLayout
+                android:id="@+id/tarjeta_plan_estudios"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="14dp"
+                android:minHeight="84dp"
+                android:layout_marginTop="10dp"
                 android:orientation="horizontal"
                 android:gravity="center_vertical"
-                android:padding="14dp"
+                android:padding="12dp"
                 android:background="@drawable/bg_tarjeta_instituto"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
                 android:elevation="2dp">
 
                 <FrameLayout
-                    android:layout_width="@dimen/vima_tamano_circulo_informacion"
-                    android:layout_height="@dimen/vima_tamano_circulo_informacion"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_circulo_aprende">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_calendario_carrera"
+                        android:importantForAccessibility="no"
+                        app:tint="@color/vima_aprende_icono"/>
+
+                </FrameLayout>
+
+                <View
+                    android:layout_width="2dp"
+                    android:layout_height="42dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@color/vima_aprende_circulo"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/vima_carrera_acceso_plan"
+                        android:textColor="@color/vima_texto_principal"
+                        android:textSize="16sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="@string/vima_carrera_acceso_plan_desc"
+                        android:textColor="@color/vima_texto_secundario"
+                        android:textSize="12sp"/>
+
+                </LinearLayout>
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginStart="7dp"
+                    android:src="@drawable/ic_flecha_derecha"
+                    android:importantForAccessibility="no"
+                    app:tint="@color/vima_aprende_icono"/>
+
+            </LinearLayout>
+
+            <!-- ACCESO: MÓDULOS FORMATIVOS -->
+            <LinearLayout
+                android:id="@+id/tarjeta_modulos_formativos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="84dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:background="@drawable/bg_tarjeta_instituto"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:elevation="2dp">
+
+                <FrameLayout
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
                     android:background="@drawable/bg_circulo_practica">
 
                     <androidx.appcompat.widget.AppCompatImageView
-                        android:layout_width="@dimen/vima_icono_informacion"
-                        android:layout_height="@dimen/vima_icono_informacion"
-                        android:layout_gravity="center"
-                        android:src="@drawable/ic_perfil_egreso"
-                        app:tint="@color/vima_practica_icono" />
-
-                </FrameLayout>
-
-                <View
-                    android:layout_width="2dp"
-                    android:layout_height="@dimen/vima_altura_separador_informacion"
-                    android:layout_marginStart="10dp"
-                    android:layout_marginEnd="10dp"
-                    android:background="@color/vima_practica_icono" />
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:text="@string/vima_carrera_perfil_titulo"
-                        android:textColor="@color/vima_texto_principal"
-                        android:textSize="@dimen/vima_texto_titulo_informacion"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="3dp"
-                        android:text="@string/vima_carrera_perfil_descripcion"
-                        android:textColor="@color/vima_texto_secundario"
-                        android:textSize="@dimen/vima_texto_descripcion_informacion"
-                        android:lineSpacingExtra="2dp" />
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-            <!-- Módulos formativos -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="14dp"
-                android:orientation="horizontal"
-                android:gravity="top"
-                android:padding="14dp"
-                android:background="@drawable/bg_tarjeta_instituto"
-                android:elevation="2dp">
-
-                <FrameLayout
-                    android:layout_width="@dimen/vima_tamano_circulo_informacion"
-                    android:layout_height="@dimen/vima_tamano_circulo_informacion"
-                    android:background="@drawable/bg_circulo_carrera">
-
-                    <androidx.appcompat.widget.AppCompatImageView
-                        android:layout_width="@dimen/vima_icono_informacion"
-                        android:layout_height="@dimen/vima_icono_informacion"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
                         android:layout_gravity="center"
                         android:src="@drawable/ic_modulos_carrera"
-                        app:tint="@color/vima_carrera_icono" />
+                        android:importantForAccessibility="no"
+                        app:tint="@color/vima_practica_icono"/>
 
                 </FrameLayout>
 
                 <View
                     android:layout_width="2dp"
-                    android:layout_height="132dp"
+                    android:layout_height="42dp"
                     android:layout_marginStart="10dp"
                     android:layout_marginEnd="10dp"
-                    android:background="@color/vima_instituto_acento" />
+                    android:background="@color/vima_practica_circulo"/>
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -484,92 +619,40 @@
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="@string/vima_carrera_modulos_titulo"
+                        android:text="@string/vima_carrera_acceso_modulos"
                         android:textColor="@color/vima_texto_principal"
-                        android:textSize="@dimen/vima_texto_titulo_informacion"
-                        android:textStyle="bold" />
+                        android:textSize="16sp"
+                        android:textStyle="bold"/>
 
-                    <LinearLayout
+                    <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="8dp"
-                        android:orientation="horizontal"
-                        android:gravity="center_vertical"
-                        android:padding="7dp"
-                        android:background="@drawable/bg_chip_modulo_carrera">
-
-                        <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="20dp"
-                            android:layout_height="20dp"
-                            android:src="@drawable/ic_check_carrera"
-                            app:tint="@color/vima_nav_icono_activo" />
-
-                        <TextView
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:layout_marginStart="7dp"
-                            android:text="@string/vima_carrera_modulo_01"
-                            android:textColor="@color/vima_texto_principal"
-                            android:textSize="@dimen/vima_texto_modulo" />
-
-                    </LinearLayout>
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="7dp"
-                        android:orientation="horizontal"
-                        android:gravity="center_vertical"
-                        android:padding="7dp"
-                        android:background="@drawable/bg_chip_modulo_carrera">
-
-                        <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="20dp"
-                            android:layout_height="20dp"
-                            android:src="@drawable/ic_check_carrera"
-                            app:tint="@color/vima_nav_icono_activo" />
-
-                        <TextView
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:layout_marginStart="7dp"
-                            android:text="@string/vima_carrera_modulo_02"
-                            android:textColor="@color/vima_texto_principal"
-                            android:textSize="@dimen/vima_texto_modulo" />
-
-                    </LinearLayout>
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="7dp"
-                        android:orientation="horizontal"
-                        android:gravity="center_vertical"
-                        android:padding="7dp"
-                        android:background="@drawable/bg_chip_modulo_carrera">
-
-                        <androidx.appcompat.widget.AppCompatImageView
-                            android:layout_width="20dp"
-                            android:layout_height="20dp"
-                            android:src="@drawable/ic_check_carrera"
-                            app:tint="@color/vima_nav_icono_activo" />
-
-                        <TextView
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:layout_marginStart="7dp"
-                            android:text="@string/vima_carrera_modulo_03"
-                            android:textColor="@color/vima_texto_principal"
-                            android:textSize="@dimen/vima_texto_modulo" />
-
-                    </LinearLayout>
+                        android:layout_marginTop="4dp"
+                        android:text="@string/vima_carrera_acceso_modulos_desc"
+                        android:textColor="@color/vima_texto_secundario"
+                        android:textSize="12sp"/>
 
                 </LinearLayout>
 
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginStart="7dp"
+                    android:src="@drawable/ic_flecha_derecha"
+                    android:importantForAccessibility="no"
+                    app:tint="@color/vima_practica_icono"/>
+
             </LinearLayout>
+
+            <!-- PIE DE CONTENIDO -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:text="@string/vima_carrera_pie"
+                android:textColor="@color/vima_texto_secundario"
+                android:textSize="11sp"/>
 
         </LinearLayout>
 
@@ -588,6 +671,7 @@
         android:paddingTop="5dp"
         android:paddingBottom="5dp">
 
+        <!-- INICIO -->
         <LinearLayout
             android:id="@+id/nav_inicio"
             android:layout_width="0dp"
@@ -602,17 +686,19 @@
                 android:layout_width="@dimen/vima_icono_navegacion"
                 android:layout_height="@dimen/vima_icono_navegacion"
                 android:src="@drawable/ic_inicio"
-                app:tint="@color/vima_nav_icono_inactivo" />
+                android:importantForAccessibility="no"
+                app:tint="@color/vima_nav_icono_inactivo"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/vima_nav_inicio"
                 android:textColor="@color/vima_nav_icono_inactivo"
-                android:textSize="@dimen/vima_texto_navegacion" />
+                android:textSize="@dimen/vima_texto_navegacion"/>
 
         </LinearLayout>
 
+        <!-- CARRERA ACTIVA -->
         <LinearLayout
             android:id="@+id/nav_carrera"
             android:layout_width="0dp"
@@ -628,7 +714,8 @@
                 android:layout_width="@dimen/vima_icono_navegacion"
                 android:layout_height="@dimen/vima_icono_navegacion"
                 android:src="@drawable/ic_carrera"
-                app:tint="@color/vima_nav_icono_activo" />
+                android:importantForAccessibility="no"
+                app:tint="@color/vima_nav_icono_activo"/>
 
             <TextView
                 android:layout_width="wrap_content"
@@ -636,10 +723,11 @@
                 android:text="@string/vima_nav_carrera"
                 android:textColor="@color/vima_nav_icono_activo"
                 android:textSize="@dimen/vima_texto_navegacion"
-                android:textStyle="bold" />
+                android:textStyle="bold"/>
 
         </LinearLayout>
 
+        <!-- APRENDE -->
         <LinearLayout
             android:id="@+id/nav_aprende"
             android:layout_width="0dp"
@@ -654,17 +742,19 @@
                 android:layout_width="@dimen/vima_icono_navegacion"
                 android:layout_height="@dimen/vima_icono_navegacion"
                 android:src="@drawable/ic_aprende"
-                app:tint="@color/vima_nav_icono_inactivo" />
+                android:importantForAccessibility="no"
+                app:tint="@color/vima_nav_icono_inactivo"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/vima_nav_aprende"
                 android:textColor="@color/vima_nav_icono_inactivo"
-                android:textSize="@dimen/vima_texto_navegacion" />
+                android:textSize="@dimen/vima_texto_navegacion"/>
 
         </LinearLayout>
 
+        <!-- PRACTICA -->
         <LinearLayout
             android:id="@+id/nav_practica"
             android:layout_width="0dp"
@@ -679,14 +769,15 @@
                 android:layout_width="@dimen/vima_icono_navegacion"
                 android:layout_height="@dimen/vima_icono_navegacion"
                 android:src="@drawable/ic_practica"
-                app:tint="@color/vima_nav_icono_inactivo" />
+                android:importantForAccessibility="no"
+                app:tint="@color/vima_nav_icono_inactivo"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/vima_nav_practica"
                 android:textColor="@color/vima_nav_icono_inactivo"
-                android:textSize="@dimen/vima_texto_navegacion" />
+                android:textSize="@dimen/vima_texto_navegacion"/>
 
         </LinearLayout>
 
