@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_cui_banner_etiqueta">APRENDE A CUIDAR</string>
+    <string name="vima_cui_banner_titulo">Cuidados básicos de Enfermería</string>
+    <string name="vima_cui_banner_descripcion">Descubre los conocimientos esenciales para el cuidado de la salud.</string>
+    <string name="vima_cui_banner_imagen">Ilustración de maletín médico, corazón y termómetro</string>
+    <string name="vima_cui_explora_titulo">Explora los contenidos</string>
+    <string name="vima_cui_explora_desc">Selecciona un tema y fortalece tus conocimientos de Enfermería.</string>
+    <string name="vima_cui_signos_titulo">Signos vitales</string>
+    <string name="vima_cui_signos_desc">Conoce los principales parámetros que permiten valorar el estado de salud.</string>
+    <string name="vima_cui_signos_cantidad">6 lecciones educativas</string>
+    <string name="vima_cui_signos_boton">Explorar lecciones</string>
+    <string name="vima_cui_signos_foto">Profesional de Enfermería controlando la presión arterial</string>
+    <string name="vima_cui_signos_pendiente">Signos vitales estará disponible en el siguiente bloque.</string>
+    <string name="vima_cui_instrumental_titulo">Instrumental médico</string>
+    <string name="vima_cui_instrumental_desc">Identifica los instrumentos utilizados en Enfermería y conoce sus funciones.</string>
+    <string name="vima_cui_instrumental_cantidad">30 instrumentos · 6 categorías</string>
+    <string name="vima_cui_instrumental_boton">Explorar instrumentos</string>
+    <string name="vima_cui_instrumental_foto">Conjunto de instrumentos médicos</string>
+    <string name="vima_cui_instrumental_pendiente">Instrumental médico estará disponible en un siguiente bloque.</string>
+    <string name="vima_cui_diccionario_titulo">Diccionario de Enfermería</string>
+    <string name="vima_cui_diccionario_desc">Consulta el significado de los términos utilizados en el ámbito de la salud.</string>
+    <string name="vima_cui_diccionario_cantidad">60 términos de consulta</string>
+    <string name="vima_cui_diccionario_boton">Consultar diccionario</string>
+    <string name="vima_cui_diccionario_foto">Libros de consulta y terminología médica</string>
+    <string name="vima_cui_diccionario_pendiente">Diccionario de Enfermería estará disponible en un siguiente bloque.</string>
+</resources>

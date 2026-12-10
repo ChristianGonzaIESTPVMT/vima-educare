@@ -36,7 +36,10 @@ public class AprendeActivity extends AppCompatActivity {
             Intent intencion = new Intent(this, CatalogoCompetenciasActivity.class);
             startActivity(intencion);
         });
-        configurarMensaje(R.id.tarjeta_cuidados, R.string.vima_apr_cuidados_pendiente);
+        findViewById(R.id.tarjeta_cuidados).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, CuidadosBasicosActivity.class);
+            startActivity(intencion);
+        });
     }
 
     private void configurarNavegacion() {

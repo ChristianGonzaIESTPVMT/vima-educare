@@ -1,0 +1,58 @@
+package com.example.vima_educare;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Toast;
+
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+public class CuidadosBasicosActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        WindowCompat.enableEdgeToEdge(getWindow());
+        setContentView(R.layout.activity_cuidados_basicos);
+
+        View vistaPrincipal = findViewById(R.id.main);
+        ViewCompat.setOnApplyWindowInsetsListener(vistaPrincipal, (vista, insets) -> {
+            Insets barras = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            vista.setPadding(barras.left, barras.top, barras.right, barras.bottom);
+            return insets;
+        });
+
+        configurarAccesos();
+        configurarNavegacion();
+    }
+
+    private void configurarAccesos() {
+        configurarMensaje(R.id.tarjeta_signos, R.string.vima_cui_signos_pendiente);
+        configurarMensaje(R.id.tarjeta_instrumental, R.string.vima_cui_instrumental_pendiente);
+        configurarMensaje(R.id.tarjeta_diccionario, R.string.vima_cui_diccionario_pendiente);
+    }
+
+    private void configurarNavegacion() {
+        findViewById(R.id.boton_regresar_aprende).setOnClickListener(v -> finish());
+        findViewById(R.id.nav_inicio).setOnClickListener(v -> abrirPantalla(MainActivity.class));
+        findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
+        findViewById(R.id.nav_aprende).setOnClickListener(v -> abrirPantalla(AprendeActivity.class));
+        configurarMensaje(R.id.nav_practica, R.string.vima_mensaje_practica_pendiente);
+    }
+
+    private void abrirPantalla(Class<?> destino) {
+        Intent intencion = new Intent(this, destino);
+        intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+        startActivity(intencion);
+        finish();
+    }
+
+    private void configurarMensaje(int id, int mensajeId) {
+        findViewById(id).setOnClickListener(v ->
+                Toast.makeText(this, mensajeId, Toast.LENGTH_SHORT).show());
+    }
+}
