@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_sig_regresar">Cuidados básicos</string>
+    <string name="vima_sig_etiqueta">CUIDADOS BÁSICOS DE ENFERMERÍA</string>
+    <string name="vima_sig_intro">Aprende a reconocer los principales parámetros de valoración del estado de salud.</string>
+    <string name="vima_sig_progreso_titulo">Tu progreso</string>
+    <string name="vima_sig_progreso_formato">%1$d de %2$d lecciones completadas</string>
+    <string name="vima_sig_porcentaje">%1$d%%</string>
+    <string name="vima_sig_listado_titulo">Lecciones disponibles</string>
+    <string name="vima_sig_listado_desc">Selecciona una lección para comenzar a aprender.</string>
+    <string name="vima_sig_numero">LECCIÓN %1$02d</string>
+    <string name="vima_sig_completada">Completada</string>
+    <string name="vima_sig_pendiente">Pendiente</string>
+    <string name="vima_sig_estado_desconocido">Estado no disponible</string>
+    <string name="vima_sig_error_progreso">No se pudo consultar el progreso.</string>
+    <string name="vima_sig_leccion_pendiente">El contenido de esta lección se incorporará en el siguiente bloque.</string>
+    <string name="vima_sig_fundamentos_titulo">Fundamentos de los signos vitales</string>
+    <string name="vima_sig_fundamentos_desc">Conceptos e importancia.</string>
+    <string name="vima_sig_temperatura_titulo">Temperatura corporal</string>
+    <string name="vima_sig_temperatura_desc">Regulación y medición.</string>
+    <string name="vima_sig_pulso_titulo">Pulso y frecuencia cardíaca</string>
+    <string name="vima_sig_pulso_desc">Características y valoración.</string>
+    <string name="vima_sig_respiracion_titulo">Frecuencia respiratoria</string>
+    <string name="vima_sig_respiracion_desc">Observación de la respiración.</string>
+    <string name="vima_sig_presion_arterial_titulo">Presión arterial</string>
+    <string name="vima_sig_presion_arterial_desc">Conceptos, instrumentos y registro.</string>
+    <string name="vima_sig_saturacion_titulo">Saturación de oxígeno</string>
+    <string name="vima_sig_saturacion_desc">Pulsioximetría y valoración.</string>
+</resources>
