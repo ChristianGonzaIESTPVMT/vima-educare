@@ -14,6 +14,7 @@ import androidx.core.view.WindowInsetsCompat;
 import android.widget.LinearLayout;
 
 public class ResultadosActivity extends AppCompatActivity {
+    public static final String EXTRA_DESDE_HISTORIAL = "desde_historial";
     private ResultadoEvaluacion resultado;
 
     @Override
@@ -56,7 +57,15 @@ public class ResultadosActivity extends AppCompatActivity {
             startActivity(intencion);
             finish();
         });
+        boolean desdeHistorial = getIntent().getBooleanExtra(EXTRA_DESDE_HISTORIAL, false);
+        if (desdeHistorial) {
+            ((TextView) findViewById(R.id.boton_volver_practica)).setText(R.string.vima_mie_volver_historial);
+        }
         findViewById(R.id.boton_volver_practica).setOnClickListener(v -> {
+            if (desdeHistorial) {
+                finish();
+                return;
+            }
             Intent intencion = new Intent(this, PracticaActivity.class);
             intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
             startActivity(intencion);

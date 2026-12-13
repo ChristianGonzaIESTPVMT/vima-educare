@@ -7,7 +7,6 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
@@ -96,8 +95,11 @@ public class MiAprendizajeActivity extends AppCompatActivity {
             intencion.putExtra(EXTRA_ORIGEN, desdePractica ? "practica" : "inicio");
             startActivity(intencion);
         });
-        findViewById(R.id.tarjeta_mis_evaluaciones).setOnClickListener(v ->
-                Toast.makeText(this, R.string.vima_mia_evaluaciones_pendiente, Toast.LENGTH_SHORT).show());
+        findViewById(R.id.tarjeta_mis_evaluaciones).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, MisEvaluacionesActivity.class);
+            intencion.putExtra(EXTRA_ORIGEN, desdePractica ? "practica" : "inicio");
+            startActivity(intencion);
+        });
     }
 
     private void configurarNavegacion() {

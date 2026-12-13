@@ -28,4 +28,20 @@
     <string name="vima_mil_signos">Signos vitales</string>
     <string name="vima_mil_seis">6 lecciones</string>
     <string name="vima_mil_nota">Puedes volver a consultar cualquier lección, incluso si ya la completaste.</string>
+    <string name="vima_mie_intro">Consulta tus resultados anteriores.</string>
+    <string name="vima_mie_historial">Historial de evaluaciones</string>
+    <string name="vima_mie_orden">Más recientes primero</string>
+    <string name="vima_mie_vacio">Aún no tienes evaluaciones</string>
+    <string name="vima_mie_vacio_detalle">Completa un cuestionario o una evaluación general para consultar aquí tus resultados.</string>
+    <string name="vima_mie_ir_practica">Ir a Practica</string>
+    <string name="vima_mie_error">Historial no disponible</string>
+    <string name="vima_mie_error_detalle">No se pudo consultar el historial. Vuelve a ingresar para intentarlo de nuevo.</string>
+    <string name="vima_mie_sin_validas">No se pudieron recuperar evaluaciones válidas</string>
+    <string name="vima_mie_omitidos">No se muestran intentos incompletos o que no se pudieron verificar.</string>
+    <string name="vima_mie_tipo_general">EVALUACIÓN GENERAL</string>
+    <string name="vima_mie_tipo_tematico">CUESTIONARIO POR TEMAS</string>
+    <string name="vima_mie_correctas">Respuestas correctas</string>
+    <string name="vima_mie_ver_resultado">Ver resultado</string>
+    <string name="vima_mie_volver_historial">Volver a Mis evaluaciones</string>
+    <string name="vima_mie_local">Tus resultados se guardan en este dispositivo.</string>
 </resources>

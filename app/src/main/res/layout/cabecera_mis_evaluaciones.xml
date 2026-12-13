@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="5dp" android:paddingBottom="5dp" android:clipChildren="false" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:minHeight="48dp" android:id="@+id/boton_apr_regresar" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground" android:clipToOutline="true">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_flecha_derecha" android:importantForAccessibility="no" android:rotation="180" app:tint="@color/vima_turquesa_oscuro" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vima_mia_titulo" android:textSize="14sp" android:textColor="@color/vima_turquesa_oscuro" android:textStyle="bold" android:id="@+id/texto_apr_regresar" android:layout_marginStart="8dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_tarjeta_practica" android:padding="14dp" android:layout_marginTop="6dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <FrameLayout android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_circulo_practica">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@drawable/ic_practica" android:importantForAccessibility="no" app:tint="@color/vima_practica_icono" />
+            </FrameLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_mil_etiqueta" android:textSize="11sp" android:textColor="@color/vima_practica_icono" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_mia_evaluaciones" android:textSize="24sp" android:textColor="@color/vima_texto_principal" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_mie_intro" android:textColor="@color/vima_texto_secundario" android:textSize="14sp" android:layout_marginTop="8dp" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_mie_historial" android:textSize="19sp" android:textColor="@color/vima_texto_principal" android:textStyle="bold" android:layout_marginTop="18dp" />
+    <TextView android:id="@+id/texto_mie_orden" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_mie_orden" android:textColor="@color/vima_texto_secundario" android:textSize="12sp" android:layout_marginTop="5dp" android:visibility="gone" />
+    <TextView android:id="@+id/aviso_mie_omitidos" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_mie_omitidos" android:textColor="@color/vima_texto_secundario" android:textSize="12sp" android:layout_marginTop="8dp" android:visibility="gone" />
+    <LinearLayout android:id="@+id/estado_mie_vacio" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="@drawable/bg_tarjeta_instituto" android:padding="22dp" android:layout_marginTop="12dp" android:visibility="gone">
+        <FrameLayout android:layout_width="70dp" android:layout_height="70dp" android:background="@drawable/bg_circulo_practica">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="36dp" android:layout_height="36dp" android:layout_gravity="center" android:src="@drawable/ic_practica" app:tint="@color/vima_practica_icono" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <TextView android:id="@+id/titulo_mie_estado" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_mie_vacio" android:textStyle="bold" android:textSize="18sp" android:textColor="@color/vima_texto_principal" android:gravity="center" android:layout_marginTop="12dp" />
+        <TextView android:id="@+id/detalle_mie_estado" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_mie_vacio_detalle" android:textSize="14sp" android:textColor="@color/vima_texto_secundario" android:gravity="center" android:layout_marginTop="8dp" />
+        <TextView android:id="@+id/boton_mie_practica" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_boton_descubrir" android:backgroundTint="@color/vima_practica_icono" android:text="@string/vima_mie_ir_practica" android:textColor="@color/vima_blanco" android:textStyle="bold" android:textSize="14sp" android:gravity="center" android:minHeight="48dp" android:layout_marginTop="16dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_mie_local" android:textSize="11sp" android:textColor="@color/vima_texto_secundario" android:layout_marginTop="8dp" android:gravity="center" />
+</LinearLayout>
