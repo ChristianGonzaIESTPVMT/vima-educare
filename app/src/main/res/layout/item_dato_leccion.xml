@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="7dp"
+    android:orientation="vertical"
+    android:background="@drawable/bg_tarjeta_carrera"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:paddingTop="9dp"
+    android:paddingBottom="9dp">
+
+    <TextView
+        android:id="@+id/texto_nombre_dato_leccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/vima_texto_principal"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:lineSpacingExtra="3dp" />
+
+    <TextView
+        android:id="@+id/texto_valor_dato_leccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/vima_verde_texto"
+        android:textSize="14sp"
+        android:lineSpacingExtra="3dp" />
+</LinearLayout>

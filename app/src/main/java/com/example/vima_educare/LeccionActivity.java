@@ -1,5 +1,6 @@
 package com.example.vima_educare;
 
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteException;
@@ -53,9 +54,24 @@ public class LeccionActivity extends AppCompatActivity {
         botonFinalizar = findViewById(R.id.boton_finalizar_leccion);
         textoEstado = findViewById(R.id.texto_estado_contenido);
         mostrarContenido();
-        findViewById(R.id.boton_regresar_signos).setOnClickListener(v -> finish());
-        findViewById(R.id.boton_cuestionario).setOnClickListener(v -> abrirCuestionario());
-        botonFinalizar.setOnClickListener(v -> finalizarLeccion());
+        findViewById(R.id.boton_regresar_signos).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
+        findViewById(R.id.boton_cuestionario).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirCuestionario();
+            }
+        });
+        botonFinalizar.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finalizarLeccion();
+            }
+        });
         actualizarEstado();
     }
 
@@ -87,40 +103,32 @@ public class LeccionActivity extends AppCompatActivity {
                 contenido.setBackgroundResource(R.drawable.bg_tarjeta_aprende);
             }
             for (String parrafo : seccion[1].split("\n")) {
-                if (parrafo.contains("|")) {
-                    String[] partes = parrafo.split("\\|", 2);
-                    LinearLayout bloque = new LinearLayout(this);
-                    bloque.setOrientation(LinearLayout.VERTICAL);
-                    bloque.setBackgroundResource(R.drawable.bg_tarjeta_carrera);
-                    bloque.setPadding(dp(12), dp(9), dp(12), dp(9));
-                    LinearLayout.LayoutParams parametros = new LinearLayout.LayoutParams(-1, -2);
-                    parametros.bottomMargin = dp(7);
-                    bloque.addView(crearTexto(partes[0], true, R.color.vima_texto_principal));
-                    bloque.addView(crearTexto(partes[1], false, R.color.vima_verde_texto));
-                    contenido.addView(bloque, parametros);
+                int separador = parrafo.indexOf('|');
+                if (separador >= 0) {
+                    mostrarDato(contenido, parrafo.substring(0, separador),
+                            parrafo.substring(separador + 1));
                 } else {
-                    TextView texto = crearTexto(parrafo, false, R.color.vima_texto_secundario);
-                    LinearLayout.LayoutParams parametros = new LinearLayout.LayoutParams(-1, -2);
-                    parametros.bottomMargin = dp(5);
-                    contenido.addView(texto, parametros);
+                    mostrarParrafo(contenido, parrafo);
                 }
             }
             contenedor.addView(tarjeta);
         }
     }
 
-    private TextView crearTexto(String valor, boolean negrita, int color) {
-        TextView texto = new TextView(this);
-        texto.setText(valor);
-        texto.setTextSize(14);
-        texto.setTextColor(ContextCompat.getColor(this, color));
-        texto.setLineSpacing(dp(3), 1f);
-        if (negrita) texto.setTypeface(null, android.graphics.Typeface.BOLD);
-        return texto;
+    private void mostrarDato(LinearLayout contenido, String nombre, String valor) {
+        View bloque = getLayoutInflater().inflate(R.layout.item_dato_leccion, contenido, false);
+        TextView textoNombre = bloque.findViewById(R.id.texto_nombre_dato_leccion);
+        TextView textoValor = bloque.findViewById(R.id.texto_valor_dato_leccion);
+        textoNombre.setText(nombre);
+        textoValor.setText(valor);
+        contenido.addView(bloque);
     }
 
-    private int dp(int valor) {
-        return Math.round(valor * getResources().getDisplayMetrics().density);
+    private void mostrarParrafo(LinearLayout contenido, String parrafo) {
+        TextView texto = (TextView) getLayoutInflater().inflate(
+                R.layout.item_parrafo_leccion, contenido, false);
+        texto.setText(parrafo);
+        contenido.addView(texto);
     }
 
     private boolean estaCompletada(String id) {
@@ -173,13 +181,21 @@ public class LeccionActivity extends AppCompatActivity {
                     .setMessage(getString(R.string.vima_lec_confirmacion_texto,
                             getString(leccion.titulo), total, lecciones.length, porcentaje))
                     .setPositiveButton(getString(R.string.vima_lec_siguiente, getString(siguiente.titulo)),
-                            (dialogo, opcion) -> {
-                                Intent intencion = new Intent(this, LeccionActivity.class);
-                                intencion.putExtra(EXTRA_LECCION, siguiente.id);
-                                startActivity(intencion);
-                                finish();
+                            new DialogInterface.OnClickListener() {
+                                @Override
+                                public void onClick(DialogInterface dialogo, int opcion) {
+                                    Intent intencion = new Intent(LeccionActivity.this, LeccionActivity.class);
+                                    intencion.putExtra(EXTRA_LECCION, siguiente.id);
+                                    startActivity(intencion);
+                                    finish();
+                                }
                             })
-                    .setNegativeButton(R.string.vima_lec_volver, (dialogo, opcion) -> finish())
+                    .setNegativeButton(R.string.vima_lec_volver, new DialogInterface.OnClickListener() {
+                        @Override
+                        public void onClick(DialogInterface dialogo, int opcion) {
+                            finish();
+                        }
+                    })
                     .show();
         } catch (SQLiteException error) {
             Toast.makeText(this, R.string.vima_lec_error, Toast.LENGTH_LONG).show();

@@ -82,16 +82,22 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
         });
 
         // Aplicar el texto escrito solamente cuando se pulsa Buscar.
-        findViewById(R.id.boton_buscar_instrumento).setOnClickListener(v -> {
-            consulta = buscador.getText().toString();
-            mostrarInstrumentos();
+        findViewById(R.id.boton_buscar_instrumento).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                consulta = buscador.getText().toString();
+                mostrarInstrumentos();
+            }
         });
-        findViewById(R.id.limpiar_instrumentos).setOnClickListener(v -> {
-            consulta = "";
-            buscador.setText("");
-            filtro = 0;
-            categorias.setSelection(0);
-            mostrarInstrumentos();
+        findViewById(R.id.limpiar_instrumentos).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                consulta = "";
+                buscador.setText("");
+                filtro = 0;
+                categorias.setSelection(0);
+                mostrarInstrumentos();
+            }
         });
     }
 
@@ -115,32 +121,36 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
             if (!coincideCategoria || !coincideNombre) continue;
 
             if (cantidad % 2 == 0) {
-                fila = new LinearLayout(this);
-                fila.setOrientation(LinearLayout.HORIZONTAL);
-                fila.setClipChildren(false);
-                fila.setClipToPadding(false);
-                contenedor.addView(fila, new LinearLayout.LayoutParams(
-                        LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+                fila = (LinearLayout) getLayoutInflater().inflate(
+                        R.layout.fila_instrumentos, contenedor, false);
+                contenedor.addView(fila);
             }
-            View tarjeta = getLayoutInflater().inflate(R.layout.item_instrumento, fila, false);
-            ((ImageView) tarjeta.findViewById(R.id.foto_instrumento)).setImageResource(instrumento.foto);
-            ((TextView) tarjeta.findViewById(R.id.categoria_instrumento)).setText(DatosInstrumentos.nombreFiltro(instrumento.categoria));
-            ((TextView) tarjeta.findViewById(R.id.nombre_instrumento)).setText(instrumento.nombre);
-            ((TextView) tarjeta.findViewById(R.id.breve_instrumento)).setText(instrumento.breve);
-            tarjeta.setOnClickListener(v -> abrirFicha(instrumento));
-            fila.addView(tarjeta);
+            agregarTarjeta(fila, instrumento);
             cantidad++;
         }
         // Mantener dos columnas incluso cuando el último resultado queda solo.
         if (cantidad % 2 != 0 && fila != null) {
-            View espacio = new View(this);
-            LinearLayout.LayoutParams parametros = new LinearLayout.LayoutParams(0, 0, 1f);
-            int margen = Math.round(4 * getResources().getDisplayMetrics().density);
-            parametros.setMargins(margen, margen, margen, margen);
-            fila.addView(espacio, parametros);
+            View espacio = getLayoutInflater().inflate(
+                    R.layout.espacio_instrumento, fila, false);
+            fila.addView(espacio);
         }
         contador.setText(getString(R.string.vima_ins_resultados, cantidad));
         sinResultados.setVisibility(cantidad == 0 ? View.VISIBLE : View.GONE);
+    }
+
+    private void agregarTarjeta(LinearLayout fila, Instrumento instrumento) {
+        View tarjeta = getLayoutInflater().inflate(R.layout.item_instrumento, fila, false);
+        ((ImageView) tarjeta.findViewById(R.id.foto_instrumento)).setImageResource(instrumento.foto);
+        ((TextView) tarjeta.findViewById(R.id.categoria_instrumento)).setText(DatosInstrumentos.nombreFiltro(instrumento.categoria));
+        ((TextView) tarjeta.findViewById(R.id.nombre_instrumento)).setText(instrumento.nombre);
+        ((TextView) tarjeta.findViewById(R.id.breve_instrumento)).setText(instrumento.breve);
+        tarjeta.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirFicha(instrumento);
+            }
+        });
+        fila.addView(tarjeta);
     }
 
     private void abrirFicha(Instrumento instrumento) {
@@ -150,15 +160,43 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
     }
 
     private void configurarNavegacion() {
-        findViewById(R.id.boton_regresar_instrumental).setOnClickListener(v -> finish());
-        findViewById(R.id.nav_inicio).setOnClickListener(v -> abrirPantalla(MainActivity.class));
-        findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
-        findViewById(R.id.nav_aprende).setOnClickListener(v -> abrirPantalla(AprendeActivity.class));
-        findViewById(R.id.nav_practica).setOnClickListener(v -> abrirPantalla(PracticaActivity.class));
-        findViewById(R.id.boton_cuestionario_instrumental).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, CuestionarioActivity.class);
-            intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, "instrumental");
-            startActivity(intencion);
+        findViewById(R.id.boton_regresar_instrumental).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
+        findViewById(R.id.nav_inicio).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(MainActivity.class);
+            }
+        });
+        findViewById(R.id.nav_carrera).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(CarreraActivity.class);
+            }
+        });
+        findViewById(R.id.nav_aprende).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(AprendeActivity.class);
+            }
+        });
+        findViewById(R.id.nav_practica).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(PracticaActivity.class);
+            }
+        });
+        findViewById(R.id.boton_cuestionario_instrumental).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(InstrumentalMedicoActivity.this, CuestionarioActivity.class);
+                intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, "instrumental");
+                startActivity(intencion);
+            }
         });
     }
 
