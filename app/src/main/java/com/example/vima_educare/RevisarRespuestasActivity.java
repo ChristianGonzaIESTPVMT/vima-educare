@@ -2,17 +2,18 @@ package com.example.vima_educare;
 
 import android.os.Bundle;
 import android.view.View;
+import android.widget.Button;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
+
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
-import android.widget.Button;
-import android.widget.LinearLayout;
-import android.widget.ScrollView;
-import androidx.core.content.ContextCompat;
 
 public class RevisarRespuestasActivity extends AppCompatActivity {
     private ResultadoEvaluacion resultado;
@@ -40,15 +41,37 @@ public class RevisarRespuestasActivity extends AppCompatActivity {
         if (savedInstanceState != null) posicion = savedInstanceState.getInt("posicion", 0);
         if (posicion < 0 || posicion >= resultado.total) posicion = 0;
         ((TextView) findViewById(R.id.nombre_revision)).setText(resultado.nombre);
-        findViewById(R.id.boton_regresar_revision).setOnClickListener(v -> finish());
-        findViewById(R.id.boton_anterior_revision).setOnClickListener(v -> {
-            if (posicion > 0) { posicion--; mostrarPregunta(); }
-        });
-        findViewById(R.id.boton_siguiente_revision).setOnClickListener(v -> {
-            if (posicion == resultado.total - 1) finish();
-            else { posicion++; mostrarPregunta(); }
-        });
+        configurarEventos();
         mostrarPregunta();
+    }
+
+    private void configurarEventos() {
+        findViewById(R.id.boton_regresar_revision).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
+        findViewById(R.id.boton_anterior_revision).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (posicion > 0) {
+                    posicion--;
+                    mostrarPregunta();
+                }
+            }
+        });
+        findViewById(R.id.boton_siguiente_revision).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (posicion == resultado.total - 1) {
+                    finish();
+                } else {
+                    posicion++;
+                    mostrarPregunta();
+                }
+            }
+        });
     }
 
     private void mostrarPregunta() {
@@ -82,7 +105,13 @@ public class RevisarRespuestasActivity extends AppCompatActivity {
             opciones[i].setTextColor(ContextCompat.getColor(this, esCorrecta ? R.color.vima_carrera_icono :
                     seleccionada ? R.color.vima_res_rojo : R.color.vima_texto_principal));
         }
-        ((TextView) findViewById(R.id.explicacion_revision)).setText(pregunta.explicacion);
+        TextView explicacion = findViewById(R.id.explicacion_revision);
+        if (correcta.equals(letras[pregunta.correcta])) {
+            explicacion.setText(pregunta.explicacion);
+        } else {
+            // Evitar presentar una explicación actual como si fuera la de una clave anterior.
+            explicacion.setText(R.string.vima_res_clave_actualizada);
+        }
         findViewById(R.id.boton_anterior_revision).setEnabled(posicion > 0);
         ((Button) findViewById(R.id.boton_siguiente_revision)).setText(posicion == resultado.total - 1
                 ? R.string.vima_res_volver_resultados : R.string.vima_res_siguiente);

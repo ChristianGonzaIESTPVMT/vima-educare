@@ -1,5 +1,6 @@
 package com.example.vima_educare;
 
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteException;
@@ -52,23 +53,37 @@ public class CuestionarioActivity extends AppCompatActivity {
             return insets;
         });
 
+        if (!cargarCuestionario(savedInstanceState)) {
+            Toast.makeText(this, R.string.vima_eval_invalido, Toast.LENGTH_SHORT).show();
+            finish();
+            return;
+        }
+        inicializarControles();
+        baseDatos = new DatabaseHelper(this);
+        prepararRespuestas();
+        recuperarEstado(savedInstanceState);
+        configurarEventos();
+        mostrarPregunta();
+        if (finalizado) mostrarResultado();
+    }
+
+    // Seleccionar las preguntas y configurar la cabecera según el tipo de evaluación.
+    private boolean cargarCuestionario(Bundle estado) {
         String id = getIntent().getStringExtra(EXTRA_CUESTIONARIO);
         general = ID_GENERAL.equals(id);
         Leccion leccion = DatosLecciones.buscarLeccion(id);
         boolean instrumental = "instrumental".equals(id);
         if (general) {
-            if (savedInstanceState == null) {
+            if (estado == null) {
                 preguntas = DatosPreguntas.obtenerEvaluacionGeneral();
             } else {
-                preguntas = DatosPreguntas.recuperarPreguntas(savedInstanceState.getStringArray("orden_preguntas"));
+                preguntas = DatosPreguntas.recuperarPreguntas(estado.getStringArray("orden_preguntas"));
             }
         } else {
             preguntas = DatosPreguntas.obtenerPreguntas(id);
         }
         if (preguntas.length == 0 || (!general && !instrumental && leccion == null)) {
-            Toast.makeText(this, R.string.vima_eval_invalido, Toast.LENGTH_SHORT).show();
-            finish();
-            return;
+            return false;
         }
         if (general) {
             nombre = getString(R.string.vima_gen_titulo);
@@ -83,59 +98,77 @@ public class CuestionarioActivity extends AppCompatActivity {
                     ? R.string.vima_eval_subtitulo : R.string.vima_eval_subtitulo_signos);
             ((ImageView) findViewById(R.id.foto_cuestionario)).setImageResource(instrumental
                     ? R.drawable.instrumental_medico_portada : R.drawable.signos_vitales_portada);
-            if (!instrumental) findViewById(R.id.banner_cuestionario).setBackgroundResource(R.drawable.bg_tarjeta_carrera);
+            if (!instrumental) {
+                findViewById(R.id.banner_cuestionario).setBackgroundResource(R.drawable.bg_tarjeta_carrera);
+            }
         }
         ((TextView) findViewById(R.id.titulo_cuestionario)).setText(nombre);
+        return true;
+    }
 
+    private void inicializarControles() {
         grupo = findViewById(R.id.grupo_alternativas);
         opciones = new RadioButton[]{findViewById(R.id.alternativa_a), findViewById(R.id.alternativa_b),
                 findViewById(R.id.alternativa_c), findViewById(R.id.alternativa_d)};
         boton = findViewById(R.id.boton_comprobar);
         retroalimentacion = findViewById(R.id.tarjeta_retroalimentacion);
-        baseDatos = new DatabaseHelper(this);
-        prepararRespuestas();
-        if (savedInstanceState != null) {
-            int[] anteriores = savedInstanceState.getIntArray("respuestas");
-            if (anteriores != null && anteriores.length == preguntas.length) {
-                respuestas = anteriores;
-                posicion = savedInstanceState.getInt("posicion");
-                aciertos = savedInstanceState.getInt("aciertos");
-                seleccion = savedInstanceState.getInt("seleccion", -1);
-                confirmada = savedInstanceState.getBoolean("confirmada");
-                finalizado = savedInstanceState.getBoolean("finalizado");
-                guardado = savedInstanceState.getBoolean("guardado");
-                idEvaluacion = savedInstanceState.getLong("id_evaluacion", -1);
-            }
-        }
+    }
 
-        grupo.setOnCheckedChangeListener((radioGroup, checkedId) -> {
-            if (!confirmada && !finalizado) {
-                seleccion = -1;
-                for (int i = 0; i < opciones.length; i++) {
-                    if (opciones[i].getId() == checkedId) seleccion = i;
+    private void prepararRespuestas() {
+        respuestas = new int[preguntas.length];
+        for (int i = 0; i < respuestas.length; i++) {
+            respuestas[i] = -1;
+        }
+    }
+
+    // Conservar el avance de un intento cuando Android recrea la pantalla.
+    private void recuperarEstado(Bundle estado) {
+        if (estado == null) return;
+        int[] anteriores = estado.getIntArray("respuestas");
+        if (anteriores == null || anteriores.length != preguntas.length) return;
+        respuestas = anteriores;
+        posicion = estado.getInt("posicion");
+        aciertos = estado.getInt("aciertos");
+        seleccion = estado.getInt("seleccion", -1);
+        confirmada = estado.getBoolean("confirmada");
+        finalizado = estado.getBoolean("finalizado");
+        guardado = estado.getBoolean("guardado");
+        idEvaluacion = estado.getLong("id_evaluacion", -1);
+    }
+
+    private void configurarEventos() {
+        grupo.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(RadioGroup radioGroup, int checkedId) {
+                if (!confirmada && !finalizado) {
+                    seleccion = -1;
+                    for (int i = 0; i < opciones.length; i++) {
+                        if (opciones[i].getId() == checkedId) seleccion = i;
+                    }
+                    boton.setEnabled(seleccion != -1);
                 }
-                boton.setEnabled(seleccion != -1);
             }
         });
-        boton.setOnClickListener(v -> {
-            if (finalizado) return;
-            if (confirmada) avanzar();
-            else comprobarRespuesta();
+        boton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (finalizado) return;
+                if (confirmada) avanzar();
+                else comprobarRespuesta();
+            }
         });
-        findViewById(R.id.boton_regresar_cuestionario).setOnClickListener(v -> solicitarSalida());
+        findViewById(R.id.boton_regresar_cuestionario).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                solicitarSalida();
+            }
+        });
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override
             public void handleOnBackPressed() {
                 solicitarSalida();
             }
         });
-        mostrarPregunta();
-        if (finalizado) mostrarResultado();
-    }
-
-    private void prepararRespuestas() {
-        respuestas = new int[preguntas.length];
-        for (int i = 0; i < respuestas.length; i++) respuestas[i] = -1;
     }
 
     private void mostrarPregunta() {
@@ -149,14 +182,7 @@ public class CuestionarioActivity extends AppCompatActivity {
         ((TextView) findViewById(R.id.numero_pregunta)).setText(
                 getString(R.string.vima_eval_numero, posicion + 1));
         ((TextView) findViewById(R.id.enunciado_pregunta)).setText(pregunta.enunciado);
-
-        LinearLayout segmentos = findViewById(R.id.segmentos_cuestionario);
-        for (int i = 0; i < segmentos.getChildCount(); i++) {
-            View segmento = segmentos.getChildAt(i);
-            segmento.setVisibility(i < preguntas.length ? View.VISIBLE : View.GONE);
-            segmento.setBackgroundColor(ContextCompat.getColor(this,
-                    i <= posicion ? R.color.vima_turquesa : R.color.vima_borde));
-        }
+        actualizarBarra();
 
         grupo.clearCheck();
         for (int i = 0; i < opciones.length; i++) {
@@ -177,6 +203,16 @@ public class CuestionarioActivity extends AppCompatActivity {
         scroll.smoothScrollTo(0, 0);
     }
 
+    private void actualizarBarra() {
+        LinearLayout segmentos = findViewById(R.id.segmentos_cuestionario);
+        for (int i = 0; i < segmentos.getChildCount(); i++) {
+            View segmento = segmentos.getChildAt(i);
+            segmento.setVisibility(i < preguntas.length ? View.VISIBLE : View.GONE);
+            segmento.setBackgroundColor(ContextCompat.getColor(this,
+                    i <= posicion ? R.color.vima_turquesa : R.color.vima_borde));
+        }
+    }
+
     private void comprobarRespuesta() {
         if (seleccion == -1 || confirmada || finalizado) return;
         respuestas[posicion] = seleccion;
@@ -186,23 +222,35 @@ public class CuestionarioActivity extends AppCompatActivity {
     }
 
     private void mostrarRetroalimentacion() {
-        Pregunta pregunta = preguntas[posicion];
-        // En modo general no se revela la clave, el acierto ni la explicación.
-        if (general) {
-            for (RadioButton opcion : opciones) opcion.setEnabled(false);
-            retroalimentacion.setBackgroundResource(R.drawable.bg_tarjeta_aprende);
-            TextView titulo = findViewById(R.id.titulo_retroalimentacion);
-            titulo.setText(R.string.vima_gen_registrada);
-            titulo.setTextColor(ContextCompat.getColor(this, R.color.vima_aprende_icono));
-            findViewById(R.id.clave_pregunta).setVisibility(View.GONE);
-            ((TextView) findViewById(R.id.explicacion_pregunta)).setText(R.string.vima_gen_continuar);
-            retroalimentacion.setVisibility(View.VISIBLE);
-            boton.setEnabled(!finalizado);
-            boton.setText(posicion == preguntas.length - 1 ? R.string.vima_gen_finalizar : R.string.vima_eval_siguiente);
-            return;
-        }
-        boolean correcta = respuestas[posicion] == pregunta.correcta;
         for (RadioButton opcion : opciones) opcion.setEnabled(false);
+        if (general) {
+            mostrarConfirmacionGeneral();
+        } else {
+            mostrarCorreccionTematica();
+        }
+        retroalimentacion.setVisibility(View.VISIBLE);
+        boton.setEnabled(!finalizado);
+        if (posicion == preguntas.length - 1) {
+            boton.setText(general ? R.string.vima_gen_finalizar : R.string.vima_eval_finalizar);
+        } else {
+            boton.setText(R.string.vima_eval_siguiente);
+        }
+    }
+
+    // Evaluación general: no revelar la respuesta correcta durante el intento.
+    private void mostrarConfirmacionGeneral() {
+        retroalimentacion.setBackgroundResource(R.drawable.bg_tarjeta_aprende);
+        TextView titulo = findViewById(R.id.titulo_retroalimentacion);
+        titulo.setText(R.string.vima_gen_registrada);
+        titulo.setTextColor(ContextCompat.getColor(this, R.color.vima_aprende_icono));
+        findViewById(R.id.clave_pregunta).setVisibility(View.GONE);
+        ((TextView) findViewById(R.id.explicacion_pregunta)).setText(R.string.vima_gen_continuar);
+    }
+
+    // Cuestionario temático: mostrar la clave y su explicación.
+    private void mostrarCorreccionTematica() {
+        Pregunta pregunta = preguntas[posicion];
+        boolean correcta = respuestas[posicion] == pregunta.correcta;
         opciones[pregunta.correcta].setBackgroundResource(R.drawable.bg_tarjeta_carrera);
         if (!correcta && respuestas[posicion] >= 0) {
             opciones[respuestas[posicion]].setBackgroundResource(R.drawable.bg_tarjeta_mi_aprendizaje);
@@ -212,12 +260,11 @@ public class CuestionarioActivity extends AppCompatActivity {
         TextView titulo = findViewById(R.id.titulo_retroalimentacion);
         titulo.setText(correcta ? R.string.vima_eval_correcta : R.string.vima_eval_incorrecta);
         titulo.setTextColor(ContextCompat.getColor(this, correcta ? R.color.vima_carrera_icono : R.color.vima_texto_principal));
-        ((TextView) findViewById(R.id.clave_pregunta)).setText(getString(R.string.vima_eval_clave,
+        TextView clave = findViewById(R.id.clave_pregunta);
+        clave.setVisibility(View.VISIBLE);
+        clave.setText(getString(R.string.vima_eval_clave,
                 letras[pregunta.correcta], getString(pregunta.alternativas[pregunta.correcta])));
         ((TextView) findViewById(R.id.explicacion_pregunta)).setText(pregunta.explicacion);
-        retroalimentacion.setVisibility(View.VISIBLE);
-        boton.setEnabled(!finalizado);
-        boton.setText(posicion == preguntas.length - 1 ? R.string.vima_eval_finalizar : R.string.vima_eval_siguiente);
     }
 
     private void avanzar() {
@@ -234,31 +281,37 @@ public class CuestionarioActivity extends AppCompatActivity {
 
     private void finalizarCuestionario() {
         if (finalizado) return;
-        for (int respuesta : respuestas) if (respuesta < 0) return;
+        for (int respuesta : respuestas) {
+            if (respuesta < 0) return;
+        }
         finalizado = true;
         boton.setEnabled(false);
-        // Una transacción conserva la evaluación y todas sus respuestas juntas.
+        idEvaluacion = guardarEvaluacion();
+        guardado = idEvaluacion > 0;
+        mostrarResultado();
+    }
+
+    // Guardar el intento y sus respuestas en una única transacción SQLite.
+    private long guardarEvaluacion() {
         try {
             SQLiteDatabase db = baseDatos.getWritableDatabase();
             db.beginTransaction();
             try {
-                idEvaluacion = baseDatos.insertarEvaluacion(nombre, general ? "general" : "tematico", preguntas.length, aciertos);
-                if (idEvaluacion == -1) throw new SQLiteException("No se pudo guardar la evaluación");
+                long id = baseDatos.insertarEvaluacion(nombre, general ? "general" : "tematico", preguntas.length, aciertos);
+                if (id == -1) return -1;
                 for (int i = 0; i < preguntas.length; i++) {
-                    boolean insertada = baseDatos.insertarRespuesta(idEvaluacion, preguntas[i].id,
+                    boolean insertada = baseDatos.insertarRespuesta(id, preguntas[i].id,
                             letras[respuestas[i]], letras[preguntas[i].correcta]);
-                    if (!insertada) throw new SQLiteException("No se pudo guardar una respuesta");
+                    if (!insertada) return -1;
                 }
                 db.setTransactionSuccessful();
+                return id;
             } finally {
                 db.endTransaction();
             }
-            guardado = true;
-        } catch (SQLiteException e) {
-            guardado = false;
-            idEvaluacion = -1;
+        } catch (SQLiteException error) {
+            return -1;
         }
-        mostrarResultado();
     }
 
     private void mostrarResultado() {
@@ -269,16 +322,25 @@ public class CuestionarioActivity extends AppCompatActivity {
             finish();
             return;
         }
-        // Si falla SQLite, mostrar el puntaje sin ofrecer una revisión no guardada.
         String resumen = getString(R.string.vima_eval_resumen, aciertos, preguntas.length,
                 preguntas.length - aciertos, aciertos * 100 / preguntas.length);
-        resumen += "\n\n" + getString(guardado ? R.string.vima_eval_guardado : R.string.vima_eval_error_guardar);
+        resumen += "\n\n" + getString(R.string.vima_eval_error_guardar);
         new AlertDialog.Builder(this)
                 .setTitle(general ? R.string.vima_gen_resultado : R.string.vima_eval_resultado)
                 .setMessage(resumen)
                 .setCancelable(false)
-                .setPositiveButton(R.string.vima_eval_volver, (dialogo, cual) -> finish())
-                .setNegativeButton(R.string.vima_eval_reintentar, (dialogo, cual) -> reiniciar())
+                .setPositiveButton(R.string.vima_eval_volver, new DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(DialogInterface dialogo, int cual) {
+                        finish();
+                    }
+                })
+                .setNegativeButton(R.string.vima_eval_reintentar, new DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(DialogInterface dialogo, int cual) {
+                        reiniciar();
+                    }
+                })
                 .show();
     }
 
@@ -300,7 +362,12 @@ public class CuestionarioActivity extends AppCompatActivity {
         new AlertDialog.Builder(this)
                 .setTitle(general ? R.string.vima_gen_abandonar : R.string.vima_eval_salir_titulo)
                 .setMessage(R.string.vima_eval_salir_mensaje)
-                .setPositiveButton(R.string.vima_eval_salir, (dialogo, cual) -> finish())
+                .setPositiveButton(R.string.vima_eval_salir, new DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(DialogInterface dialogo, int cual) {
+                        finish();
+                    }
+                })
                 .setNegativeButton(R.string.vima_eval_continuar, null)
                 .show();
     }

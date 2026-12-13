@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vima_res_clave_actualizada">La clave de esta pregunta se actualizó. Se conserva la respuesta y la calificación del intento original; la explicación actual no corresponde a esa clave.</string>
+</resources>
