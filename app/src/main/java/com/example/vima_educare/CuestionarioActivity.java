@@ -1,5 +1,7 @@
 package com.example.vima_educare;
 
+import android.content.Intent;
+import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteException;
 import android.os.Bundle;
 import android.view.View;
@@ -235,24 +237,39 @@ public class CuestionarioActivity extends AppCompatActivity {
         for (int respuesta : respuestas) if (respuesta < 0) return;
         finalizado = true;
         boton.setEnabled(false);
-        // Las dos operaciones de inserción ya existentes comparten el mismo identificador.
+        // Una transacción conserva la evaluación y todas sus respuestas juntas.
         try {
-            idEvaluacion = baseDatos.insertarEvaluacion(nombre, general ? "general" : "tematico", preguntas.length, aciertos);
-            guardado = idEvaluacion != -1;
-            if (guardado) {
+            SQLiteDatabase db = baseDatos.getWritableDatabase();
+            db.beginTransaction();
+            try {
+                idEvaluacion = baseDatos.insertarEvaluacion(nombre, general ? "general" : "tematico", preguntas.length, aciertos);
+                if (idEvaluacion == -1) throw new SQLiteException("No se pudo guardar la evaluación");
                 for (int i = 0; i < preguntas.length; i++) {
                     boolean insertada = baseDatos.insertarRespuesta(idEvaluacion, preguntas[i].id,
                             letras[respuestas[i]], letras[preguntas[i].correcta]);
-                    if (!insertada) guardado = false;
+                    if (!insertada) throw new SQLiteException("No se pudo guardar una respuesta");
                 }
+                db.setTransactionSuccessful();
+            } finally {
+                db.endTransaction();
             }
+            guardado = true;
         } catch (SQLiteException e) {
             guardado = false;
+            idEvaluacion = -1;
         }
         mostrarResultado();
     }
 
     private void mostrarResultado() {
+        if (guardado && idEvaluacion > 0) {
+            Intent intencion = new Intent(this, ResultadosActivity.class);
+            intencion.putExtra(ResultadoEvaluacion.EXTRA_ID, idEvaluacion);
+            startActivity(intencion);
+            finish();
+            return;
+        }
+        // Si falla SQLite, mostrar el puntaje sin ofrecer una revisión no guardada.
         String resumen = getString(R.string.vima_eval_resumen, aciertos, preguntas.length,
                 preguntas.length - aciertos, aciertos * 100 / preguntas.length);
         resumen += "\n\n" + getString(guardado ? R.string.vima_eval_guardado : R.string.vima_eval_error_guardar);

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <color name="vima_res_rojo">#B42318</color>
+    <color name="vima_res_rojo_fondo">#FDECEC</color>
+    <string name="vima_res_titulo">Resultados</string>
+    <string name="vima_res_puntaje">Puntaje obtenido</string>
+    <string name="vima_res_aciertos">%1$d de %2$d aciertos</string>
+    <string name="vima_res_correctas">Correctas</string>
+    <string name="vima_res_incorrectas">Incorrectas</string>
+    <string name="vima_res_revisar">Revisar respuestas</string>
+    <string name="vima_res_reintentar">Volver a intentar</string>
+    <string name="vima_res_practica">Volver a Practica</string>
+    <string name="vima_res_regresar">← Resultados</string>
+    <string name="vima_res_tu_correcta">Tu respuesta · Correcta</string>
+    <string name="vima_res_tu_respuesta">Tu respuesta</string>
+    <string name="vima_res_clave">Respuesta correcta</string>
+    <string name="vima_res_explicacion">Explicación</string>
+    <string name="vima_res_anterior">Anterior</string>
+    <string name="vima_res_siguiente">Siguiente</string>
+    <string name="vima_res_volver_resultados">Volver a resultados</string>
+    <string name="vima_res_invalido">No se pudo recuperar un intento completo y válido.</string>
+</resources>
