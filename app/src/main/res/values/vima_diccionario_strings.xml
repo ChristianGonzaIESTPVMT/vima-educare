@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_dic_etiqueta">CUIDADOS BÁSICOS DE ENFERMERÍA</string>
+    <string name="vima_dic_intro">Consulta y aprende el significado de los términos utilizados en el ámbito de la salud.</string>
+    <string name="vima_dic_encuentra">Encuentra un término</string>
+    <string name="vima_dic_hint">Buscar término...</string>
+    <string name="vima_dic_buscar">Buscar término</string>
+    <string name="vima_dic_listado">Términos de Enfermería</string>
+    <string name="vima_dic_busqueda_resultados">Resultados de búsqueda</string>
+    <string name="vima_dic_resultados">%1$d de %2$d</string>
+    <string name="vima_dic_total_inicial">60 de 60</string>
+    <string name="vima_dic_mostrar_todos">Mostrar todos los términos</string>
+    <string name="vima_dic_vacio_titulo">No se encontraron términos</string>
+    <string name="vima_dic_vacio_desc">Intenta buscar con otra palabra o abreviatura.</string>
+</resources>

@@ -39,7 +39,10 @@ public class CuidadosBasicosActivity extends AppCompatActivity {
             Intent intencion = new Intent(this, InstrumentalMedicoActivity.class);
             startActivity(intencion);
         });
-        configurarMensaje(R.id.tarjeta_diccionario, R.string.vima_cui_diccionario_pendiente);
+        findViewById(R.id.tarjeta_diccionario).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, DiccionarioActivity.class);
+            startActivity(intencion);
+        });
     }
 
     private void configurarNavegacion() {
