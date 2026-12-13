@@ -2,36 +2,30 @@ package com.example.vima_educare;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.text.Editable;
-import android.text.TextWatcher;
 import android.view.View;
+import android.widget.AdapterView;
+import android.widget.ArrayAdapter;
 import android.widget.EditText;
+import android.widget.Spinner;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import java.text.Normalizer;
-import java.util.Locale;
-
 public class InstrumentalMedicoActivity extends AppCompatActivity {
     private final Instrumento[] instrumentos = DatosInstrumentos.obtenerInstrumentos();
-    private final int[] idsFiltros = {
-            R.id.filtro_instrumento_0, R.id.filtro_instrumento_1, R.id.filtro_instrumento_2,
-            R.id.filtro_instrumento_3, R.id.filtro_instrumento_4, R.id.filtro_instrumento_5,
-            R.id.filtro_instrumento_6
-    };
     private int filtro = 0;
+    private String consulta = "";
+    private Spinner categorias;
     private EditText buscador;
     private LinearLayout contenedor;
     private TextView contador;
-    private View sinResultados, limpiar;
+    private View sinResultados;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -49,11 +43,12 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
         contenedor = findViewById(R.id.contenedor_instrumentos);
         contador = findViewById(R.id.texto_resultados_instrumentos);
         sinResultados = findViewById(R.id.sin_instrumentos);
-        limpiar = findViewById(R.id.limpiar_instrumentos);
+        categorias = findViewById(R.id.spinner_categorias_instrumental);
 
         if (savedInstanceState != null) {
             filtro = savedInstanceState.getInt("filtro", 0);
-            if (filtro < 0 || filtro >= idsFiltros.length) filtro = 0;
+            if (filtro < 0 || filtro > 6) filtro = 0;
+            consulta = savedInstanceState.getString("consulta", "");
             buscador.setText(savedInstanceState.getString("busqueda", ""));
         }
         configurarFiltros();
@@ -62,51 +57,61 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
     }
 
     private void configurarFiltros() {
-        for (int i = 0; i < idsFiltros.length; i++) {
-            final int categoria = i;
-            findViewById(idsFiltros[i]).setOnClickListener(v -> {
-                filtro = categoria;
-                mostrarInstrumentos();
-            });
+        String[] opciones = new String[7];
+        opciones[0] = getString(R.string.vima_ins_todas_categorias);
+        for (int i = 1; i < opciones.length; i++) {
+            opciones[i] = getString(DatosInstrumentos.nombreFiltro(i));
         }
-        buscador.addTextChangedListener(new TextWatcher() {
+        ArrayAdapter<String> adaptador = new ArrayAdapter<>(this,
+                android.R.layout.simple_spinner_item, opciones);
+        adaptador.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        categorias.setAdapter(adaptador);
+        categorias.setSelection(filtro);
+
+        categorias.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
-            public void beforeTextChanged(CharSequence s, int start, int count, int after) { }
-            @Override
-            public void onTextChanged(CharSequence s, int start, int before, int count) {
-                mostrarInstrumentos();
+            public void onItemSelected(AdapterView<?> padre, View vista, int posicion, long id) {
+                if (filtro != posicion) {
+                    filtro = posicion;
+                    mostrarInstrumentos();
+                }
             }
+
             @Override
-            public void afterTextChanged(Editable s) { }
+            public void onNothingSelected(AdapterView<?> padre) { }
         });
-        limpiar.setOnClickListener(v -> {
-            filtro = 0;
+
+        // Aplicar el texto escrito solamente cuando se pulsa Buscar.
+        findViewById(R.id.boton_buscar_instrumento).setOnClickListener(v -> {
+            consulta = buscador.getText().toString();
+            mostrarInstrumentos();
+        });
+        findViewById(R.id.limpiar_instrumentos).setOnClickListener(v -> {
+            consulta = "";
             buscador.setText("");
+            filtro = 0;
+            categorias.setSelection(0);
             mostrarInstrumentos();
         });
     }
 
+    // Comparar nombres sin distinguir mayúsculas ni tildes.
     private String normalizar(String texto) {
-        return Normalizer.normalize(texto.toLowerCase(Locale.ROOT), Normalizer.Form.NFD)
-                .replaceAll("\\p{M}", "").trim();
+        return texto.trim().toLowerCase()
+                .replace('á', 'a').replace('é', 'e')
+                .replace('í', 'i').replace('ó', 'o')
+                .replace('ú', 'u').replace('ü', 'u')
+                .replace('ñ', 'n');
     }
 
     private void mostrarInstrumentos() {
-        String consulta = normalizar(buscador.getText().toString());
-        for (int i = 0; i < idsFiltros.length; i++) {
-            TextView opcion = findViewById(idsFiltros[i]);
-            boolean activo = i == filtro;
-            opcion.setBackgroundResource(activo ? R.drawable.bg_nav_seleccionado : R.drawable.bg_tarjeta_instituto);
-            opcion.setTextColor(ContextCompat.getColor(this, activo ? R.color.vima_turquesa_profundo : R.color.vima_texto_secundario));
-            opcion.setSelected(activo);
-        }
-
+        String palabra = normalizar(consulta);
         contenedor.removeAllViews();
         int cantidad = 0;
         LinearLayout fila = null;
         for (Instrumento instrumento : instrumentos) {
             boolean coincideCategoria = filtro == 0 || instrumento.categoria == filtro;
-            boolean coincideNombre = normalizar(getString(instrumento.nombre)).contains(consulta);
+            boolean coincideNombre = normalizar(getString(instrumento.nombre)).contains(palabra);
             if (!coincideCategoria || !coincideNombre) continue;
 
             if (cantidad % 2 == 0) {
@@ -136,7 +141,6 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
         }
         contador.setText(getString(R.string.vima_ins_resultados, cantidad));
         sinResultados.setVisibility(cantidad == 0 ? View.VISIBLE : View.GONE);
-        limpiar.setVisibility(filtro != 0 || buscador.length() > 0 ? View.VISIBLE : View.GONE);
     }
 
     private void abrirFicha(Instrumento instrumento) {
@@ -169,6 +173,7 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
     protected void onSaveInstanceState(Bundle estado) {
         estado.putInt("filtro", filtro);
         estado.putString("busqueda", buscador.getText().toString());
+        estado.putString("consulta", consulta);
         super.onSaveInstanceState(estado);
     }
 }

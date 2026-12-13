@@ -183,4 +183,7 @@
     <string name="vima_ins_item_30_definicion">Superficie de apoyo diseñada para trasladar pacientes.</string>
     <string name="vima_ins_item_30_finalidad">Facilitar el traslado seguro del paciente.</string>
     <string name="vima_ins_item_30_cuidado">Comprobar frenos y barandas cuando existan; limpiar entre pacientes.</string>
+    <string name="vima_ins_boton_buscar">Buscar instrumento</string>
+    <string name="vima_ins_filtrar_categoria">Filtrar por categoría</string>
+    <string name="vima_ins_todas_categorias">Todas las categorías</string>
 </resources>
