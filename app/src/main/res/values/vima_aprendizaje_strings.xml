@@ -23,4 +23,9 @@
     <string name="vima_mia_lecciones_pendiente">Mis lecciones se incorporará en el siguiente bloque.</string>
     <string name="vima_mia_evaluaciones_pendiente">Mis evaluaciones se incorporará próximamente.</string>
     <string name="vima_mia_local">Tu progreso se guarda en este dispositivo.</string>
+    <string name="vima_mil_etiqueta">MI APRENDIZAJE</string>
+    <string name="vima_mil_intro">Tu avance en Cuidados básicos de Enfermería.</string>
+    <string name="vima_mil_signos">Signos vitales</string>
+    <string name="vima_mil_seis">6 lecciones</string>
+    <string name="vima_mil_nota">Puedes volver a consultar cualquier lección, incluso si ya la completaste.</string>
 </resources>

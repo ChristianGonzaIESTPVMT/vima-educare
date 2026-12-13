@@ -91,8 +91,11 @@ public class MiAprendizajeActivity extends AppCompatActivity {
         ((TextView) findViewById(R.id.texto_apr_regresar)).setText(desdePractica
                 ? R.string.vima_nav_practica : R.string.vima_nav_inicio);
         findViewById(R.id.boton_apr_regresar).setOnClickListener(v -> finish());
-        findViewById(R.id.tarjeta_mis_lecciones).setOnClickListener(v ->
-                Toast.makeText(this, R.string.vima_mia_lecciones_pendiente, Toast.LENGTH_SHORT).show());
+        findViewById(R.id.tarjeta_mis_lecciones).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, MisLeccionesActivity.class);
+            intencion.putExtra(EXTRA_ORIGEN, desdePractica ? "practica" : "inicio");
+            startActivity(intencion);
+        });
         findViewById(R.id.tarjeta_mis_evaluaciones).setOnClickListener(v ->
                 Toast.makeText(this, R.string.vima_mia_evaluaciones_pendiente, Toast.LENGTH_SHORT).show());
     }
