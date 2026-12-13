@@ -6,7 +6,6 @@ import android.view.View;
 import android.widget.ImageView;
 import android.widget.ScrollView;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -53,9 +52,12 @@ public class CarreraActivity extends AppCompatActivity {
     }
 
     private void configurarPresentacion() {
-        findViewById(R.id.boton_leer_presentacion).setOnClickListener(v -> {
-            presentacionExpandida = !presentacionExpandida;
-            actualizarPresentacion();
+        findViewById(R.id.boton_leer_presentacion).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                presentacionExpandida = !presentacionExpandida;
+                actualizarPresentacion();
+            }
         });
     }
 
@@ -72,41 +74,54 @@ public class CarreraActivity extends AppCompatActivity {
     }
 
     private void configurarAccesos() {
-        findViewById(R.id.tarjeta_perfil_profesional).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, PerfilProfesionalActivity.class);
-            startActivity(intencion);
+        findViewById(R.id.tarjeta_perfil_profesional).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(CarreraActivity.this, PerfilProfesionalActivity.class);
+                startActivity(intencion);
+            }
         });
-        findViewById(R.id.tarjeta_plan_estudios).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, PlanEstudiosActivity.class);
-            startActivity(intencion);
+        findViewById(R.id.tarjeta_plan_estudios).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(CarreraActivity.this, PlanEstudiosActivity.class);
+                startActivity(intencion);
+            }
         });
     }
 
     private void configurarNavegacion() {
-        findViewById(R.id.nav_inicio).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, MainActivity.class);
-            intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
-            startActivity(intencion);
-            finish();
+        findViewById(R.id.nav_inicio).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(CarreraActivity.this, MainActivity.class);
+                intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                startActivity(intencion);
+                finish();
+            }
         });
-        findViewById(R.id.nav_carrera).setOnClickListener(v -> desplazamientoCarrera.smoothScrollTo(0, 0));
-        findViewById(R.id.nav_aprende).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, AprendeActivity.class);
-            intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
-            startActivity(intencion);
+        findViewById(R.id.nav_carrera).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                desplazamientoCarrera.smoothScrollTo(0, 0);
+            }
         });
-        findViewById(R.id.nav_practica).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, PracticaActivity.class);
-            intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
-            startActivity(intencion);
+        findViewById(R.id.nav_aprende).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(CarreraActivity.this, AprendeActivity.class);
+                intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                startActivity(intencion);
+            }
         });
-    }
-
-    private void configurarMensaje(int id, int mensajeId) {
-        View boton = findViewById(id);
-        if (boton != null) {
-            boton.setOnClickListener(v -> Toast.makeText(this, mensajeId, Toast.LENGTH_SHORT).show());
-        }
+        findViewById(R.id.nav_practica).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(CarreraActivity.this, PracticaActivity.class);
+                intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                startActivity(intencion);
+            }
+        });
     }
 
     @Override

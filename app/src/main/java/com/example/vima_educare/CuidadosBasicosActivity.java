@@ -3,7 +3,6 @@ package com.example.vima_educare;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -31,26 +30,60 @@ public class CuidadosBasicosActivity extends AppCompatActivity {
     }
 
     private void configurarAccesos() {
-        findViewById(R.id.tarjeta_signos).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, SignosVitalesActivity.class);
-            startActivity(intencion);
+        findViewById(R.id.tarjeta_signos).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(CuidadosBasicosActivity.this, SignosVitalesActivity.class);
+                startActivity(intencion);
+            }
         });
-        findViewById(R.id.tarjeta_instrumental).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, InstrumentalMedicoActivity.class);
-            startActivity(intencion);
+        findViewById(R.id.tarjeta_instrumental).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(CuidadosBasicosActivity.this, InstrumentalMedicoActivity.class);
+                startActivity(intencion);
+            }
         });
-        findViewById(R.id.tarjeta_diccionario).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, DiccionarioActivity.class);
-            startActivity(intencion);
+        findViewById(R.id.tarjeta_diccionario).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(CuidadosBasicosActivity.this, DiccionarioActivity.class);
+                startActivity(intencion);
+            }
         });
     }
 
     private void configurarNavegacion() {
-        findViewById(R.id.boton_regresar_aprende).setOnClickListener(v -> finish());
-        findViewById(R.id.nav_inicio).setOnClickListener(v -> abrirPantalla(MainActivity.class));
-        findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
-        findViewById(R.id.nav_aprende).setOnClickListener(v -> abrirPantalla(AprendeActivity.class));
-        findViewById(R.id.nav_practica).setOnClickListener(v -> abrirPantalla(PracticaActivity.class));
+        findViewById(R.id.boton_regresar_aprende).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
+        findViewById(R.id.nav_inicio).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(MainActivity.class);
+            }
+        });
+        findViewById(R.id.nav_carrera).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(CarreraActivity.class);
+            }
+        });
+        findViewById(R.id.nav_aprende).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(AprendeActivity.class);
+            }
+        });
+        findViewById(R.id.nav_practica).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(PracticaActivity.class);
+            }
+        });
     }
 
     private void abrirPantalla(Class<?> destino) {
@@ -60,8 +93,4 @@ public class CuidadosBasicosActivity extends AppCompatActivity {
         finish();
     }
 
-    private void configurarMensaje(int id, int mensajeId) {
-        findViewById(id).setOnClickListener(v ->
-                Toast.makeText(this, mensajeId, Toast.LENGTH_SHORT).show());
-    }
 }

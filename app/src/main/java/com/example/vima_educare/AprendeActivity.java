@@ -4,7 +4,6 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.ScrollView;
-import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -32,22 +31,48 @@ public class AprendeActivity extends AppCompatActivity {
     }
 
     private void configurarAccesos() {
-        findViewById(R.id.tarjeta_catalogo).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, CatalogoCompetenciasActivity.class);
-            startActivity(intencion);
+        findViewById(R.id.tarjeta_catalogo).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(AprendeActivity.this, CatalogoCompetenciasActivity.class);
+                startActivity(intencion);
+            }
         });
-        findViewById(R.id.tarjeta_cuidados).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, CuidadosBasicosActivity.class);
-            startActivity(intencion);
+        findViewById(R.id.tarjeta_cuidados).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(AprendeActivity.this, CuidadosBasicosActivity.class);
+                startActivity(intencion);
+            }
         });
     }
 
     private void configurarNavegacion() {
-        findViewById(R.id.nav_inicio).setOnClickListener(v -> abrirPantalla(MainActivity.class));
-        findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
+        findViewById(R.id.nav_inicio).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(MainActivity.class);
+            }
+        });
+        findViewById(R.id.nav_carrera).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(CarreraActivity.class);
+            }
+        });
         ScrollView desplazamiento = findViewById(R.id.desplazamiento_aprende);
-        findViewById(R.id.nav_aprende).setOnClickListener(v -> desplazamiento.smoothScrollTo(0, 0));
-        findViewById(R.id.nav_practica).setOnClickListener(v -> abrirPantalla(PracticaActivity.class));
+        findViewById(R.id.nav_aprende).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                desplazamiento.smoothScrollTo(0, 0);
+            }
+        });
+        findViewById(R.id.nav_practica).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(PracticaActivity.class);
+            }
+        });
     }
 
     private void abrirPantalla(Class<?> destino) {
@@ -57,8 +82,4 @@ public class AprendeActivity extends AppCompatActivity {
         finish();
     }
 
-    private void configurarMensaje(int id, int mensajeId) {
-        findViewById(id).setOnClickListener(v ->
-                Toast.makeText(this, mensajeId, Toast.LENGTH_SHORT).show());
-    }
 }

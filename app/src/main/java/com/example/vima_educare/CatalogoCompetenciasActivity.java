@@ -3,7 +3,6 @@ package com.example.vima_educare;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -37,19 +36,47 @@ public class CatalogoCompetenciasActivity extends AppCompatActivity {
     }
 
     private void configurarModulo(int id, int modulo) {
-        findViewById(id).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, ListadoCompetenciasActivity.class);
-            intencion.putExtra(DatosCompetencias.EXTRA_MODULO, modulo);
-            startActivity(intencion);
+        findViewById(id).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(CatalogoCompetenciasActivity.this, ListadoCompetenciasActivity.class);
+                intencion.putExtra(DatosCompetencias.EXTRA_MODULO, modulo);
+                startActivity(intencion);
+            }
         });
     }
 
     private void configurarNavegacion() {
-        findViewById(R.id.boton_regresar_aprende).setOnClickListener(v -> finish());
-        findViewById(R.id.nav_inicio).setOnClickListener(v -> abrirPantalla(MainActivity.class));
-        findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
-        findViewById(R.id.nav_aprende).setOnClickListener(v -> abrirPantalla(AprendeActivity.class));
-        findViewById(R.id.nav_practica).setOnClickListener(v -> abrirPantalla(PracticaActivity.class));
+        findViewById(R.id.boton_regresar_aprende).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
+        findViewById(R.id.nav_inicio).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(MainActivity.class);
+            }
+        });
+        findViewById(R.id.nav_carrera).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(CarreraActivity.class);
+            }
+        });
+        findViewById(R.id.nav_aprende).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(AprendeActivity.class);
+            }
+        });
+        findViewById(R.id.nav_practica).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                abrirPantalla(PracticaActivity.class);
+            }
+        });
     }
 
     private void abrirPantalla(Class<?> destino) {
@@ -59,8 +86,4 @@ public class CatalogoCompetenciasActivity extends AppCompatActivity {
         finish();
     }
 
-    private void configurarMensaje(int id, int mensajeId) {
-        findViewById(id).setOnClickListener(v ->
-                Toast.makeText(this, mensajeId, Toast.LENGTH_SHORT).show());
-    }
 }
