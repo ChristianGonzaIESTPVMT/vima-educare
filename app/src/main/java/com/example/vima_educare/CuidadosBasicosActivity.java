@@ -35,7 +35,10 @@ public class CuidadosBasicosActivity extends AppCompatActivity {
             Intent intencion = new Intent(this, SignosVitalesActivity.class);
             startActivity(intencion);
         });
-        configurarMensaje(R.id.tarjeta_instrumental, R.string.vima_cui_instrumental_pendiente);
+        findViewById(R.id.tarjeta_instrumental).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, InstrumentalMedicoActivity.class);
+            startActivity(intencion);
+        });
         configurarMensaje(R.id.tarjeta_diccionario, R.string.vima_cui_diccionario_pendiente);
     }
 

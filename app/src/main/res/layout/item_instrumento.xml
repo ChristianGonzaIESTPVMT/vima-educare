@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_tarjeta_instituto" android:elevation="2dp" android:clipToOutline="true" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+    <ImageView android:layout_width="match_parent" android:layout_height="112dp" android:id="@+id/foto_instrumento" android:scaleType="fitCenter" android:background="@color/vima_blanco" android:padding="7dp" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="10dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/vima_aprende_icono" android:textSize="11sp" android:id="@+id/categoria_instrumento" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/vima_texto_principal" android:textSize="15sp" android:id="@+id/nombre_instrumento" android:layout_marginTop="5dp" android:minLines="2" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/vima_texto_secundario" android:textSize="12sp" android:id="@+id/breve_instrumento" android:layout_marginTop="5dp" android:minLines="3" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/vima_turquesa_oscuro" android:textSize="13sp" android:layout_marginTop="8dp" android:gravity="center_vertical" android:minHeight="32dp" android:text="@string/vima_ins_ver_ficha" android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>
