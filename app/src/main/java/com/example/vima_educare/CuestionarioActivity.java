@@ -23,11 +23,13 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class CuestionarioActivity extends AppCompatActivity {
     public static final String EXTRA_CUESTIONARIO = "id_cuestionario";
+    public static final String ID_GENERAL = "general";
     private final String[] letras = {"A", "B", "C", "D"};
     private Pregunta[] preguntas;
     private int[] respuestas;
     private int posicion, aciertos, seleccion = -1;
     private boolean confirmada, finalizado, guardado;
+    private boolean general;
     private long idEvaluacion = -1;
     private String nombre;
     private RadioGroup grupo;
@@ -49,21 +51,39 @@ public class CuestionarioActivity extends AppCompatActivity {
         });
 
         String id = getIntent().getStringExtra(EXTRA_CUESTIONARIO);
-        preguntas = DatosPreguntas.obtenerPreguntas(id);
+        general = ID_GENERAL.equals(id);
         Leccion leccion = DatosLecciones.buscarLeccion(id);
         boolean instrumental = "instrumental".equals(id);
-        if (preguntas.length == 0 || (!instrumental && leccion == null)) {
+        if (general) {
+            if (savedInstanceState == null) {
+                preguntas = DatosPreguntas.obtenerEvaluacionGeneral();
+            } else {
+                preguntas = DatosPreguntas.recuperarPreguntas(savedInstanceState.getStringArray("orden_preguntas"));
+            }
+        } else {
+            preguntas = DatosPreguntas.obtenerPreguntas(id);
+        }
+        if (preguntas.length == 0 || (!general && !instrumental && leccion == null)) {
             Toast.makeText(this, R.string.vima_eval_invalido, Toast.LENGTH_SHORT).show();
             finish();
             return;
         }
-        nombre = getString(instrumental ? R.string.vima_cui_instrumental_titulo : leccion.titulo);
+        if (general) {
+            nombre = getString(R.string.vima_gen_titulo);
+            ((TextView) findViewById(R.id.etiqueta_cuestionario)).setText(R.string.vima_gen_etiqueta_preguntas);
+            ((TextView) findViewById(R.id.subtitulo_cuestionario)).setText(R.string.vima_gen_subtitulo);
+            ((TextView) findViewById(R.id.boton_regresar_cuestionario)).setText(R.string.vima_gen_salir);
+            findViewById(R.id.foto_cuestionario).setVisibility(View.GONE);
+            findViewById(R.id.banner_cuestionario).setBackgroundResource(R.drawable.bg_tarjeta_carrera);
+        } else {
+            nombre = getString(instrumental ? R.string.vima_cui_instrumental_titulo : leccion.titulo);
+            ((TextView) findViewById(R.id.subtitulo_cuestionario)).setText(instrumental
+                    ? R.string.vima_eval_subtitulo : R.string.vima_eval_subtitulo_signos);
+            ((ImageView) findViewById(R.id.foto_cuestionario)).setImageResource(instrumental
+                    ? R.drawable.instrumental_medico_portada : R.drawable.signos_vitales_portada);
+            if (!instrumental) findViewById(R.id.banner_cuestionario).setBackgroundResource(R.drawable.bg_tarjeta_carrera);
+        }
         ((TextView) findViewById(R.id.titulo_cuestionario)).setText(nombre);
-        ((TextView) findViewById(R.id.subtitulo_cuestionario)).setText(instrumental
-                ? R.string.vima_eval_subtitulo : R.string.vima_eval_subtitulo_signos);
-        ((ImageView) findViewById(R.id.foto_cuestionario)).setImageResource(instrumental
-                ? R.drawable.instrumental_medico_portada : R.drawable.signos_vitales_portada);
-        if (!instrumental) findViewById(R.id.banner_cuestionario).setBackgroundResource(R.drawable.bg_tarjeta_carrera);
 
         grupo = findViewById(R.id.grupo_alternativas);
         opciones = new RadioButton[]{findViewById(R.id.alternativa_a), findViewById(R.id.alternativa_b),
@@ -147,7 +167,7 @@ public class CuestionarioActivity extends AppCompatActivity {
         seleccion = seleccionAnterior;
         if (seleccion != -1) grupo.check(opciones[seleccion].getId());
         retroalimentacion.setVisibility(View.GONE);
-        boton.setText(R.string.vima_eval_comprobar);
+        boton.setText(general ? R.string.vima_gen_confirmar : R.string.vima_eval_comprobar);
         boton.setEnabled(seleccion != -1 && !finalizado);
         if (confirmada) mostrarRetroalimentacion();
         if (finalizado) boton.setEnabled(false);
@@ -165,6 +185,20 @@ public class CuestionarioActivity extends AppCompatActivity {
 
     private void mostrarRetroalimentacion() {
         Pregunta pregunta = preguntas[posicion];
+        // En modo general no se revela la clave, el acierto ni la explicación.
+        if (general) {
+            for (RadioButton opcion : opciones) opcion.setEnabled(false);
+            retroalimentacion.setBackgroundResource(R.drawable.bg_tarjeta_aprende);
+            TextView titulo = findViewById(R.id.titulo_retroalimentacion);
+            titulo.setText(R.string.vima_gen_registrada);
+            titulo.setTextColor(ContextCompat.getColor(this, R.color.vima_aprende_icono));
+            findViewById(R.id.clave_pregunta).setVisibility(View.GONE);
+            ((TextView) findViewById(R.id.explicacion_pregunta)).setText(R.string.vima_gen_continuar);
+            retroalimentacion.setVisibility(View.VISIBLE);
+            boton.setEnabled(!finalizado);
+            boton.setText(posicion == preguntas.length - 1 ? R.string.vima_gen_finalizar : R.string.vima_eval_siguiente);
+            return;
+        }
         boolean correcta = respuestas[posicion] == pregunta.correcta;
         for (RadioButton opcion : opciones) opcion.setEnabled(false);
         opciones[pregunta.correcta].setBackgroundResource(R.drawable.bg_tarjeta_carrera);
@@ -203,7 +237,7 @@ public class CuestionarioActivity extends AppCompatActivity {
         boton.setEnabled(false);
         // Las dos operaciones de inserción ya existentes comparten el mismo identificador.
         try {
-            idEvaluacion = baseDatos.insertarEvaluacion(nombre, "tematico", preguntas.length, aciertos);
+            idEvaluacion = baseDatos.insertarEvaluacion(nombre, general ? "general" : "tematico", preguntas.length, aciertos);
             guardado = idEvaluacion != -1;
             if (guardado) {
                 for (int i = 0; i < preguntas.length; i++) {
@@ -223,7 +257,7 @@ public class CuestionarioActivity extends AppCompatActivity {
                 preguntas.length - aciertos, aciertos * 100 / preguntas.length);
         resumen += "\n\n" + getString(guardado ? R.string.vima_eval_guardado : R.string.vima_eval_error_guardar);
         new AlertDialog.Builder(this)
-                .setTitle(R.string.vima_eval_resultado)
+                .setTitle(general ? R.string.vima_gen_resultado : R.string.vima_eval_resultado)
                 .setMessage(resumen)
                 .setCancelable(false)
                 .setPositiveButton(R.string.vima_eval_volver, (dialogo, cual) -> finish())
@@ -239,6 +273,7 @@ public class CuestionarioActivity extends AppCompatActivity {
         finalizado = false;
         guardado = false;
         idEvaluacion = -1;
+        if (general) preguntas = DatosPreguntas.obtenerEvaluacionGeneral();
         prepararRespuestas();
         mostrarPregunta();
     }
@@ -246,7 +281,7 @@ public class CuestionarioActivity extends AppCompatActivity {
     private void solicitarSalida() {
         if (finalizado) { finish(); return; }
         new AlertDialog.Builder(this)
-                .setTitle(R.string.vima_eval_salir_titulo)
+                .setTitle(general ? R.string.vima_gen_abandonar : R.string.vima_eval_salir_titulo)
                 .setMessage(R.string.vima_eval_salir_mensaje)
                 .setPositiveButton(R.string.vima_eval_salir, (dialogo, cual) -> finish())
                 .setNegativeButton(R.string.vima_eval_continuar, null)
@@ -257,6 +292,11 @@ public class CuestionarioActivity extends AppCompatActivity {
     protected void onSaveInstanceState(Bundle estado) {
         super.onSaveInstanceState(estado);
         if (preguntas == null || respuestas == null) return;
+        if (general) {
+            String[] orden = new String[preguntas.length];
+            for (int i = 0; i < preguntas.length; i++) orden[i] = preguntas[i].id;
+            estado.putStringArray("orden_preguntas", orden);
+        }
         estado.putIntArray("respuestas", respuestas);
         estado.putInt("posicion", posicion);
         estado.putInt("aciertos", aciertos);

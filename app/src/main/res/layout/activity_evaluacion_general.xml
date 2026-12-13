@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:id="@+id/main" android:background="@color/vima_fondo" android:clipChildren="false" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="10dp" android:paddingBottom="10dp">
+        <ImageView android:layout_width="@dimen/vima_logo_cabecera" android:layout_height="@dimen/vima_logo_cabecera" android:src="@drawable/logo_vima_educare" android:scaleType="fitCenter" android:contentDescription="@string/vima_nombre_app" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:layout_marginStart="10dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_nombre_app" android:textColor="@color/vima_texto_principal" android:textSize="@dimen/vima_texto_logo" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_subtitulo_app" android:textColor="@color/vima_texto_secundario" android:textSize="@dimen/vima_texto_subtitulo" />
+        </LinearLayout>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingBottom="20dp">
+            <TextView android:id="@+id/boton_regresar_general" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" android:text="@string/vima_gen_regresar" android:textColor="@color/vima_turquesa_oscuro" android:textStyle="bold" android:textSize="14sp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_tarjeta_carrera" android:clipToOutline="true">
+                <ImageView android:layout_width="match_parent" android:layout_height="132dp" android:src="@drawable/practica_portada" android:scaleType="centerCrop" android:contentDescription="@string/vima_pra_foto" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_etiqueta" android:textSize="11sp" android:textColor="@color/vima_carrera_icono" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_titulo" android:textSize="24sp" android:textColor="@color/vima_texto_principal" android:textStyle="bold" android:layout_marginTop="5dp" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_intro" android:textSize="14sp" android:textColor="@color/vima_texto_secundario" android:layout_marginTop="5dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_antes" android:textStyle="bold" android:textSize="18sp" android:textColor="@color/vima_texto_principal" android:layout_marginTop="18dp" android:layout_marginBottom="10dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_tarjeta_instituto" android:padding="14dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <ImageView android:layout_width="44dp" android:layout_height="44dp" android:padding="10dp" android:background="@drawable/bg_circulo_carrera" android:src="@drawable/ic_practica" app:tint="@color/vima_carrera_icono" android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_cantidad" android:textColor="@color/vima_texto_principal" android:textStyle="bold" android:textSize="15sp" />
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_cantidad_desc" android:textColor="@color/vima_texto_secundario" android:textSize="13sp" android:layout_marginTop="3dp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/vima_borde" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <ImageView android:layout_width="44dp" android:layout_height="44dp" android:padding="10dp" android:background="@drawable/bg_circulo_carrera" android:src="@drawable/ic_reloj" app:tint="@color/vima_carrera_icono" android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_tiempo" android:textColor="@color/vima_texto_principal" android:textStyle="bold" android:textSize="15sp" />
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_tiempo_desc" android:textColor="@color/vima_texto_secundario" android:textSize="13sp" android:layout_marginTop="3dp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/vima_borde" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <ImageView android:layout_width="44dp" android:layout_height="44dp" android:padding="10dp" android:background="@drawable/bg_circulo_carrera" android:src="@drawable/ic_escudo_check" app:tint="@color/vima_carrera_icono" android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_penalizacion" android:textColor="@color/vima_texto_principal" android:textStyle="bold" android:textSize="15sp" />
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_penalizacion_desc" android:textColor="@color/vima_texto_secundario" android:textSize="13sp" android:layout_marginTop="3dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_tarjeta_mi_aprendizaje" android:padding="14dp" android:layout_marginTop="14dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_aviso" android:textColor="@color/vima_texto_principal" android:textStyle="bold" android:textSize="15sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_gen_aviso_desc" android:textColor="@color/vima_texto_secundario" android:textSize="14sp" android:layout_marginTop="6dp" />
+            </LinearLayout>
+            <Button android:id="@+id/boton_iniciar_general" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50dp" android:text="@string/vima_gen_iniciar" android:textColor="@color/vima_blanco" android:textStyle="bold" android:textAllCaps="false" android:background="@drawable/bg_boton_descubrir" android:backgroundTint="@color/vima_carrera_icono" android:layout_marginTop="16dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/vima_apr_pie" android:textColor="@color/vima_texto_secundario" android:textSize="11sp" android:gravity="center" android:layout_marginTop="18dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

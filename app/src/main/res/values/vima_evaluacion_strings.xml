@@ -27,4 +27,27 @@
     <string name="vima_eval_volver">Regresar</string>
     <string name="vima_eval_invalido">Cuestionario no disponible.</string>
     <string name="vima_eval_imagen">Fotografía contextual del tema</string>
+    <string name="vima_gen_regresar">← Practica</string>
+    <string name="vima_gen_etiqueta">PON A PRUEBA LO APRENDIDO</string>
+    <string name="vima_gen_titulo">Evaluación general</string>
+    <string name="vima_gen_intro">Repasa todos los temas y demuestra tus conocimientos de Enfermería.</string>
+    <string name="vima_gen_antes">Antes de comenzar</string>
+    <string name="vima_gen_cantidad">20 preguntas</string>
+    <string name="vima_gen_cantidad_desc">Seleccionadas del banco de preguntas.</string>
+    <string name="vima_gen_tiempo">Sin límite de tiempo</string>
+    <string name="vima_gen_tiempo_desc">Responde a tu propio ritmo.</string>
+    <string name="vima_gen_penalizacion">Sin penalización</string>
+    <string name="vima_gen_penalizacion_desc">Cada respuesta correcta vale un punto.</string>
+    <string name="vima_gen_aviso">Ten en cuenta</string>
+    <string name="vima_gen_aviso_desc">Las respuestas correctas se podrán consultar en la revisión de resultados.</string>
+    <string name="vima_gen_iniciar">Iniciar evaluación</string>
+    <string name="vima_gen_etiqueta_preguntas">REPASO DE CONOCIMIENTOS</string>
+    <string name="vima_gen_subtitulo">Responde cada pregunta con atención.</string>
+    <string name="vima_gen_salir">Salir de la evaluación</string>
+    <string name="vima_gen_confirmar">Confirmar respuesta</string>
+    <string name="vima_gen_registrada">Respuesta registrada</string>
+    <string name="vima_gen_continuar">Continúa con la siguiente pregunta o finaliza la evaluación.</string>
+    <string name="vima_gen_finalizar">Finalizar evaluación</string>
+    <string name="vima_gen_resultado">Evaluación finalizada</string>
+    <string name="vima_gen_abandonar">¿Abandonar evaluación?</string>
 </resources>

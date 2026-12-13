@@ -13,7 +13,7 @@
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/banner_cuestionario" android:background="@drawable/bg_tarjeta_aprende" android:clipToOutline="true" android:layout_marginBottom="12dp">
                 <ImageView android:id="@+id/foto_cuestionario" android:layout_width="match_parent" android:layout_height="92dp" android:scaleType="centerCrop" android:src="@drawable/instrumental_medico_portada" android:contentDescription="@string/vima_eval_imagen" />
                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
-                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/vima_aprende_icono" android:textSize="11sp" android:textStyle="bold" android:text="@string/vima_eval_etiqueta" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/vima_aprende_icono" android:textSize="11sp" android:textStyle="bold" android:id="@+id/etiqueta_cuestionario" android:text="@string/vima_eval_etiqueta" />
                     <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/vima_texto_principal" android:textSize="20sp" android:textStyle="bold" android:layout_marginTop="4dp" android:id="@+id/titulo_cuestionario" />
                     <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/vima_texto_secundario" android:textSize="13sp" android:id="@+id/subtitulo_cuestionario" />
                 </LinearLayout>
@@ -23,6 +23,16 @@
                 <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/vima_turquesa_oscuro" android:textSize="14sp" android:textStyle="bold" android:id="@+id/porcentaje_cuestionario" />
             </LinearLayout>
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:id="@+id/segmentos_cuestionario" android:layout_marginTop="7dp" android:layout_marginBottom="12dp">
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
+                <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
                 <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
                 <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />
                 <View android:layout_width="0dp" android:layout_height="7dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@color/vima_borde" />

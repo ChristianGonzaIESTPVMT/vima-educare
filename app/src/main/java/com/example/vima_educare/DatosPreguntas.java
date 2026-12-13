@@ -1,6 +1,7 @@
 package com.example.vima_educare;
 
 import java.util.ArrayList;
+import java.util.Random;
 
 public class DatosPreguntas {
     private static final Pregunta[] BANCO = {
@@ -114,6 +115,57 @@ public class DatosPreguntas {
             }
         }
         return resultado.toArray(new Pregunta[resultado.size()]);
+    }
+
+    // Selección de 20 preguntas del mismo banco, sin duplicarlas.
+    public static Pregunta[] obtenerEvaluacionGeneral() {
+        Random aleatorio = new Random();
+        Pregunta[] seleccion = new Pregunta[20];
+        seleccionar("VIT-", 10, seleccion, 0, aleatorio);
+        seleccionar("IMED-", 7, seleccion, 10, aleatorio);
+        seleccionar("VOC-", 3, seleccion, 17, aleatorio);
+
+        // Mezclar los tres temas sin modificar el banco original.
+        for (int i = seleccion.length - 1; i > 0; i--) {
+            int j = aleatorio.nextInt(i + 1);
+            Pregunta temporal = seleccion[i];
+            seleccion[i] = seleccion[j];
+            seleccion[j] = temporal;
+        }
+        return seleccion;
+    }
+
+    private static void seleccionar(String prefijo, int cantidad,
+                                    Pregunta[] destino, int inicio, Random aleatorio) {
+        ArrayList<Pregunta> disponibles = new ArrayList<>();
+        for (Pregunta pregunta : BANCO) {
+            if (pregunta.id.startsWith(prefijo)) disponibles.add(pregunta);
+        }
+        for (int i = 0; i < cantidad; i++) {
+            int posicion = aleatorio.nextInt(disponibles.size());
+            destino[inicio + i] = disponibles.get(posicion);
+            disponibles.remove(posicion);
+        }
+    }
+
+    // Recuperar exactamente el orden guardado cuando Android recrea la Activity.
+    public static Pregunta[] recuperarPreguntas(String[] ids) {
+        if (ids == null || ids.length != 20) return new Pregunta[0];
+        Pregunta[] recuperadas = new Pregunta[ids.length];
+        int vitales = 0, instrumental = 0, vocabulario = 0;
+        for (int i = 0; i < ids.length; i++) {
+            Pregunta pregunta = buscarPregunta(ids[i]);
+            if (pregunta == null) return new Pregunta[0];
+            for (int j = 0; j < i; j++) {
+                if (recuperadas[j].id.equals(pregunta.id)) return new Pregunta[0];
+            }
+            recuperadas[i] = pregunta;
+            if (pregunta.id.startsWith("VIT-")) vitales++;
+            else if (pregunta.id.startsWith("IMED-")) instrumental++;
+            else if (pregunta.id.startsWith("VOC-")) vocabulario++;
+        }
+        if (vitales != 10 || instrumental != 7 || vocabulario != 3) return new Pregunta[0];
+        return recuperadas;
     }
 
     public static Pregunta buscarPregunta(String id) {

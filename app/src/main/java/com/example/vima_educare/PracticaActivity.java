@@ -36,7 +36,10 @@ public class PracticaActivity extends AppCompatActivity {
             Intent intencion = new Intent(this, CuestionariosTemasActivity.class);
             startActivity(intencion);
         });
-        configurarMensaje(R.id.tarjeta_evaluacion_general, R.string.vima_pra_general_pendiente);
+        findViewById(R.id.tarjeta_evaluacion_general).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, EvaluacionGeneralActivity.class);
+            startActivity(intencion);
+        });
         configurarMensaje(R.id.tarjeta_progreso_practica, R.string.vima_mensaje_progreso_pendiente);
     }
 
