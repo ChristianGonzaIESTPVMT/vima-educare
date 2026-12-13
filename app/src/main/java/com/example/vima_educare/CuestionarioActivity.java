@@ -27,6 +27,9 @@ import androidx.core.view.WindowInsetsCompat;
 public class CuestionarioActivity extends AppCompatActivity {
     public static final String EXTRA_CUESTIONARIO = "id_cuestionario";
     public static final String ID_GENERAL = "general";
+    public static final String EXTRA_ORIGEN = "origen_cuestionario";
+    public static final String ORIGEN_LECCION = "leccion";
+    public static final String ORIGEN_INSTRUMENTAL = "instrumental";
     private final String[] letras = {"A", "B", "C", "D"};
     private Pregunta[] preguntas;
     private int[] respuestas;
@@ -318,6 +321,9 @@ public class CuestionarioActivity extends AppCompatActivity {
         if (guardado && idEvaluacion > 0) {
             Intent intencion = new Intent(this, ResultadosActivity.class);
             intencion.putExtra(ResultadoEvaluacion.EXTRA_ID, idEvaluacion);
+            intencion.putExtra(EXTRA_ORIGEN, getIntent().getStringExtra(EXTRA_ORIGEN));
+            intencion.putExtra(ResultadosActivity.EXTRA_DESDE_HISTORIAL,
+                    getIntent().getBooleanExtra(ResultadosActivity.EXTRA_DESDE_HISTORIAL, false));
             startActivity(intencion);
             finish();
             return;

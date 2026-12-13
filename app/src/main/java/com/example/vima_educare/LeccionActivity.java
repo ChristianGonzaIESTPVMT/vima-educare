@@ -209,6 +209,7 @@ public class LeccionActivity extends AppCompatActivity {
         // El cuestionario no modifica el progreso de lectura.
         Intent intencion = new Intent(this, CuestionarioActivity.class);
         intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, leccion.id);
+        intencion.putExtra(CuestionarioActivity.EXTRA_ORIGEN, CuestionarioActivity.ORIGEN_LECCION);
         startActivity(intencion);
     }
 

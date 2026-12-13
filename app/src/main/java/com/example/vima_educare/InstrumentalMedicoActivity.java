@@ -195,6 +195,7 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
             public void onClick(View v) {
                 Intent intencion = new Intent(InstrumentalMedicoActivity.this, CuestionarioActivity.class);
                 intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, "instrumental");
+                intencion.putExtra(CuestionarioActivity.EXTRA_ORIGEN, CuestionarioActivity.ORIGEN_INSTRUMENTAL);
                 startActivity(intencion);
             }
         });

@@ -3,19 +3,21 @@ package com.example.vima_educare;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
+import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
+
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import android.widget.LinearLayout;
-
 public class ResultadosActivity extends AppCompatActivity {
     public static final String EXTRA_DESDE_HISTORIAL = "desde_historial";
     private ResultadoEvaluacion resultado;
+    private boolean desdeHistorial;
+    private String origen;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -28,6 +30,7 @@ public class ResultadosActivity extends AppCompatActivity {
             vista.setPadding(barras.left, barras.top, barras.right, barras.bottom);
             return insets;
         });
+
         long id = getIntent().getLongExtra(ResultadoEvaluacion.EXTRA_ID, -1);
         resultado = ResultadoEvaluacion.cargar(this, id);
         if (resultado == null) {
@@ -35,6 +38,13 @@ public class ResultadosActivity extends AppCompatActivity {
             finish();
             return;
         }
+        desdeHistorial = getIntent().getBooleanExtra(EXTRA_DESDE_HISTORIAL, false);
+        origen = getIntent().getStringExtra(CuestionarioActivity.EXTRA_ORIGEN);
+        mostrarResultado();
+        configurarBotones();
+    }
+
+    private void mostrarResultado() {
         ((TextView) findViewById(R.id.nombre_resultado)).setText(resultado.nombre);
         ((TextView) findViewById(R.id.porcentaje_resultado)).setText(
                 getString(R.string.vima_eval_porcentaje, resultado.aciertos * 100 / resultado.total));
@@ -46,30 +56,63 @@ public class ResultadosActivity extends AppCompatActivity {
         View aciertos = barra.getChildAt(0), errores = barra.getChildAt(1);
         aciertos.setLayoutParams(new LinearLayout.LayoutParams(0, -1, resultado.aciertos));
         errores.setLayoutParams(new LinearLayout.LayoutParams(0, -1, resultado.total - resultado.aciertos));
-        findViewById(R.id.boton_revisar_respuestas).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, RevisarRespuestasActivity.class);
-            intencion.putExtra(ResultadoEvaluacion.EXTRA_ID, resultado.id);
-            startActivity(intencion);
-        });
-        findViewById(R.id.boton_reintentar_resultado).setOnClickListener(v -> {
-            Intent intencion = new Intent(this, CuestionarioActivity.class);
-            intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, resultado.idCuestionario);
-            startActivity(intencion);
-            finish();
-        });
-        boolean desdeHistorial = getIntent().getBooleanExtra(EXTRA_DESDE_HISTORIAL, false);
-        if (desdeHistorial) {
-            ((TextView) findViewById(R.id.boton_volver_practica)).setText(R.string.vima_mie_volver_historial);
-        }
-        findViewById(R.id.boton_volver_practica).setOnClickListener(v -> {
-            if (desdeHistorial) {
-                finish();
-                return;
+    }
+
+    private void configurarBotones() {
+        findViewById(R.id.boton_revisar_respuestas).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(ResultadosActivity.this, RevisarRespuestasActivity.class);
+                intencion.putExtra(ResultadoEvaluacion.EXTRA_ID, resultado.id);
+                startActivity(intencion);
             }
-            Intent intencion = new Intent(this, PracticaActivity.class);
-            intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
-            startActivity(intencion);
-            finish();
+        });
+        findViewById(R.id.boton_reintentar_resultado).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intencion = new Intent(ResultadosActivity.this, CuestionarioActivity.class);
+                intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, resultado.idCuestionario);
+                intencion.putExtra(CuestionarioActivity.EXTRA_ORIGEN, origen);
+                intencion.putExtra(EXTRA_DESDE_HISTORIAL, desdeHistorial);
+                startActivity(intencion);
+                finish();
+            }
+        });
+
+        // La pantalla de origen permanece debajo del cuestionario y del resultado.
+        TextView botonOrigen = findViewById(R.id.boton_volver_origen);
+        if (!desdeHistorial && CuestionarioActivity.ORIGEN_LECCION.equals(origen)) {
+            botonOrigen.setText(R.string.vima_res_volver_leccion);
+            botonOrigen.setVisibility(View.VISIBLE);
+        } else if (!desdeHistorial && CuestionarioActivity.ORIGEN_INSTRUMENTAL.equals(origen)) {
+            botonOrigen.setText(R.string.vima_res_volver_instrumental);
+            botonOrigen.setVisibility(View.VISIBLE);
+        } else {
+            botonOrigen.setVisibility(View.GONE);
+        }
+        botonOrigen.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
+
+        TextView botonPractica = findViewById(R.id.boton_volver_practica);
+        if (desdeHistorial) {
+            botonPractica.setText(R.string.vima_mie_volver_historial);
+        }
+        botonPractica.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (desdeHistorial) {
+                    finish();
+                } else {
+                    Intent intencion = new Intent(ResultadosActivity.this, PracticaActivity.class);
+                    intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                    startActivity(intencion);
+                    finish();
+                }
+            }
         });
     }
 }
