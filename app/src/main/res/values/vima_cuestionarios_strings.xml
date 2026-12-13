@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_cue_etiqueta">PRACTICA Y APRENDE</string>
+    <string name="vima_cue_elegir_tema">Elige un tema para practicar.</string>
+    <string name="vima_cue_signos_desc">Practica las seis lecciones.</string>
+    <string name="vima_cue_signos_cantidad">6 cuestionarios · 5 preguntas c/u</string>
+    <string name="vima_cue_signos_boton">Ver cuestionarios</string>
+    <string name="vima_cue_instrumental_desc">Reconoce los instrumentos y sus cuidados.</string>
+    <string name="vima_cue_instrumental_cantidad">1 cuestionario · 10 preguntas</string>
+    <string name="vima_cue_instrumental_boton">Iniciar cuestionario</string>
+    <string name="vima_cue_etiqueta_signos">CUESTIONARIOS POR TEMAS</string>
+    <string name="vima_cue_elegir_leccion">Elige una lección para practicar.</string>
+    <string name="vima_cue_signos_total">6 cuestionarios · 30 preguntas</string>
+    <string name="vima_cue_disponibles">Cuestionarios disponibles</string>
+    <string name="vima_cue_numero">CUESTIONARIO %1$02d</string>
+    <string name="vima_cue_cinco_preguntas">5 preguntas</string>
+    <string name="vima_cue_pendiente">%1$s · El cuestionario estará disponible en el siguiente bloque.</string>
+</resources>
