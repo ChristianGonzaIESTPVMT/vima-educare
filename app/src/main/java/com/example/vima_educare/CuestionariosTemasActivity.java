@@ -3,7 +3,6 @@ package com.example.vima_educare;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Toast;
 
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -37,9 +36,9 @@ public class CuestionariosTemasActivity extends AppCompatActivity {
     }
 
     private void abrirCuestionarioInstrumental() {
-        // Acceso provisional hasta implementar el motor de cuestionarios.
-        Toast.makeText(this, getString(R.string.vima_cue_pendiente,
-                getString(R.string.vima_cui_instrumental_titulo)), Toast.LENGTH_SHORT).show();
+        Intent intencion = new Intent(this, CuestionarioActivity.class);
+        intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, "instrumental");
+        startActivity(intencion);
     }
 
     private void configurarNavegacion() {

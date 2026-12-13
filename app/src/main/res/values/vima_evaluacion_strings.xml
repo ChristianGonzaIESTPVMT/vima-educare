@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_eval_regresar">Regresar</string>
+    <string name="vima_eval_etiqueta">CUESTIONARIO POR TEMAS</string>
+    <string name="vima_eval_subtitulo">Cuestionario general</string>
+    <string name="vima_eval_subtitulo_signos">Signos vitales</string>
+    <string name="vima_eval_avance">Pregunta %1$d de %2$d</string>
+    <string name="vima_eval_porcentaje">%1$d%%</string>
+    <string name="vima_eval_numero">PREGUNTA %1$02d</string>
+    <string name="vima_eval_elige">Selecciona una alternativa:</string>
+    <string name="vima_eval_alternativa">%1$s. %2$s</string>
+    <string name="vima_eval_comprobar">Comprobar respuesta</string>
+    <string name="vima_eval_siguiente">Siguiente pregunta</string>
+    <string name="vima_eval_finalizar">Finalizar cuestionario</string>
+    <string name="vima_eval_correcta">¡Respuesta correcta!</string>
+    <string name="vima_eval_incorrecta">Respuesta incorrecta</string>
+    <string name="vima_eval_clave">Respuesta correcta: %1$s. %2$s</string>
+    <string name="vima_eval_salir_titulo">¿Abandonar cuestionario?</string>
+    <string name="vima_eval_salir_mensaje">Si sales ahora, no se guardará este intento.</string>
+    <string name="vima_eval_salir">Abandonar</string>
+    <string name="vima_eval_continuar">Continuar</string>
+    <string name="vima_eval_resultado">Cuestionario finalizado</string>
+    <string name="vima_eval_resumen">Aciertos: %1$d de %2$d\nErrores: %3$d\nPuntaje: %4$d%%</string>
+    <string name="vima_eval_guardado">Resultado guardado en Mi aprendizaje.</string>
+    <string name="vima_eval_error_guardar">No se pudo guardar el resultado completo.</string>
+    <string name="vima_eval_reintentar">Reintentar</string>
+    <string name="vima_eval_volver">Regresar</string>
+    <string name="vima_eval_invalido">Cuestionario no disponible.</string>
+    <string name="vima_eval_imagen">Fotografía contextual del tema</string>
+</resources>

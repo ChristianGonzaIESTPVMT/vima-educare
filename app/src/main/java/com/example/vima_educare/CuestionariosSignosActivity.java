@@ -3,7 +3,6 @@ package com.example.vima_educare;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Toast;
 import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
 import android.widget.ImageView;
@@ -58,9 +57,9 @@ public class CuestionariosSignosActivity extends AppCompatActivity {
     }
 
     private void abrirCuestionario(Leccion leccion) {
-        // En el siguiente bloque se enviará el identificador leccion.id al motor.
-        Toast.makeText(this, getString(R.string.vima_cue_pendiente,
-                getString(leccion.titulo)), Toast.LENGTH_SHORT).show();
+        Intent intencion = new Intent(this, CuestionarioActivity.class);
+        intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, leccion.id);
+        startActivity(intencion);
     }
 
     private class AdaptadorCuestionarios extends ArrayAdapter<Leccion> {

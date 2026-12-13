@@ -9,7 +9,6 @@ import android.widget.EditText;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
@@ -152,8 +151,11 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
         findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
         findViewById(R.id.nav_aprende).setOnClickListener(v -> abrirPantalla(AprendeActivity.class));
         findViewById(R.id.nav_practica).setOnClickListener(v -> abrirPantalla(PracticaActivity.class));
-        findViewById(R.id.boton_cuestionario_instrumental).setOnClickListener(v -> Toast.makeText(this,
-                R.string.vima_ins_pendiente, Toast.LENGTH_SHORT).show());
+        findViewById(R.id.boton_cuestionario_instrumental).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, CuestionarioActivity.class);
+            intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, "instrumental");
+            startActivity(intencion);
+        });
     }
 
     private void abrirPantalla(Class<?> destino) {

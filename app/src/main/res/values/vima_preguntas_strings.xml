@@ -1,0 +1,303 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_preg_vit_01_01_enunciado" formatted="false">¿Cuáles son los cuatro signos vitales clásicos?</string>
+    <string name="vima_preg_vit_01_01_a" formatted="false">Temperatura, pulso, frecuencia respiratoria y presión arterial.</string>
+    <string name="vima_preg_vit_01_01_b" formatted="false">Temperatura, SpO₂, glucosa y peso.</string>
+    <string name="vima_preg_vit_01_01_c" formatted="false">Pulso, talla, peso y frecuencia respiratoria.</string>
+    <string name="vima_preg_vit_01_01_d" formatted="false">Presión arterial, dolor, glucosa y temperatura.</string>
+    <string name="vima_preg_vit_01_01_explicacion" formatted="false">Los cuatro signos vitales clásicos son temperatura, pulso, frecuencia respiratoria y presión arterial. La SpO₂ se presenta como parámetro complementario.</string>
+    <string name="vima_preg_vit_01_02_enunciado" formatted="false">¿Cómo se considera la saturación periférica de oxígeno (SpO₂) en este bloque?</string>
+    <string name="vima_preg_vit_01_02_a" formatted="false">Como sustituto de la frecuencia respiratoria.</string>
+    <string name="vima_preg_vit_01_02_b" formatted="false">Como diagnóstico independiente.</string>
+    <string name="vima_preg_vit_01_02_c" formatted="false">Como parámetro complementario de valoración.</string>
+    <string name="vima_preg_vit_01_02_d" formatted="false">Como uno de los cuatro signos vitales clásicos.</string>
+    <string name="vima_preg_vit_01_02_explicacion" formatted="false">La SpO₂ complementa la valoración, pero no sustituye los cuatro signos vitales clásicos ni la evaluación clínica.</string>
+    <string name="vima_preg_vit_01_03_enunciado" formatted="false">¿En qué unidad se expresa habitualmente la presión arterial?</string>
+    <string name="vima_preg_vit_01_03_a" formatted="false">Grados Celsius (°C).</string>
+    <string name="vima_preg_vit_01_03_b" formatted="false">Milímetros de mercurio (mmHg).</string>
+    <string name="vima_preg_vit_01_03_c" formatted="false">Latidos por minuto (lpm).</string>
+    <string name="vima_preg_vit_01_03_d" formatted="false">Porcentaje (%).</string>
+    <string name="vima_preg_vit_01_03_explicacion" formatted="false">La presión arterial se expresa en milímetros de mercurio (mmHg).</string>
+    <string name="vima_preg_vit_01_04_enunciado" formatted="false">¿Cuál de los siguientes factores puede influir en los signos vitales?</string>
+    <string name="vima_preg_vit_01_04_a" formatted="false">Únicamente el color del uniforme.</string>
+    <string name="vima_preg_vit_01_04_b" formatted="false">Solo la marca del instrumento.</string>
+    <string name="vima_preg_vit_01_04_c" formatted="false">Exclusivamente el turno de atención.</string>
+    <string name="vima_preg_vit_01_04_d" formatted="false">La edad, actividad física, reposo, emociones, dolor y condiciones de salud.</string>
+    <string name="vima_preg_vit_01_04_explicacion" formatted="false">Los signos vitales pueden variar por factores personales, ambientales y por las condiciones y técnica de medición.</string>
+    <string name="vima_preg_vit_01_05_enunciado" formatted="false">¿Qué información debe incluir un registro educativo de signos vitales?</string>
+    <string name="vima_preg_vit_01_05_a" formatted="false">Fecha y hora, parámetro, valor, unidad y sitio o método cuando corresponda, además del contexto relevante.</string>
+    <string name="vima_preg_vit_01_05_b" formatted="false">Solo el nombre del instrumento.</string>
+    <string name="vima_preg_vit_01_05_c" formatted="false">Únicamente el valor numérico, sin unidad.</string>
+    <string name="vima_preg_vit_01_05_d" formatted="false">Una conclusión diagnóstica automática.</string>
+    <string name="vima_preg_vit_01_05_explicacion" formatted="false">Un registro útil identifica cuándo y cómo se obtuvo el dato, su unidad y el contexto relevante; no debe convertir una medición aislada en diagnóstico.</string>
+    <string name="vima_preg_vit_02_01_enunciado" formatted="false">¿Qué describe la termorregulación?</string>
+    <string name="vima_preg_vit_02_01_a" formatted="false">La cantidad de latidos del corazón por minuto.</string>
+    <string name="vima_preg_vit_02_01_b" formatted="false">El intercambio de oxígeno en los alvéolos.</string>
+    <string name="vima_preg_vit_02_01_c" formatted="false">El equilibrio entre la producción y la pérdida de calor del organismo.</string>
+    <string name="vima_preg_vit_02_01_d" formatted="false">La presión que ejerce la sangre sobre las arterias.</string>
+    <string name="vima_preg_vit_02_01_explicacion" formatted="false">La termorregulación mantiene el equilibrio entre la producción y la pérdida de calor corporal.</string>
+    <string name="vima_preg_vit_02_02_enunciado" formatted="false">¿Qué conjunto incluye instrumentos contemplados para medir la temperatura corporal?</string>
+    <string name="vima_preg_vit_02_02_a" formatted="false">Termómetro digital de contacto, timpánico y frontal o temporal infrarrojo.</string>
+    <string name="vima_preg_vit_02_02_b" formatted="false">Tensiómetro, estetoscopio y pulsioxímetro.</string>
+    <string name="vima_preg_vit_02_02_c" formatted="false">Cronómetro, glucómetro y balanza.</string>
+    <string name="vima_preg_vit_02_02_d" formatted="false">Solo termómetros de mercurio.</string>
+    <string name="vima_preg_vit_02_02_explicacion" formatted="false">La lección contempla termómetros digitales de contacto, timpánicos y frontales o temporales infrarrojos. Se evita recomendar termómetros de mercurio por sus riesgos.</string>
+    <string name="vima_preg_vit_02_03_enunciado" formatted="false">En la técnica introductoria de medición axilar con termómetro digital, ¿qué se debe hacer?</string>
+    <string name="vima_preg_vit_02_03_a" formatted="false">Colocar el sensor sobre la ropa.</string>
+    <string name="vima_preg_vit_02_03_b" formatted="false">Mantener el brazo separado del cuerpo durante toda la medición.</string>
+    <string name="vima_preg_vit_02_03_c" formatted="false">Sumar una cantidad fija al resultado para convertirlo a temperatura central.</string>
+    <string name="vima_preg_vit_02_03_d" formatted="false">Secar la axila, colocar el sensor en contacto con la piel en el centro de la axila y mantener el brazo junto al cuerpo, siguiendo el equipo.</string>
+    <string name="vima_preg_vit_02_03_explicacion" formatted="false">La técnica descrita requiere axila seca, sensor en contacto con la piel y brazo junto al cuerpo; se debe seguir la señal e instrucciones del fabricante.</string>
+    <string name="vima_preg_vit_02_04_enunciado" formatted="false">¿Cómo debe interpretarse la referencia de 36,5–37,3 °C mencionada para un adulto sano promedio en reposo?</string>
+    <string name="vima_preg_vit_02_04_a" formatted="false">Como un intervalo universal para todas las edades y sitios de medición.</string>
+    <string name="vima_preg_vit_02_04_b" formatted="false">Como una referencia contextual, no universal; el sitio, edad y condiciones influyen.</string>
+    <string name="vima_preg_vit_02_04_c" formatted="false">Como una regla para diagnosticar por sí sola cualquier enfermedad.</string>
+    <string name="vima_preg_vit_02_04_d" formatted="false">Como un valor que debe corregirse siempre con una suma fija.</string>
+    <string name="vima_preg_vit_02_04_explicacion" formatted="false">La guía recoge esa referencia de MedlinePlus para un adulto sano promedio en reposo, pero aclara que no es universal por edad o sitio de medición.</string>
+    <string name="vima_preg_vit_02_05_enunciado" formatted="false">Un estudiante obtiene 38,2 °C por vía oral y la persona refiere escalofríos. ¿Qué corresponde?</string>
+    <string name="vima_preg_vit_02_05_a" formatted="false">Administrar un medicamento por iniciativa propia.</string>
+    <string name="vima_preg_vit_02_05_b" formatted="false">Ignorar el dato si la persona puede conversar.</string>
+    <string name="vima_preg_vit_02_05_c" formatted="false">Comunicarlo al responsable, registrar el sitio, valor y síntomas, y seguir las indicaciones sin diagnosticar.</string>
+    <string name="vima_preg_vit_02_05_d" formatted="false">Cambiar el registro a una medición axilar sin repetirla.</string>
+    <string name="vima_preg_vit_02_05_explicacion" formatted="false">El caso de la lección indica comunicar, registrar el valor, sitio y síntomas, y seguir las indicaciones profesionales; el estudiante no diagnostica ni medica por iniciativa propia.</string>
+    <string name="vima_preg_vit_03_01_enunciado" formatted="false">¿Qué relación existe entre frecuencia cardíaca y frecuencia del pulso?</string>
+    <string name="vima_preg_vit_03_01_a" formatted="false">Siempre son idénticas en cualquier condición.</string>
+    <string name="vima_preg_vit_03_01_b" formatted="false">La frecuencia cardíaca cuenta latidos y la del pulso pulsaciones; pueden diferir en determinadas condiciones.</string>
+    <string name="vima_preg_vit_03_01_c" formatted="false">La frecuencia del pulso mide respiraciones por minuto.</string>
+    <string name="vima_preg_vit_03_01_d" formatted="false">La frecuencia cardíaca se expresa en mmHg.</string>
+    <string name="vima_preg_vit_03_01_explicacion" formatted="false">La frecuencia cardíaca y la frecuencia del pulso suelen relacionarse, pero pueden diferir en determinadas condiciones.</string>
+    <string name="vima_preg_vit_03_02_enunciado" formatted="false">¿Cuál es la referencia indicada para la frecuencia cardíaca en adultos en reposo?</string>
+    <string name="vima_preg_vit_03_02_a" formatted="false">12–20 latidos por minuto.</string>
+    <string name="vima_preg_vit_03_02_b" formatted="false">95–100 latidos por minuto.</string>
+    <string name="vima_preg_vit_03_02_c" formatted="false">140–180 latidos por minuto.</string>
+    <string name="vima_preg_vit_03_02_d" formatted="false">60–100 latidos por minuto, contextualizada y sin que sea un diagnóstico por sí sola.</string>
+    <string name="vima_preg_vit_03_02_explicacion" formatted="false">La guía recoge 60–100 lpm como referencia para adultos en reposo. La edad, el entrenamiento y el contexto deben considerarse; el valor aislado no diagnostica.</string>
+    <string name="vima_preg_vit_03_03_enunciado" formatted="false">Al valorar el pulso radial, ¿qué dedos se utilizan para palparlo según la técnica introductoria?</string>
+    <string name="vima_preg_vit_03_03_a" formatted="false">Los dedos índice y medio, sin utilizar el pulgar.</string>
+    <string name="vima_preg_vit_03_03_b" formatted="false">Únicamente el pulgar.</string>
+    <string name="vima_preg_vit_03_03_c" formatted="false">El dedo meñique y el pulgar.</string>
+    <string name="vima_preg_vit_03_03_d" formatted="false">La palma completa con presión intensa.</string>
+    <string name="vima_preg_vit_03_03_explicacion" formatted="false">La técnica introductoria indica palpar suavemente con los dedos índice y medio, sin utilizar el pulgar.</string>
+    <string name="vima_preg_vit_03_04_enunciado" formatted="false">Según la guía, ¿cómo se cuenta el pulso radial cuando es regular o irregular?</string>
+    <string name="vima_preg_vit_03_04_a" formatted="false">Siempre durante 10 segundos.</string>
+    <string name="vima_preg_vit_03_04_b" formatted="false">Siempre durante 15 segundos.</string>
+    <string name="vima_preg_vit_03_04_c" formatted="false">Si es regular, 30 segundos por dos cuando el protocolo lo permite; si es irregular, 60 segundos.</string>
+    <string name="vima_preg_vit_03_04_d" formatted="false">No es necesario contar el tiempo si se observa la muñeca.</string>
+    <string name="vima_preg_vit_03_04_explicacion" formatted="false">La guía propone 30 segundos por dos para un pulso regular si el protocolo lo permite y 60 segundos si es irregular.</string>
+    <string name="vima_preg_vit_03_05_enunciado" formatted="false">Durante la valoración se percibe un pulso irregular. ¿Qué debe hacer el estudiante?</string>
+    <string name="vima_preg_vit_03_05_a" formatted="false">Contar durante un minuto completo si la situación lo permite, documentar y comunicar al responsable sin diagnosticar.</string>
+    <string name="vima_preg_vit_03_05_b" formatted="false">Comunicar que existe una arritmia confirmada.</string>
+    <string name="vima_preg_vit_03_05_c" formatted="false">Ignorar el hallazgo si la persona no refiere dolor.</string>
+    <string name="vima_preg_vit_03_05_d" formatted="false">Administrar un medicamento para regularlo.</string>
+    <string name="vima_preg_vit_03_05_explicacion" formatted="false">El estudiante debe valorar y registrar según la técnica indicada, comunicar el hallazgo y evitar establecer un diagnóstico o tratamiento por iniciativa propia.</string>
+    <string name="vima_preg_vit_04_01_enunciado" formatted="false">¿Qué constituye un ciclo respiratorio completo?</string>
+    <string name="vima_preg_vit_04_01_a" formatted="false">Dos inspiraciones consecutivas.</string>
+    <string name="vima_preg_vit_04_01_b" formatted="false">Una inspiración solamente.</string>
+    <string name="vima_preg_vit_04_01_c" formatted="false">Una espiración solamente.</string>
+    <string name="vima_preg_vit_04_01_d" formatted="false">Una inspiración y una espiración.</string>
+    <string name="vima_preg_vit_04_01_explicacion" formatted="false">Una inspiración y una espiración constituyen un ciclo respiratorio completo.</string>
+    <string name="vima_preg_vit_04_02_enunciado" formatted="false">¿Qué características se observan al valorar la respiración?</string>
+    <string name="vima_preg_vit_04_02_a" formatted="false">Únicamente la temperatura corporal.</string>
+    <string name="vima_preg_vit_04_02_b" formatted="false">Frecuencia, ritmo, profundidad y esfuerzo respiratorio.</string>
+    <string name="vima_preg_vit_04_02_c" formatted="false">Solo el pulso radial.</string>
+    <string name="vima_preg_vit_04_02_d" formatted="false">La presión sistólica y diastólica.</string>
+    <string name="vima_preg_vit_04_02_explicacion" formatted="false">La lección enseña a observar frecuencia, ritmo, profundidad y esfuerzo respiratorio.</string>
+    <string name="vima_preg_vit_04_03_enunciado" formatted="false">¿Cómo debe observarse la respiración durante la técnica introductoria?</string>
+    <string name="vima_preg_vit_04_03_a" formatted="false">Pedir a la persona que respire al ritmo del observador.</string>
+    <string name="vima_preg_vit_04_03_b" formatted="false">Solicitar que haga respiraciones profundas repetidas.</string>
+    <string name="vima_preg_vit_04_03_c" formatted="false">Observar la respiración espontánea sin pedirle que cambie su patrón.</string>
+    <string name="vima_preg_vit_04_03_d" formatted="false">Contar solo cuando la persona hable.</string>
+    <string name="vima_preg_vit_04_03_explicacion" formatted="false">La guía indica observar la respiración espontánea sin pedir cambios, para no alterar el patrón que se desea valorar.</string>
+    <string name="vima_preg_vit_04_04_enunciado" formatted="false">¿Cómo debe interpretarse la referencia de 12–20 respiraciones por minuto?</string>
+    <string name="vima_preg_vit_04_04_a" formatted="false">Como referencia para adultos en reposo, contextualizada; otras fuentes citadas ofrecen 12–18 y no debe aplicarse a niños.</string>
+    <string name="vima_preg_vit_04_04_b" formatted="false">Como un intervalo universal para todas las edades.</string>
+    <string name="vima_preg_vit_04_04_c" formatted="false">Como un criterio diagnóstico automático.</string>
+    <string name="vima_preg_vit_04_04_d" formatted="false">Como una referencia exclusiva para recién nacidos.</string>
+    <string name="vima_preg_vit_04_04_explicacion" formatted="false">La guía registra referencias distintas (12–20 y 12–18 rpm para adultos) y aclara que la edad y el contexto importan; no se aplica el intervalo adulto a niños.</string>
+    <string name="vima_preg_vit_04_05_enunciado" formatted="false">Una persona presenta dificultad respiratoria intensa y repentina. ¿Qué debe priorizarse?</string>
+    <string name="vima_preg_vit_04_05_a" formatted="false">Completar primero un conteo de 60 segundos.</string>
+    <string name="vima_preg_vit_04_05_b" formatted="false">Esperar a que la persona se tranquilice.</string>
+    <string name="vima_preg_vit_04_05_c" formatted="false">Registrar todos los signos antes de pedir ayuda.</string>
+    <string name="vima_preg_vit_04_05_d" formatted="false">Activar ayuda o respuesta de emergencia sin demora, sin esperar a completar el conteo.</string>
+    <string name="vima_preg_vit_04_05_explicacion" formatted="false">Ante signos de gravedad, la guía indica activar ayuda inmediatamente y no retrasar la atención para completar la medición.</string>
+    <string name="vima_preg_vit_05_01_enunciado" formatted="false">¿Qué representan los valores sistólico y diastólico?</string>
+    <string name="vima_preg_vit_05_01_a" formatted="false">La frecuencia del pulso y la frecuencia respiratoria.</string>
+    <string name="vima_preg_vit_05_01_b" formatted="false">La presión máxima durante la contracción ventricular y la mínima durante la relajación ventricular.</string>
+    <string name="vima_preg_vit_05_01_c" formatted="false">La temperatura y la saturación de oxígeno.</string>
+    <string name="vima_preg_vit_05_01_d" formatted="false">La cantidad de oxígeno y dióxido de carbono.</string>
+    <string name="vima_preg_vit_05_01_explicacion" formatted="false">La sistólica es la presión máxima durante la contracción ventricular y la diastólica la mínima durante la relajación ventricular.</string>
+    <string name="vima_preg_vit_05_02_enunciado" formatted="false">¿En qué unidad se expresa la presión arterial?</string>
+    <string name="vima_preg_vit_05_02_a" formatted="false">mmHg.</string>
+    <string name="vima_preg_vit_05_02_b" formatted="false">°C.</string>
+    <string name="vima_preg_vit_05_02_c" formatted="false">rpm.</string>
+    <string name="vima_preg_vit_05_02_d" formatted="false">% de SpO₂.</string>
+    <string name="vima_preg_vit_05_02_explicacion" formatted="false">La presión arterial se expresa en milímetros de mercurio (mmHg).</string>
+    <string name="vima_preg_vit_05_03_enunciado" formatted="false">¿Qué debe considerarse al utilizar un tensiómetro digital de brazo?</string>
+    <string name="vima_preg_vit_05_03_a" formatted="false">Que cualquier dispositivo sirve sin comprobarlo.</string>
+    <string name="vima_preg_vit_05_03_b" formatted="false">Que el manguito puede colocarse sobre ropa gruesa.</string>
+    <string name="vima_preg_vit_05_03_c" formatted="false">Que el tamaño del manguito no influye.</string>
+    <string name="vima_preg_vit_05_03_d" formatted="false">Utilizar un dispositivo validado y un manguito adecuado a la circunferencia del brazo.</string>
+    <string name="vima_preg_vit_05_03_explicacion" formatted="false">La guía recomienda un tensiómetro digital de brazo validado y un manguito del tamaño adecuado.</string>
+    <string name="vima_preg_vit_05_04_enunciado" formatted="false">¿Cuál es una preparación adecuada para la medición rutinaria en un adulto estable?</string>
+    <string name="vima_preg_vit_05_04_a" formatted="false">Conversar durante la medición y cruzar las piernas.</string>
+    <string name="vima_preg_vit_05_04_b" formatted="false">Mantener el brazo colgando y medir inmediatamente después de correr.</string>
+    <string name="vima_preg_vit_05_04_c" formatted="false">Reposar al menos cinco minutos, apoyar espalda y pies, no cruzar piernas, apoyar el brazo a la altura del corazón y no conversar.</string>
+    <string name="vima_preg_vit_05_04_d" formatted="false">Colocar el manguito sobre la ropa y mantener el brazo en movimiento.</string>
+    <string name="vima_preg_vit_05_04_explicacion" formatted="false">La guía describe reposo de al menos cinco minutos y una postura estable, con espalda y pies apoyados, piernas sin cruzar y brazo a la altura del corazón.</string>
+    <string name="vima_preg_vit_05_05_enunciado" formatted="false">Un adulto presenta una lectura aislada de 148/94 mmHg y no refiere síntomas. ¿Qué debe hacer el estudiante?</string>
+    <string name="vima_preg_vit_05_05_a" formatted="false">Confirmar hipertensión y comunicar un diagnóstico.</string>
+    <string name="vima_preg_vit_05_05_b" formatted="false">Registrar e informar al profesional, revisar la técnica y repetir según indicación; una lectura aislada no confirma hipertensión.</string>
+    <string name="vima_preg_vit_05_05_c" formatted="false">Administrar un medicamento por iniciativa propia.</string>
+    <string name="vima_preg_vit_05_05_d" formatted="false">Ignorar el valor porque no hay síntomas.</string>
+    <string name="vima_preg_vit_05_05_explicacion" formatted="false">Una lectura aislada no confirma hipertensión. Se debe registrar, informar y seguir las indicaciones profesionales para verificarla.</string>
+    <string name="vima_preg_vit_06_01_enunciado" formatted="false">¿Qué representa la SpO₂?</string>
+    <string name="vima_preg_vit_06_01_a" formatted="false">La cantidad total de oxígeno en la sangre medida directamente.</string>
+    <string name="vima_preg_vit_06_01_b" formatted="false">La frecuencia respiratoria por minuto.</string>
+    <string name="vima_preg_vit_06_01_c" formatted="false">Una estimación no invasiva de la saturación de oxígeno de la hemoglobina, expresada en porcentaje.</string>
+    <string name="vima_preg_vit_06_01_d" formatted="false">La presión arterial sistólica.</string>
+    <string name="vima_preg_vit_06_01_explicacion" formatted="false">La SpO₂ estima de forma no invasiva la saturación de oxígeno y se expresa en porcentaje; no mide directamente el contenido total de oxígeno.</string>
+    <string name="vima_preg_vit_06_02_enunciado" formatted="false">¿Qué NO mide directamente un pulsioxímetro?</string>
+    <string name="vima_preg_vit_06_02_a" formatted="false">La presión arterial de oxígeno (PaO₂), el dióxido de carbono, la ventilación ni el contenido total de oxígeno.</string>
+    <string name="vima_preg_vit_06_02_b" formatted="false">Una estimación de la saturación periférica de oxígeno.</string>
+    <string name="vima_preg_vit_06_02_c" formatted="false">Una estimación de la frecuencia del pulso.</string>
+    <string name="vima_preg_vit_06_02_d" formatted="false">La señal pulsátil utilizada para calcular la estimación.</string>
+    <string name="vima_preg_vit_06_02_explicacion" formatted="false">El pulsioxímetro estima SpO₂ y puede mostrar pulso, pero no mide directamente PaO₂, CO₂, ventilación ni contenido total de oxígeno.</string>
+    <string name="vima_preg_vit_06_03_enunciado" formatted="false">¿Cómo debe entenderse la referencia de SpO₂ de 95–100 %?</string>
+    <string name="vima_preg_vit_06_03_a" formatted="false">Como una regla universal para cualquier altitud y condición.</string>
+    <string name="vima_preg_vit_06_03_b" formatted="false">Como una cifra que permite diagnosticar por sí sola.</string>
+    <string name="vima_preg_vit_06_03_c" formatted="false">Como un valor que no cambia por condiciones de salud.</string>
+    <string name="vima_preg_vit_06_03_d" formatted="false">Como referencia general para un adulto sano en reposo a baja altitud, que debe contextualizarse.</string>
+    <string name="vima_preg_vit_06_03_explicacion" formatted="false">La guía presenta 95–100 % como referencia general para adulto sano en reposo a baja altitud; altitud, enfermedad y objetivos prescritos modifican la interpretación.</string>
+    <string name="vima_preg_vit_06_04_enunciado" formatted="false">¿Cuál de los siguientes factores puede afectar la lectura del pulsioxímetro?</string>
+    <string name="vima_preg_vit_06_04_a" formatted="false">Únicamente la hora del día.</string>
+    <string name="vima_preg_vit_06_04_b" formatted="false">Movimiento, frío, perfusión deficiente, esmalte, luz ambiental y características de la piel.</string>
+    <string name="vima_preg_vit_06_04_c" formatted="false">Solo el peso de la persona.</string>
+    <string name="vima_preg_vit_06_04_d" formatted="false">El color de la ropa, sin importar el sensor.</string>
+    <string name="vima_preg_vit_06_04_explicacion" formatted="false">La guía describe factores fisiológicos y técnicos que pueden alterar la lectura; por ello se debe valorar la señal y el contexto.</string>
+    <string name="vima_preg_vit_06_05_enunciado" formatted="false">Un adulto a baja altitud presenta SpO₂ de 89 % y dificultad respiratoria nueva. ¿Qué corresponde?</string>
+    <string name="vima_preg_vit_06_05_a" formatted="false">Esperar y repetir varias veces antes de avisar.</string>
+    <string name="vima_preg_vit_06_05_b" formatted="false">Concluir un diagnóstico únicamente con el número.</string>
+    <string name="vima_preg_vit_06_05_c" formatted="false">Informar inmediatamente y activar atención urgente según el protocolo; comprobar la señal solo si no retrasa la atención.</string>
+    <string name="vima_preg_vit_06_05_d" formatted="false">Modificar el oxígeno o administrar tratamiento por iniciativa propia.</string>
+    <string name="vima_preg_vit_06_05_explicacion" formatted="false">La dificultad respiratoria nueva junto con una lectura baja requiere comunicación y atención urgente; verificar la señal nunca debe retrasar la respuesta.</string>
+    <string name="vima_preg_imed_01_enunciado" formatted="false">¿Qué instrumento permite estimar la saturación de oxígeno y la frecuencia del pulso?</string>
+    <string name="vima_preg_imed_01_a" formatted="false">Termómetro digital.</string>
+    <string name="vima_preg_imed_01_b" formatted="false">Estetoscopio.</string>
+    <string name="vima_preg_imed_01_c" formatted="false">Pulsioxímetro.</string>
+    <string name="vima_preg_imed_01_d" formatted="false">Tensiómetro digital.</string>
+    <string name="vima_preg_imed_01_explicacion" formatted="false">El pulsioxímetro utiliza luz para obtener una lectura no invasiva y estimar la saturación de oxígeno y la frecuencia del pulso.</string>
+    <string name="vima_preg_imed_02_enunciado" formatted="false">¿Qué cuidado básico corresponde al estetoscopio después del contacto con un paciente?</string>
+    <string name="vima_preg_imed_02_a" formatted="false">Desinfectar las superficies de contacto entre pacientes.</string>
+    <string name="vima_preg_imed_02_b" formatted="false">Revisar el manguito, las conexiones y la batería.</string>
+    <string name="vima_preg_imed_02_c" formatted="false">Evitar golpes y verificar la calibración.</string>
+    <string name="vima_preg_imed_02_d" formatted="false">Mantener limpio el sensor y comprobar su funcionamiento.</string>
+    <string name="vima_preg_imed_02_explicacion" formatted="false">La ficha del estetoscopio indica desinfectar las superficies de contacto entre pacientes. Las otras opciones corresponden a cuidados de otros equipos del catálogo.</string>
+    <string name="vima_preg_imed_03_enunciado" formatted="false">¿Qué material está diseñado para cubrir y proteger una herida?</string>
+    <string name="vima_preg_imed_03_a" formatted="false">Gasa estéril.</string>
+    <string name="vima_preg_imed_03_b" formatted="false">Apósito.</string>
+    <string name="vima_preg_imed_03_c" formatted="false">Venda.</string>
+    <string name="vima_preg_imed_03_d" formatted="false">Tijera de vendajes.</string>
+    <string name="vima_preg_imed_03_explicacion" formatted="false">El apósito está diseñado para cubrir una herida y favorecer condiciones adecuadas de cicatrización. La gasa absorbe líquidos, la venda sujeta y la tijera corta vendajes.</string>
+    <string name="vima_preg_imed_04_enunciado" formatted="false">¿Qué cuidado básico debe respetarse con una jeringa destinada a una inyección?</string>
+    <string name="vima_preg_imed_04_a" formatted="false">Reutilizarla si parece limpia.</string>
+    <string name="vima_preg_imed_04_b" formatted="false">Limpiarla para utilizarla con otra persona.</string>
+    <string name="vima_preg_imed_04_c" formatted="false">Usar una jeringa estéril nueva para cada inyección y desecharla correctamente.</string>
+    <string name="vima_preg_imed_04_d" formatted="false">Guardarla abierta para una siguiente aplicación.</string>
+    <string name="vima_preg_imed_04_explicacion" formatted="false">La ficha establece el uso de una jeringa estéril nueva para cada inyección y su descarte correcto; no se reutiliza.</string>
+    <string name="vima_preg_imed_05_enunciado" formatted="false">¿Cuál es la función principal del equipo de venoclisis?</string>
+    <string name="vima_preg_imed_05_a" formatted="false">Proporcionar acceso a una vena periférica.</string>
+    <string name="vima_preg_imed_05_b" formatted="false">Medir medicamentos líquidos de administración oral.</string>
+    <string name="vima_preg_imed_05_c" formatted="false">Transformar medicamentos líquidos en aerosol.</string>
+    <string name="vima_preg_imed_05_d" formatted="false">Conducir soluciones hacia un acceso venoso.</string>
+    <string name="vima_preg_imed_05_explicacion" formatted="false">El equipo de venoclisis conduce soluciones hacia un acceso venoso. El catéter intravenoso periférico es el elemento que proporciona el acceso venoso.</string>
+    <string name="vima_preg_imed_06_enunciado" formatted="false">¿Qué instrumento está diseñado para sujetar agujas de sutura?</string>
+    <string name="vima_preg_imed_06_a" formatted="false">Pinza hemostática.</string>
+    <string name="vima_preg_imed_06_b" formatted="false">Portaagujas.</string>
+    <string name="vima_preg_imed_06_c" formatted="false">Mango de bisturí.</string>
+    <string name="vima_preg_imed_06_d" formatted="false">Pinza de disección.</string>
+    <string name="vima_preg_imed_06_explicacion" formatted="false">El portaagujas tiene mordazas diseñadas para sujetar agujas de sutura durante su manejo.</string>
+    <string name="vima_preg_imed_07_enunciado" formatted="false">¿Qué instrumento tiene hojas finas y mangos largos y se utiliza para cortar y disecar tejidos delicados?</string>
+    <string name="vima_preg_imed_07_a" formatted="false">Tijera Mayo.</string>
+    <string name="vima_preg_imed_07_b" formatted="false">Tijera de vendajes.</string>
+    <string name="vima_preg_imed_07_c" formatted="false">Pinza hemostática.</string>
+    <string name="vima_preg_imed_07_d" formatted="false">Tijera Metzenbaum.</string>
+    <string name="vima_preg_imed_07_explicacion" formatted="false">La tijera Metzenbaum se caracteriza por sus hojas finas y mangos largos, y se utiliza para tejidos delicados. La tijera Mayo tiene hojas relativamente robustas.</string>
+    <string name="vima_preg_imed_08_enunciado" formatted="false">¿Qué equipo transforma medicamentos líquidos en aerosol para facilitar la administración de medicamentos inhalados prescritos?</string>
+    <string name="vima_preg_imed_08_a" formatted="false">Nebulizador.</string>
+    <string name="vima_preg_imed_08_b" formatted="false">Aspirador de secreciones.</string>
+    <string name="vima_preg_imed_08_c" formatted="false">Cánula nasal.</string>
+    <string name="vima_preg_imed_08_d" formatted="false">Mascarilla simple de oxígeno.</string>
+    <string name="vima_preg_imed_08_explicacion" formatted="false">El nebulizador transforma medicamentos líquidos en aerosol. El aspirador retira secreciones; la cánula y la mascarilla facilitan el suministro de oxígeno.</string>
+    <string name="vima_preg_imed_09_enunciado" formatted="false">¿Cuál es la finalidad del resucitador manual (tipo Ambú)?</string>
+    <string name="vima_preg_imed_09_a" formatted="false">Retirar secreciones mediante aspiración.</string>
+    <string name="vima_preg_imed_09_b" formatted="false">Administrar medicamentos en forma de aerosol.</string>
+    <string name="vima_preg_imed_09_c" formatted="false">Proporcionar ventilación manual asistida por personal capacitado.</string>
+    <string name="vima_preg_imed_09_d" formatted="false">Suministrar oxígeno suplementario mediante puntas nasales.</string>
+    <string name="vima_preg_imed_09_explicacion" formatted="false">El resucitador manual permite proporcionar ventilación manual asistida y su uso corresponde a personal capacitado.</string>
+    <string name="vima_preg_imed_10_enunciado" formatted="false">Antes de utilizar una silla de ruedas, ¿qué elementos deben revisarse según la ficha?</string>
+    <string name="vima_preg_imed_10_a" formatted="false">La batería, la pantalla y el manguito.</string>
+    <string name="vima_preg_imed_10_b" formatted="false">El filo, el cierre y las mordazas.</string>
+    <string name="vima_preg_imed_10_c" formatted="false">El recipiente, las conexiones y el sistema de aspiración.</string>
+    <string name="vima_preg_imed_10_d" formatted="false">Los frenos, las ruedas y los apoyapiés.</string>
+    <string name="vima_preg_imed_10_explicacion" formatted="false">La ficha de la silla de ruedas indica revisar frenos, ruedas y apoyapiés antes del uso.</string>
+    <string name="vima_preg_voc_01_enunciado" formatted="false">¿Qué término corresponde al conjunto de medidas destinadas a evitar la contaminación por microorganismos?</string>
+    <string name="vima_preg_voc_01_a" formatted="false">Asepsia.</string>
+    <string name="vima_preg_voc_01_b" formatted="false">Antisepsia.</string>
+    <string name="vima_preg_voc_01_c" formatted="false">Desinfección.</string>
+    <string name="vima_preg_voc_01_d" formatted="false">Esterilización.</string>
+    <string name="vima_preg_voc_01_explicacion" formatted="false">La asepsia es el conjunto de medidas destinadas a evitar la contaminación por microorganismos.</string>
+    <string name="vima_preg_voc_02_enunciado" formatted="false">¿Qué significa la abreviatura EPP en el Diccionario de Enfermería?</string>
+    <string name="vima_preg_voc_02_a" formatted="false">Evaluación preventiva del paciente.</string>
+    <string name="vima_preg_voc_02_b" formatted="false">Equipo de protección personal.</string>
+    <string name="vima_preg_voc_02_c" formatted="false">Equipo de procedimientos profesionales.</string>
+    <string name="vima_preg_voc_02_d" formatted="false">Evaluación de peligros personales.</string>
+    <string name="vima_preg_voc_02_explicacion" formatted="false">EPP significa equipo de protección personal; son elementos que protegen frente a determinados riesgos.</string>
+    <string name="vima_preg_voc_03_enunciado" formatted="false">¿Qué término identifica el número de respiraciones realizadas en un minuto?</string>
+    <string name="vima_preg_voc_03_a" formatted="false">Frecuencia cardíaca (FC).</string>
+    <string name="vima_preg_voc_03_b" formatted="false">Pulso.</string>
+    <string name="vima_preg_voc_03_c" formatted="false">Frecuencia respiratoria (FR).</string>
+    <string name="vima_preg_voc_03_d" formatted="false">Presión arterial (PA / TA).</string>
+    <string name="vima_preg_voc_03_explicacion" formatted="false">La frecuencia respiratoria es el número de respiraciones realizadas en un minuto.</string>
+    <string name="vima_preg_voc_04_enunciado" formatted="false">¿Qué representa la SpO₂ según el Diccionario?</string>
+    <string name="vima_preg_voc_04_a" formatted="false">La presión que ejerce la sangre sobre las paredes de las arterias.</string>
+    <string name="vima_preg_voc_04_b" formatted="false">El número de latidos del corazón por minuto.</string>
+    <string name="vima_preg_voc_04_c" formatted="false">La medida del estado térmico del organismo.</string>
+    <string name="vima_preg_voc_04_d" formatted="false">La saturación periférica de oxígeno, estimada mediante pulsioximetría.</string>
+    <string name="vima_preg_voc_04_explicacion" formatted="false">SpO₂ es la saturación periférica de oxígeno; corresponde a una estimación de la saturación arterial obtenida mediante pulsioximetría.</string>
+    <string name="vima_preg_voc_05_enunciado" formatted="false">¿Qué término describe la capacidad del organismo para mantener condiciones internas relativamente estables?</string>
+    <string name="vima_preg_voc_05_a" formatted="false">Homeostasis.</string>
+    <string name="vima_preg_voc_05_b" formatted="false">Fisiología.</string>
+    <string name="vima_preg_voc_05_c" formatted="false">Anatomía.</string>
+    <string name="vima_preg_voc_05_d" formatted="false">Hemoglobina.</string>
+    <string name="vima_preg_voc_05_explicacion" formatted="false">La homeostasis es la capacidad del organismo para mantener condiciones internas relativamente estables.</string>
+    <string name="vima_preg_voc_06_enunciado" formatted="false">¿Qué vaso sanguíneo de pequeño tamaño permite el intercambio de sustancias entre la sangre y los tejidos?</string>
+    <string name="vima_preg_voc_06_a" formatted="false">Arteria.</string>
+    <string name="vima_preg_voc_06_b" formatted="false">Capilar.</string>
+    <string name="vima_preg_voc_06_c" formatted="false">Vena.</string>
+    <string name="vima_preg_voc_06_d" formatted="false">Órgano.</string>
+    <string name="vima_preg_voc_06_explicacion" formatted="false">El capilar es un vaso sanguíneo de pequeño tamaño donde se intercambian sustancias entre la sangre y los tejidos.</string>
+    <string name="vima_preg_voc_07_enunciado" formatted="false">¿Cómo se denomina la posición en la que una persona permanece acostada boca arriba?</string>
+    <string name="vima_preg_voc_07_a" formatted="false">Decúbito lateral.</string>
+    <string name="vima_preg_voc_07_b" formatted="false">Decúbito prono (ventral).</string>
+    <string name="vima_preg_voc_07_c" formatted="false">Decúbito dorsal (supino).</string>
+    <string name="vima_preg_voc_07_d" formatted="false">Posición de Fowler.</string>
+    <string name="vima_preg_voc_07_explicacion" formatted="false">El decúbito dorsal o supino es la posición en la que la persona permanece acostada boca arriba.</string>
+    <string name="vima_preg_voc_08_enunciado" formatted="false">¿Qué término describe el daño localizado en la piel o tejidos subyacentes causado por presión o por presión combinada con cizallamiento?</string>
+    <string name="vima_preg_voc_08_a" formatted="false">Edema.</string>
+    <string name="vima_preg_voc_08_b" formatted="false">Cianosis.</string>
+    <string name="vima_preg_voc_08_c" formatted="false">Disnea.</string>
+    <string name="vima_preg_voc_08_d" formatted="false">Lesión por presión.</string>
+    <string name="vima_preg_voc_08_explicacion" formatted="false">La lesión por presión es el daño localizado en la piel o tejidos subyacentes causado por presión o por presión combinada con cizallamiento.</string>
+    <string name="vima_preg_voc_09_enunciado" formatted="false">¿Qué término corresponde a la administración de medicamentos en el tejido muscular?</string>
+    <string name="vima_preg_voc_09_a" formatted="false">Vía intramuscular (IM).</string>
+    <string name="vima_preg_voc_09_b" formatted="false">Vía oral (VO).</string>
+    <string name="vima_preg_voc_09_c" formatted="false">Vía intravenosa (IV).</string>
+    <string name="vima_preg_voc_09_d" formatted="false">Vía subcutánea (SC).</string>
+    <string name="vima_preg_voc_09_explicacion" formatted="false">La vía intramuscular es la administración de medicamentos en el tejido muscular.</string>
+    <string name="vima_preg_voc_10_enunciado" formatted="false">¿Qué término describe la sensación de dificultad para respirar?</string>
+    <string name="vima_preg_voc_10_a" formatted="false">Hipoxemia.</string>
+    <string name="vima_preg_voc_10_b" formatted="false">Disnea.</string>
+    <string name="vima_preg_voc_10_c" formatted="false">Hipoxia.</string>
+    <string name="vima_preg_voc_10_d" formatted="false">Cianosis.</string>
+    <string name="vima_preg_voc_10_explicacion" formatted="false">La disnea es la sensación de dificultad para respirar.</string>
+</resources>

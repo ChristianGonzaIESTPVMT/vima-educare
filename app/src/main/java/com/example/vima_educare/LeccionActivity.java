@@ -190,9 +190,10 @@ public class LeccionActivity extends AppCompatActivity {
     }
 
     private void abrirCuestionario() {
-        // En Practica se enviará el identificador leccion.id al cuestionario correspondiente.
-        // Nunca guardar progreso de lectura desde esta acción.
-        Toast.makeText(this, R.string.vima_lec_cuestionario_pendiente, Toast.LENGTH_SHORT).show();
+        // El cuestionario no modifica el progreso de lectura.
+        Intent intencion = new Intent(this, CuestionarioActivity.class);
+        intencion.putExtra(CuestionarioActivity.EXTRA_CUESTIONARIO, leccion.id);
+        startActivity(intencion);
     }
 
     @Override
