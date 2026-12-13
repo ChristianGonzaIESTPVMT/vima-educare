@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_mia_etiqueta">TU PROGRESO PERSONAL</string>
+    <string name="vima_mia_titulo">Mi aprendizaje</string>
+    <string name="vima_mia_intro">Consulta tu progreso y tus evaluaciones.</string>
+    <string name="vima_mia_progreso">Progreso de lecciones</string>
+    <string name="vima_mia_cuidados">Cuidados básicos de Enfermería</string>
+    <string name="vima_mia_cargando">Consultando progreso…</string>
+    <string name="vima_mia_vacio" />
+    <string name="vima_mia_cantidad">%1$d de %2$d</string>
+    <string name="vima_mia_porcentaje">%1$d%%</string>
+    <string name="vima_mia_estado">%1$d lecciones completadas · %2$d pendientes</string>
+    <string name="vima_mia_completo">¡Has completado todas las lecciones!</string>
+    <string name="vima_mia_error">Progreso no disponible</string>
+    <string name="vima_mia_error_detalle">No se pudo consultar el progreso. Vuelve a ingresar para intentarlo de nuevo.</string>
+    <string name="vima_mia_consulta">Consulta tu aprendizaje</string>
+    <string name="vima_mia_lecciones">Mis lecciones</string>
+    <string name="vima_mia_lecciones_desc">Consulta las lecciones completadas y pendientes.</string>
+    <string name="vima_mia_lecciones_boton">Ver mis lecciones</string>
+    <string name="vima_mia_evaluaciones">Mis evaluaciones</string>
+    <string name="vima_mia_evaluaciones_desc">Revisa tu historial y los resultados obtenidos.</string>
+    <string name="vima_mia_evaluaciones_boton">Ver mis evaluaciones</string>
+    <string name="vima_mia_lecciones_pendiente">Mis lecciones se incorporará en el siguiente bloque.</string>
+    <string name="vima_mia_evaluaciones_pendiente">Mis evaluaciones se incorporará próximamente.</string>
+    <string name="vima_mia_local">Tu progreso se guarda en este dispositivo.</string>
+</resources>

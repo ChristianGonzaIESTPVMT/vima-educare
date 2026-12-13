@@ -59,7 +59,11 @@ public class MainActivity extends AppCompatActivity {
             intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
             startActivity(intencion);
         });
-        configurarBotonTexto(R.id.tarjeta_mi_aprendizaje, R.string.vima_mensaje_progreso_pendiente);
+        findViewById(R.id.tarjeta_mi_aprendizaje).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, MiAprendizajeActivity.class);
+            intencion.putExtra(MiAprendizajeActivity.EXTRA_ORIGEN, "inicio");
+            startActivity(intencion);
+        });
 
         findViewById(R.id.tarjeta_instituto).setOnClickListener(v -> {
             Intent intencion = new Intent(MainActivity.this, InstitutoActivity.class);

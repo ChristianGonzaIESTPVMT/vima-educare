@@ -4,7 +4,6 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.ScrollView;
-import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -40,7 +39,11 @@ public class PracticaActivity extends AppCompatActivity {
             Intent intencion = new Intent(this, EvaluacionGeneralActivity.class);
             startActivity(intencion);
         });
-        configurarMensaje(R.id.tarjeta_progreso_practica, R.string.vima_mensaje_progreso_pendiente);
+        findViewById(R.id.tarjeta_progreso_practica).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, MiAprendizajeActivity.class);
+            intencion.putExtra(MiAprendizajeActivity.EXTRA_ORIGEN, "practica");
+            startActivity(intencion);
+        });
     }
 
     private void configurarNavegacion() {
@@ -58,8 +61,4 @@ public class PracticaActivity extends AppCompatActivity {
         finish();
     }
 
-    private void configurarMensaje(int id, int mensajeId) {
-        findViewById(id).setOnClickListener(v ->
-                Toast.makeText(this, mensajeId, Toast.LENGTH_SHORT).show());
-    }
 }
