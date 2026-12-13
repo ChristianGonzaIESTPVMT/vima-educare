@@ -3,6 +3,7 @@ package com.example.vima_educare;
 import android.content.Intent;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteException;
+import android.graphics.Typeface;
 import android.os.Bundle;
 import android.view.View;
 import android.view.ViewGroup;
@@ -161,7 +162,7 @@ public class MisLeccionesActivity extends AppCompatActivity {
                 ? R.color.vima_nav_icono_activo : R.color.vima_nav_icono_inactivo);
         ((ImageView) findViewById(iconoId)).setColorFilter(color);
         ((TextView) findViewById(textoId)).setTextColor(color);
-        ((TextView) findViewById(textoId)).setTypeface(null, activo ? 1 : 0);
+        ((TextView) findViewById(textoId)).setTypeface(null, activo ? Typeface.BOLD : Typeface.NORMAL);
     }
 
     private void abrirPantalla(Class<?> destino) {

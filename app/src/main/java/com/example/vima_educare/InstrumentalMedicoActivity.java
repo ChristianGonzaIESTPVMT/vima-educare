@@ -17,6 +17,8 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import java.util.Locale;
+
 public class InstrumentalMedicoActivity extends AppCompatActivity {
     private final Instrumento[] instrumentos = DatosInstrumentos.obtenerInstrumentos();
     private int filtro = 0;
@@ -103,7 +105,7 @@ public class InstrumentalMedicoActivity extends AppCompatActivity {
 
     // Comparar nombres sin distinguir mayúsculas ni tildes.
     private String normalizar(String texto) {
-        return texto.trim().toLowerCase()
+        return texto.trim().toLowerCase(Locale.ROOT)
                 .replace('á', 'a').replace('é', 'e')
                 .replace('í', 'i').replace('ó', 'o')
                 .replace('ú', 'u').replace('ü', 'u')

@@ -20,7 +20,6 @@
 
         <!-- BARRA DE NAVEGACION DEL SISTEMA -->
         <item name="android:navigationBarColor">@android:color/transparent</item>
-        <item name="android:windowLightNavigationBar">true</item>
 
     </style>
 

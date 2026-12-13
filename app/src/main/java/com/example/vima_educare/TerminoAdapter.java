@@ -7,6 +7,7 @@ import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.TextView;
 import java.util.ArrayList;
+import java.util.Locale;
 
 public class TerminoAdapter extends BaseAdapter {
     private final Context contexto;
@@ -50,7 +51,7 @@ public class TerminoAdapter extends BaseAdapter {
             String anterior = DatosDiccionario.normalizar(getItem(position - 1).nombre).substring(0, 1);
             nuevaLetra = !inicial.equals(anterior);
         }
-        letra.setText(inicial.toUpperCase());
+        letra.setText(inicial.toUpperCase(Locale.ROOT));
         separador.setVisibility(nuevaLetra ? View.VISIBLE : View.GONE);
         return convertView;
     }

@@ -1,5 +1,7 @@
 package com.example.vima_educare;
 
+import java.util.Locale;
+
 public class DatosDiccionario {
     // Los 60 términos se guardan directamente en orden alfabético.
     public static Termino[] obtenerTerminos() {
@@ -69,7 +71,7 @@ public class DatosDiccionario {
 
     // Comparar palabras sin distinguir mayúsculas, tildes o SpO₂/SpO2.
     public static String normalizar(String texto) {
-        return texto.trim().toLowerCase()
+        return texto.trim().toLowerCase(Locale.ROOT)
                 .replace('á', 'a').replace('é', 'e')
                 .replace('í', 'i').replace('ó', 'o')
                 .replace('ú', 'u').replace('ü', 'u')
