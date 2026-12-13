@@ -6,7 +6,6 @@ import android.view.View;
 import android.widget.EditText;
 import android.widget.ListView;
 import android.widget.TextView;
-import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -95,8 +94,7 @@ public class DiccionarioActivity extends AppCompatActivity {
         findViewById(R.id.nav_inicio).setOnClickListener(v -> abrirPantalla(MainActivity.class));
         findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
         findViewById(R.id.nav_aprende).setOnClickListener(v -> abrirPantalla(AprendeActivity.class));
-        findViewById(R.id.nav_practica).setOnClickListener(v -> Toast.makeText(this,
-                R.string.vima_mensaje_practica_pendiente, Toast.LENGTH_SHORT).show());
+        findViewById(R.id.nav_practica).setOnClickListener(v -> abrirPantalla(PracticaActivity.class));
     }
 
     private void abrirPantalla(Class<?> destino) {

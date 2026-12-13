@@ -54,7 +54,11 @@ public class MainActivity extends AppCompatActivity {
             intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
             startActivity(intencion);
         });
-        configurarBotonTexto(R.id.tarjeta_practica, R.string.vima_mensaje_practica_pendiente);
+        findViewById(R.id.tarjeta_practica).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, PracticaActivity.class);
+            intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            startActivity(intencion);
+        });
         configurarBotonTexto(R.id.tarjeta_mi_aprendizaje, R.string.vima_mensaje_progreso_pendiente);
 
         findViewById(R.id.tarjeta_instituto).setOnClickListener(v -> {
@@ -68,7 +72,11 @@ public class MainActivity extends AppCompatActivity {
             intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
             startActivity(intencion);
         });
-        configurarBotonTexto(R.id.nav_practica, R.string.vima_mensaje_practica_pendiente);
+        findViewById(R.id.nav_practica).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, PracticaActivity.class);
+            intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            startActivity(intencion);
+        });
     }
 
     private void configurarBotonCarrera(int id) {

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="vima_pra_etiqueta">REFUERZA TUS CONOCIMIENTOS</string>
+    <string name="vima_pra_foto">Estudiante de Enfermería resolviendo un cuestionario</string>
+    <string name="vima_pra_intro">Pon a prueba lo aprendido y fortalece tus conocimientos de Enfermería.</string>
+    <string name="vima_pra_elegir">Elige cómo quieres practicar</string>
+    <string name="vima_pra_modalidad">Selecciona una modalidad de evaluación.</string>
+    <string name="vima_pra_cuestionarios">Cuestionarios por temas</string>
+    <string name="vima_pra_cuestionarios_desc">Practica cada tema por separado.</string>
+    <string name="vima_pra_cuestionarios_cantidad">7 cuestionarios</string>
+    <string name="vima_pra_cuestionarios_boton">Ver cuestionarios</string>
+    <string name="vima_pra_general">Evaluación general</string>
+    <string name="vima_pra_general_desc">Repasa todos los temas en una sola evaluación.</string>
+    <string name="vima_pra_general_cantidad">20 preguntas</string>
+    <string name="vima_pra_general_boton">Comenzar evaluación</string>
+    <string name="vima_pra_mi_aprendizaje">Mi aprendizaje</string>
+    <string name="vima_pra_progreso_desc">Consulta tu progreso y resultados.</string>
+    <string name="vima_pra_cuestionarios_pendiente">Los cuestionarios por temas se incorporarán en el siguiente bloque.</string>
+    <string name="vima_pra_general_pendiente">La evaluación general se incorporará en un siguiente bloque.</string>
+</resources>

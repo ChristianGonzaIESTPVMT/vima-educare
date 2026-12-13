@@ -70,7 +70,10 @@ public class InstitutoActivity extends AppCompatActivity {
             intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
             startActivity(intencion);
         });
-        findViewById(R.id.nav_practica).setOnClickListener(v ->
-                Toast.makeText(this, R.string.vima_mensaje_practica_pendiente, Toast.LENGTH_SHORT).show());
+        findViewById(R.id.nav_practica).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, PracticaActivity.class);
+            intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            startActivity(intencion);
+        });
     }
 }

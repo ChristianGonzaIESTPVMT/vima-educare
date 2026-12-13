@@ -11,7 +11,6 @@ import android.widget.ImageView;
 import android.widget.ListView;
 import android.widget.ProgressBar;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
@@ -137,8 +136,7 @@ public class SignosVitalesActivity extends AppCompatActivity {
         findViewById(R.id.nav_inicio).setOnClickListener(v -> abrirPantalla(MainActivity.class));
         findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
         findViewById(R.id.nav_aprende).setOnClickListener(v -> abrirPantalla(AprendeActivity.class));
-        findViewById(R.id.nav_practica).setOnClickListener(v -> Toast.makeText(this,
-                R.string.vima_mensaje_practica_pendiente, Toast.LENGTH_SHORT).show());
+        findViewById(R.id.nav_practica).setOnClickListener(v -> abrirPantalla(PracticaActivity.class));
     }
 
     private void abrirPantalla(Class<?> destino) {

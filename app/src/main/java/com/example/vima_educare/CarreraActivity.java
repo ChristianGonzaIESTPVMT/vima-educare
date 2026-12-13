@@ -95,7 +95,11 @@ public class CarreraActivity extends AppCompatActivity {
             intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
             startActivity(intencion);
         });
-        configurarMensaje(R.id.nav_practica, R.string.vima_mensaje_practica_pendiente);
+        findViewById(R.id.nav_practica).setOnClickListener(v -> {
+            Intent intencion = new Intent(this, PracticaActivity.class);
+            intencion.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            startActivity(intencion);
+        });
     }
 
     private void configurarMensaje(int id, int mensajeId) {

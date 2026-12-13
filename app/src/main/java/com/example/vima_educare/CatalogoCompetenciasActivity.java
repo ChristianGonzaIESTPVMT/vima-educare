@@ -49,7 +49,7 @@ public class CatalogoCompetenciasActivity extends AppCompatActivity {
         findViewById(R.id.nav_inicio).setOnClickListener(v -> abrirPantalla(MainActivity.class));
         findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
         findViewById(R.id.nav_aprende).setOnClickListener(v -> abrirPantalla(AprendeActivity.class));
-        configurarMensaje(R.id.nav_practica, R.string.vima_mensaje_practica_pendiente);
+        findViewById(R.id.nav_practica).setOnClickListener(v -> abrirPantalla(PracticaActivity.class));
     }
 
     private void abrirPantalla(Class<?> destino) {

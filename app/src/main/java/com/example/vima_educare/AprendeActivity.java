@@ -47,7 +47,7 @@ public class AprendeActivity extends AppCompatActivity {
         findViewById(R.id.nav_carrera).setOnClickListener(v -> abrirPantalla(CarreraActivity.class));
         ScrollView desplazamiento = findViewById(R.id.desplazamiento_aprende);
         findViewById(R.id.nav_aprende).setOnClickListener(v -> desplazamiento.smoothScrollTo(0, 0));
-        configurarMensaje(R.id.nav_practica, R.string.vima_mensaje_practica_pendiente);
+        findViewById(R.id.nav_practica).setOnClickListener(v -> abrirPantalla(PracticaActivity.class));
     }
 
     private void abrirPantalla(Class<?> destino) {
